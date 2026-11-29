@@ -264,7 +264,18 @@ alt="SIM Japón">
 <details class="subtema-card">
 <summary>📦 Enviar equipaje (Kuroneko / Takkyubin)</summary>
 
-<div class="subtema-content"><details id="art-maletas" class="aij-video-art"><summary>Enviar maletas (takkyūbin)</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Enviar maletas (takkyūbin)</h3><p>El servicio de envío permite trasladar equipaje entre determinados hoteles, aeropuertos y otros puntos. Confirma que el alojamiento acepta entregas y prepara su dirección, teléfono, nombre y fecha de llegada.</p><p>Pregunta por el precio, límites y día de entrega. Conserva el recibo y lleva contigo documentos y medicamentos necesarios.</p><p><a style="color:#8ed2ff" href="https://www.japan.travel/en/plan/getting-around/luggage-storage/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=Qjcmb_Qqkeg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-maletas">← Videoteca</a></p></div></details>
+<div class="subtema-content"><details id="art-maletas" class="aij-video-art"><summary>Enviar maletas (takkyūbin)</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Enviar maletas (takkyūbin)</h3>
+<p>Puedes enviar maletas entre ciudades con Yamato Transport (Kuroneko TA-Q-BIN), por ejemplo de Tokio a Osaka. Si el hotel no recibe equipaje en recepción, elige una de estas alternativas antes de despachar.</p>
+<h4>Si el hotel permite que la recibas personalmente</h4>
+<p>Pregunta al hotel si puedes reunirte con el repartidor en el vestíbulo y qué datos debes poner en la guía de envío. Si el hotel y Yamato confirman que es viable, solicita al despachar una fecha y una franja en la que ya estés en el alojamiento. La franja es una ventana de entrega y la cita exacta con el repartidor no está garantizada.</p>
+<h4>Si el hotel no acepta entregas o no podrás esperar</h4>
+<p>Pide al despachar que la maleta vaya a una oficina de Yamato en la ciudad de destino para recogerla allí (<span lang="ja">営業所受け取り</span>). Confirma con Yamato el nombre y código de la oficina, su horario y cuánto tiempo guardarán el equipaje. Pon tu nombre tal como aparece en tu pasaporte y lleva una identificación, como el pasaporte, y el número de seguimiento. Comprueba que la maleta llegó antes de ir.</p>
+<h4>Dónde enviarla y qué revisar</h4>
+<p>Despacha en una oficina de Yamato, en un hotel que ofrezca el servicio o en un konbini participante si acepta el tamaño de tu maleta. Para coordinar el retiro en otra ciudad, es más directo hacerlo en una oficina de Yamato. Enviar desde un konbini y recoger en uno son servicios con condiciones diferentes. Confirma la elegibilidad antes de contar con una tienda como destino.</p>
+<p>El precio depende de la ruta y del tamaño o peso. Comprueba el plazo según el origen, el destino y la hora de despacho. Si la necesitas al día siguiente, confírmalo antes de pagar. Conserva el recibo y lleva contigo los documentos, medicamentos y lo esencial de la primera noche.</p>
+<p><strong>Frase para mostrar en Yamato:</strong> <span lang="ja">この荷物を大阪のヤマト運輸の営業所で受け取りたいです。</span> («Quiero recoger esta maleta en una oficina de Yamato en Osaka»).</p>
+<p><a href="https://www.kuronekoyamato.co.jp/ytc/en/send/preparations/ta-q-bin.html" target="_blank" rel="noopener noreferrer">Yamato: cómo enviar y elegir franja</a> · <a href="https://faq.kuronekoyamato.co.jp/app/answers/detail/a_id/3105/p/32" target="_blank" rel="noopener noreferrer">Yamato: solicitar retiro en oficina</a> · <a href="https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/5591" target="_blank" rel="noopener noreferrer">Qué llevar para recoger</a> · <a href="https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/2824/c/553" target="_blank" rel="noopener noreferrer">Consultar tarifas y plazos</a></p>
+<p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=Qjcmb_Qqkeg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-maletas">← Videoteca</a></p></div></details>
 
 <Img src="Img/llegada10.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
@@ -273,10 +284,8 @@ alt="Enviar equipaje">
 <p><strong>Qué hacer:</strong></p>
 
 <ol>
-<li>Puedes enviar maletas al hotel o siguiente destino.</li>
-<li>Está disponible en aeropuerto y hoteles.</li>
-<li>Necesitas la dirección exacta del hotel.</li>
-<li>Confirma que el hotel reciba equipaje.</li>
+<li>Confirma si tu alojamiento recibe maletas o permite que las recibas personalmente.</li>
+<li>Si no, pide entregarlas en una oficina de Yamato en la ciudad de destino. Consulta las alternativas en la ficha de arriba.</li>
 </ol>
 
 </div>
@@ -4228,6 +4237,9 @@ airbnb: "alojamiento",
 "takyubin": "llegada",
 "yamato": "llegada",
 "equipaje hotel": "llegada",
+"enviar maletas entre ciudades": "llegada",
+"recoger maleta en yamato": "llegada",
+"entrega personal de maletas": "llegada",
 
 // AYUDA GENERAL
 "estoy perdido aeropuerto": "llegada",

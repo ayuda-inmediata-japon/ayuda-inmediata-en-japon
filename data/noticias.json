@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-30T08:15:04.614921+00:00",
+  "updated_at": "2026-11-30T21:27:21.848542+00:00",
   "items": [
+    {
+      "id": "5131883c0a4f4e69d84f",
+      "title": "北朝鮮 労働新聞「キム総書記が中国に向け出発」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83997",
+      "source": "NHK Noticias",
+      "published_at": "2026-11-30T21:21:44+00:00",
+      "language": "ja",
+      "category_es": "Trabajo y salarios"
+    },
+    {
+      "id": "9204d7bf1daed4c618a4",
+      "title": "与党“定数削減 消費税減税 成立を”野党“関大臣 追及”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84014",
+      "source": "NHK Noticias",
+      "published_at": "2026-11-30T20:08:28+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "d442fe7ae8539874a606",
       "title": "「消費税減税前にラッシュも」食品値上げ 来春にかけて増加へ",
@@ -129,6 +147,24 @@
     }
   ],
   "archive": [
+    {
+      "id": "5131883c0a4f4e69d84f",
+      "title": "北朝鮮 労働新聞「キム総書記が中国に向け出発」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83997",
+      "source": "NHK Noticias",
+      "published_at": "2026-11-30T21:21:44+00:00",
+      "language": "ja",
+      "category_es": "Trabajo y salarios"
+    },
+    {
+      "id": "9204d7bf1daed4c618a4",
+      "title": "与党“定数削減 消費税減税 成立を”野党“関大臣 追及”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84014",
+      "source": "NHK Noticias",
+      "published_at": "2026-11-30T20:08:28+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "b04352d87432812e39f4",
       "title": "自民 麻生副総裁 茂木外相らが会談 消費税減税法案など成立を",

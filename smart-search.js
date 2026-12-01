@@ -238,7 +238,7 @@ const routes=[
 {label:'🌤️ Clima',weather:true,terms:['clima','tiempo','temperatura','pronostico','meteorologia','lluvia','llover','weather']},
 {label:'💴 Dinero',key:'dinero',terms:['dinero','efectivo','yen','yenes','cambio','cajero','atm','pago','pagos','moneda']},
 {label:'🎬 Videoteca',href:'videoteca.html',terms:['video','videos','videoteca','reel','reels','documental','documentales']},
-{label:'🚑 Emergencia',key:'emergencia',terms:['emergencia','ambulancia','119','bomberos','terremoto','sismo']},
+{label:'🚑 Emergencia',key:'emergencia',terms:['emergencia','ambulancia','119','bomberos']},
 {label:'🏥 Salud',key:'salud',terms:['salud','hospital','medico','clinica','enfermedad','doctor']},
 {label:'🚆 Transporte',key:'transporte',terms:['transporte','tren','trenes','estacion','metro','bus','autobus','taxi']},
 {label:'🏨 Alojamiento',key:'alojamiento',terms:['alojamiento','hotel','hoteles','hospedaje','hostal','ryokan']},
@@ -257,6 +257,7 @@ const routes=[
 {label:'🚨 Emergencias y trámites',screen:'buscador',terms:['emergencias y tramites','orientacion y consultas']}
 ];
 const consultasUsuario=[
+{label:'🌊 Qué hacer durante un terremoto',href:'#ayuda-terremoto',terms:['terremoto','terremotos','sismo','sismos','seismo','temblor','temblores','esta temblando','hubo un temblor','que hacer si tiembla','que hacer si hay un terremoto','que hacer durante un terremoto']},
 {"label":"🎟️ Shinkansen Tōkaidō","href":"reservas.html#res-shinkansen-tokaido","terms":["Shinkansen Tōkaidō","shinkansen","tren bala","tokaido","tokio a osaka","tokio a kioto"]},
 {"label":"🎟️ Pases regionales de tren","href":"reservas.html#res-pases-regionales-de-tren","terms":["Pases regionales de tren","pases regionales","jr kansai wide","pase kyushu","pase hokkaido"]},
 {"label":"🎟️ Tokyo Subway Ticket","href":"reservas.html#res-tokyo-subway-ticket","terms":["Tokyo Subway Ticket","tokyo subway ticket","pase metro tokio","pase metro tokyo"]},

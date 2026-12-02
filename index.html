@@ -693,6 +693,12 @@ details.subtema-card, #resultado, #resultadoContent > section,
         Ver todas las secciones →
       </button>
       <p class="hero-update">🔄 Guía en constante mejora</p>
+      <nav aria-label="Redes oficiales" style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:4px 0;">
+  <a href="https://www.youtube.com/@AyudaInmediataJaponCJ" target="_blank" rel="noopener noreferrer" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">YouTube</a>
+  <a href="https://www.facebook.com/share/1FNGPNxtE1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">Facebook</a>
+  <a href="https://www.tiktok.com/@ayudainmediataenjp" target="_blank" rel="noopener noreferrer" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">TikTok</a>
+  <a href="videoteca.html" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">Videoteca</a>
+</nav>
     </div>
 
 
@@ -1300,12 +1306,6 @@ document.addEventListener('DOMContentLoaded', function () {
      style="color:#6dff79;overflow-wrap:anywhere;">
     ayudainmediataenjapon@gmail.com
   </a>
-  <nav aria-label="Redes oficiales" style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:12px 0;">
-  <a href="https://www.youtube.com/@AyudaInmediataJaponCJ" target="_blank" rel="noopener noreferrer" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">YouTube</a>
-  <a href="https://www.facebook.com/share/1FNGPNxtE1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">Facebook</a>
-  <a href="https://www.tiktok.com/@ayudainmediataenjp" target="_blank" rel="noopener noreferrer" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">TikTok</a>
-  <a href="videoteca.html" style="color:#b4ffd1;padding:8px 4px;text-decoration:underline;">Videoteca</a>
-</nav>
   <p>Actividad: Guía informativa y marketing de afiliados.</p>
 <p><a href="nuestro-compromiso.html" style="color:#b4ffd1;font-weight:700;">🛡️ Nuestro compromiso de confianza y transparencia</a></p>
 <p>Contacto administrativo: joseantonio.garciau@gmail.com</p>
@@ -1372,7 +1372,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   const key=location.hash.slice(1).replace(/^ayuda-/,'');
   // Los diez enlaces de tema anteriores siguen funcionando.
   const topics=['llegada','salud','dinero','alojamiento','transporte','vida-diaria','tramites','servicios','policia','emergencia'];
-  const route=location.hash.startsWith('#ayuda-')?routes[key]:(topics.includes(key)?[key,'']:null);
+  const generic=topics.includes(key)?[key,'']:null;
+  const route=location.hash.startsWith('#ayuda-')?(routes[key]||generic):generic;
   if(!route)return;
   const button=Array.from(document.querySelectorAll('.chip[data-key]')).find(b=>b.dataset.key===route[0]);
   if(!button)return;

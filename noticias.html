@@ -336,6 +336,22 @@
   <nav aria-label="Volver"><a class="boton" href="index.html">← Volver a la portada</a></nav>
 
 
+  <section class="informacion-complementaria" aria-labelledby="avisos-verificados-titulo">
+    <h2 class="titulo-seccion" id="avisos-verificados-titulo">Avisos verificados y estado de servicios</h2>
+    <article hidden class="noticia" data-aviso-hasta="2027-01-06T00:00:00+09:00">
+      <h3>Nozomi: todos los asientos serán con reserva en fin de año</h3>
+      <p class="fecha">Del 25 de diciembre de 2026 al 5 de enero de 2027, inclusive (hora de Japón).</p>
+      <p><strong>A quién afecta y dónde:</strong> a quienes quieran viajar sentados en un tren Nozomi del Tōkaidō o San’yō Shinkansen, por ejemplo entre Tokio, Kioto, Shin-Osaka, Hiroshima y Hakata.</p>
+      <p><strong>Qué hacer:</strong> reserva un asiento antes de viajar. Si prefieres viajar sin reservar, comprueba los horarios y las opciones de los servicios Hikari y Kodama.</p>
+      <a class="fuente" href="https://global.jr-central.co.jp/en/nozomi/" target="_blank" rel="noopener noreferrer">Ver fechas y condiciones oficiales de JR Central</a>
+    </article>
+    <div class="aij-fuentes-grid">
+      <a href="https://www.jnto.go.jp/safety-tips/eng/transportation.html" target="_blank" rel="noopener noreferrer">Consultar trenes y vuelos por región (JNTO)</a>
+      <a href="https://www.japan.travel/en/japan-safe-travel-information/" target="_blank" rel="noopener noreferrer">Alertas de seguridad y emergencias (JNTO)</a>
+      <a href="https://www.moj.go.jp/isa/support/portal/" target="_blank" rel="noopener noreferrer">Consultar trámites y avisos de Inmigración</a>
+    </div>
+  </section>
+
   <h2 class="titulo-seccion">📌 Avisos importantes que permanecen</h2>
   <p class="intro" style="text-align:center">Elige un tema para consultar sus noticias en español. Conservamos los avisos útiles y archivamos los que ya no están vigentes.</p>
 
@@ -702,7 +718,7 @@
   <details>
     <summary>🗞️ Consultar titulares recientes de NHK en japonés (opcional)</summary>
     <div class="noticia">
-      <p>Consultamos NHK cada hora. Los titulares se muestran en japonés, sin traducción editorial al español. La publicación puede demorarse.</p>
+      <p>Este listado automático de NHK aparece en japonés. Los titulares no confirman por sí solos la vigencia de una alerta o medida. Para actuar, consulta los avisos verificados y las fuentes oficiales de arriba.</p>
       <p id="estado-noticias-automaticas" role="status">Cargando titulares…</p>
       <div id="noticias-automaticas"></div>
       <details><summary>📁 Archivo de noticias sobre residencia, impuestos, trabajo y seguros</summary><div id="archivo-noticias-automaticas"></div><p class="nota">Archivo histórico: los titulares no prueban que una medida siga vigente.</p></details>
@@ -714,6 +730,6 @@
   </nav>
   <p class="nota">Consulta la fuente oficial de cada noticia para comprobar los requisitos y su vigencia.</p>
 </main>
-<script src="noticias-feed.js" defer></script>
+<script src="noticias-feed.js?v=20261203-guia" defer></script>
 </body>
 </html>

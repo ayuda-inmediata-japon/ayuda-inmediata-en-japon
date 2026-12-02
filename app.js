@@ -3081,7 +3081,7 @@ alt="konnini en japon">
 
 <details class="subtema-card">
   <summary>🛒 Supermercados y descuentos</summary>
-  <div class="subtema-content"><details id="art-supermercados" class="aij-video-art"><summary>Descuentos en supermercados</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Descuentos en supermercados</h3><p>Busca 値引き (rebaja), 割引 (descuento) y 半額 (mitad de precio). Por ejemplo, 20%引 indica un 20 % menos. Las horas y descuentos dependen de cada tienda.</p><p>Comprueba el precio final y la fecha de consumo antes de comprar.</p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=aPkbesxK80U" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-supermercados">← Videoteca</a></p></div></details>
+  <div class="subtema-content"><details id="art-supermercados" class="aij-video-art"><summary>Descuentos en supermercados</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Descuentos en supermercados</h3><p>Busca 値引き (rebaja), 割引 (descuento) y 半額 (mitad de precio). Por ejemplo, 20%引 indica un 20 % menos. Las horas y descuentos dependen de cada tienda.</p><p>Comprueba el precio final y la fecha de consumo antes de comprar.</p><p>El vídeo no está disponible públicamente. <a style="color:#8ed2ff" href="videoteca.html#video-supermercados">Consultar la ficha en la Videoteca</a></p></div></details>
 <Img src="Img/supermercados .webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="supermercados en japon">
@@ -3100,7 +3100,7 @@ alt="supermercados en japon">
 
 <details class="subtema-card">
   <summary>🍱 Dónde comer barato</summary>
-  <div class="subtema-content"><details id="art-comida" class="aij-video-art"><summary>Comer barato en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Comer barato en Japón</h3><p>Compara los bentō de supermercados, platos de arroz y fideos de cadenas económicas, y menús de almuerzo. Busca ランチ (ranchi, almuerzo) y evita comprar más comida de la que necesitas.</p><p>En productos preparados con descuento, comprueba siempre la fecha de consumo y conservación.</p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=tey2UPFzRrg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-comida">← Videoteca</a></p></div></details>
+  <div class="subtema-content"><details id="art-comida" class="aij-video-art"><summary>Comer barato en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Comer barato en Japón</h3><p>Compara los bentō de supermercados, platos de arroz y fideos de cadenas económicas, y menús de almuerzo. Busca ランチ (ranchi, almuerzo) y evita comprar más comida de la que necesitas.</p><p>En productos preparados con descuento, comprueba siempre la fecha de consumo y conservación.</p><p>El vídeo no está disponible públicamente. <a style="color:#8ed2ff" href="videoteca.html#video-comida">Consultar la ficha en la Videoteca</a></p></div></details>
 <Img src="Img/comer barato.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="comer barato en japon">

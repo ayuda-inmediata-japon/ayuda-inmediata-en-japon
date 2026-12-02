@@ -416,8 +416,45 @@ function go(r){
  if(r.url?.startsWith('#'))location.hash=r.url;
 }
 function contact(){status.textContent='No encontramos información específica sobre ese tema. Puedes consultarnos directamente:';const p=document.createElement('p');const a=document.createElement('a');a.href='mailto:ayudainmediataenjapon@gmail.com';a.textContent='✉️ Correo';const b=document.createElement('a');b.href='https://wa.me/819084462319';b.target='_blank';b.rel='noopener noreferrer';b.textContent='💬 WhatsApp';p.append(a,' · ',b);results.append(p);}
+
+const intentRules=[
+ {match:q=>/\b(?:pasaport(?:e|es)|pasapote|pasporte)\b/.test(q)&&/\b(?:perd\w*|extravi\w*|rob\w*|desaparec\w*|no encuentro)\b/.test(q),items:[
+  ['🛂 Perdí mi pasaporte: policía y embajada o consulado','#faq-pasaporte'],
+  ['🚓 Cómo declarar la pérdida ante la policía','index.html#ayuda-perdidas'],
+  ['Vídeo: Policía en Japón','videoteca.html#video-policia']]},
+ {match:q=>/^(?:(?:donde (?:queda|esta) )?(?:el |la )?)?(?:alcaldia|ayuntamiento|ayuntamieto|municipalidad|oficina municipal|city hall|shiyakusho|yakuba)$/.test(q),items:[
+  ['🏛️ Ayuntamiento, alcaldía y trámites municipales','index.html#ayuda-tramites'],
+  ['🏛️ Certificados de alcaldía y otros organismos','vida-tramites.html#certificados'],
+  ['Vídeo: Registrar o cambiar tu domicilio','videoteca.html#video-tramites-municipales']]},
+ {match:q=>/^(?:(?:que es|renovar|reponer|perdi|perdi mi) )?(?:(?:mi|la|el) )?(?:(?:carnet|carne|carnet[e]?|tarjeta) (?:de )?(?:extranjero|residencia)|zairyu(?: card)?|在留カード)(?: en japon)?$/.test(q),items:[
+  ['🪪 Tarjeta de residencia (Zairyū Card): guía y trámites','index.html#ayuda-tarjeta-residencia'],
+  ['📰 Novedades de las tarjetas de residencia','noticias.html#noticias-residencia']]},
+ {match:q=>/^(?:farmacia(?:s)?|faramcia|farmcia|drogueria|(?:donde )?(?:puedo )?comprar (?:medicamentos|medicinas|medicina)(?: en japon)?)$/.test(q),items:[
+  ['💊 Farmacias en Japón: dónde comprar medicamentos','seguros.html#farmacias-medicamentos'],
+  ['Vídeo: Farmacias en Japón','videoteca.html#video-farmacias'],
+  ['🏥 Japonés para salud y farmacia','curso-japones-principiantes.html#leccion-10']]},
+ {match:q=>/^(?:(?:viaj(?:o|ar|e|amos) )?con nin(?:o|os|as)|viaj(?:o|ar|e|amos) en familia|viaje familiar)(?: (?:a|en|por) japon)?$/.test(q),items:[
+  ['👨‍👩‍👧 Viajar con niños y familias','reservas.html#familia'],
+  ['🧳 Planifica tu viaje a Japón','planifica.html']]},
+ {match:q=>/^(?:(?:como|quiero) )?(?:pedir|pido|pida) (?:la )?(?:cuenta|cuetna)(?: en japones)?$/.test(q),items:[
+  ['🍜 Cómo pedir la cuenta en japonés','japones.html#art-cuenta'],
+  ['Vídeo: Cómo pedir la cuenta','videoteca.html#video-cuenta']]}
+];
+function openPassport(ev){
+ ev.preventDefault();showScreen('pantallaApoyo');
+ const target=document.getElementById('faq-pasaporte');if(!target)return;
+ target.open=true;
+ target.querySelector('summary')?.focus({preventScroll:true});
+ target.scrollIntoView({block:'start'});
+ if(location.hash!=='#faq-pasaporte')location.hash='#faq-pasaporte';
+}
 function update(){
  const q=norm(input.value);results.replaceChildren();status.textContent='';if(!q)return;
+ const intent=intentRules.find(rule=>rule.match(q));
+ if(intent){
+  for(const [label,url] of intent.items){const a=document.createElement('a');a.href=url;a.textContent=label;if(url==='#faq-pasaporte')a.addEventListener('click',openPassport);results.append(a);}
+  status.textContent='Apartados relacionados con tu búsqueda:';return;
+ }
  const hits=[];
  for(const r of [...primary,...routes]){const n=score(q,r,true);if(n)hits.push({n,label:r.href?.startsWith('videoteca.html#')?'Vídeo: '+r.label:r.label,url:routeURL(r),r});}
  for(const r of entries){const n=score(q,r,false);if(n)hits.push({n,label:r.url?.startsWith('videoteca.html')?'Vídeo: '+r.title:r.title,url:r.url,r});}

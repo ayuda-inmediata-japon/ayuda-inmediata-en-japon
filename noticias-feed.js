@@ -1,5 +1,10 @@
 /* Noticias automáticas: enlaces a fuentes, sin traducciones inventadas. */
 (async function () {
+  // Dates use the end of the last day in Japan, regardless of visitor timezone.
+  for (const notice of document.querySelectorAll('[data-aviso-hasta]')) {
+    const end = Date.parse(notice.dataset.avisoHasta);
+    notice.hidden = !Number.isFinite(end) || Date.now() >= end;
+  }
   const root = document.getElementById('noticias-automaticas');
   const status = document.getElementById('estado-noticias-automaticas');
   if (!root) return;
@@ -12,15 +17,8 @@
     const stamp = document.getElementById('fecha-noticias-automaticas');
     if (stamp) stamp.textContent = !isNaN(updated.getTime()) ? 'Última consulta registrada: ' + updated.toLocaleString('es-ES',{timeZone:'Asia/Tokyo',dateStyle:'medium',timeStyle:'short'}) + ' (JST)' : 'Fecha de actualización no disponible';
     root.replaceChildren();
-    const topics = [
-      ['Inmigración y residencia', /外国人|在留|入管|ビザ|永住|技能実習|特定技能|不法滞在/],
-      ['Trabajo y salarios', /最低賃金|賃上げ|賃金|雇用|労働|求人|失業|ハローワーク/],
-      ['Costo de vida', /物価|値上げ|電気料金|ガス料金|食料品|家計|給付金|消費税/],
-      ['Trámites y servicios', /年金|健康保険|マイナンバー|住民税|社会保険|手続き/],
-      ['Cursos y capacitación', /日本語教室|外国人向け|職業訓練|研修|講習/],
-      ['Seguridad y emergencias', /地震|津波|台風|避難指示|大雨特別警報|詐欺|外国人犯罪/]
-    ];
-    const relevant = items.map(item => ({...item, category_es: item.category_es || topics.find(t => t[1].test(item.title || ''))?.[0] || ''})).filter(item => item.category_es);
+    // Only the generator classifies headlines. Do not guess from the name of a publisher.
+    const relevant = items.filter(item => item && item.category_es);
     function render(container, list) {
       if (!container) return;
       container.replaceChildren();
@@ -51,7 +49,7 @@
     }
     render(root, relevant.slice(0, 12));
     render(document.getElementById('archivo-noticias-automaticas'), Array.isArray(data.archive) ? data.archive : []);
-    status.textContent = 'Selección automática por temas útiles para extranjeros. Titulares originales en japonés, aún sin traducción verificada.';
+    status.textContent = 'Titulares automáticos en japonés; no son avisos de vigencia verificada.';
   } catch (error) {
     const stamp = document.getElementById('fecha-noticias-automaticas');
     if (stamp) stamp.textContent = 'Fecha de actualización no disponible';

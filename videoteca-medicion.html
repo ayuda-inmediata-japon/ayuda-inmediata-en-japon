@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Medición opcional de la Videoteca</title>
+</head><body><script>
+(() => {
+  'use strict';
+  // Aísla la etiqueta de los campos, enlaces y vídeos de la página principal.
+  if (self === top) return;
+  try {
+    if (localStorage.getItem('aij-videoteca-medicion-v1') !== 'si' ||
+        !parent.location.pathname.endsWith('/videoteca.html')) return;
+  } catch { return; }
+  const id = 'G-WENSND2DJG';
+  const url = new URL('videoteca.html', location.href);
+  const params = new URL(location.href).searchParams;
+  if (['facebook', 'instagram', 'tiktok', 'youtube'].includes(params.get('utm_source')) &&
+      params.get('utm_medium') === 'social' && params.get('utm_campaign') === 'guia_desde_redes') {
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign']) url.searchParams.set(key, params.get(key));
+    if (['konbini', 'pedir_la_cuenta', 'tramites_municipales', 'manga_anime'].includes(params.get('utm_content'))) {
+      url.searchParams.set('utm_content', params.get('utm_content'));
+    }
+  }
+  window.dataLayer = [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'
+  });
+  gtag('js', new Date());
+  gtag('config', id, {
+    allow_google_signals: false, allow_ad_personalization_signals: false,
+    send_page_view: false, page_location: url.href, page_referrer: '',
+    page_title: 'Videoteca | Ayuda Inmediata en Japón',
+    cookie_domain: 'none', cookie_path: new URL('.', location.href).pathname,
+    cookie_prefix: 'aij_videoteca', cookie_expires: 0
+  });
+  gtag('event', 'page_view', { send_to: id });
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.referrerPolicy = 'no-referrer';
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.append(tag);
+})();
+</script></body></html>

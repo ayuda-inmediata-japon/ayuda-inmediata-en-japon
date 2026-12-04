@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-04T07:53:25.620472+00:00",
+  "updated_at": "2026-12-04T16:58:18.239492+00:00",
   "items": [
+    {
+      "id": "f9d67e3d5bbe34156f3f",
+      "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-04T15:41:12+00:00",
+      "language": "ja",
+      "category_es": "Trabajo y salarios"
+    },
     {
       "id": "0630b59cb40d0d2e6fac",
       "title": "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
@@ -147,6 +156,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "f9d67e3d5bbe34156f3f",
+      "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-04T15:41:12+00:00",
+      "language": "ja",
+      "category_es": "Trabajo y salarios"
+    },
     {
       "id": "65f9b5e9b54a03b0db73",
       "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も",

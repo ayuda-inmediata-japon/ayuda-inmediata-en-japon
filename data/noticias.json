@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-04T16:58:18.239492+00:00",
+  "updated_at": "2026-12-04T23:54:33.470494+00:00",
   "items": [
+    {
+      "id": "99abdf795730a82d8b34",
+      "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-04T20:01:00+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "f9d67e3d5bbe34156f3f",
       "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
@@ -156,6 +165,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "99abdf795730a82d8b34",
+      "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-04T20:01:00+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "f9d67e3d5bbe34156f3f",
       "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",

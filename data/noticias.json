@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-06T13:26:57.978008+00:00",
+  "updated_at": "2026-12-06T21:51:21.469055+00:00",
   "items": [
+    {
+      "id": "e56f44c00388a75c2431",
+      "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-06T20:02:00+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "674deeecef364ba5c4d7",
       "title": "熊本市北区に避難指示 危険な場所から全員避難を",
@@ -183,6 +192,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "e56f44c00388a75c2431",
+      "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-06T20:02:00+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "7c310fa3204c9edf953f",
       "title": "消費税減税法案めぐり与野党意見交わす NHK日曜討論",

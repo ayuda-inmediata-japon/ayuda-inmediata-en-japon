@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-05T23:14:29.006487+00:00",
+  "updated_at": "2026-12-06T03:57:42.263906+00:00",
   "items": [
+    {
+      "id": "7c310fa3204c9edf953f",
+      "title": "消費税減税法案めぐり与野党意見交わす NHK日曜討論",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261206de87001",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-06T03:50:31+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "99abdf795730a82d8b34",
       "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
@@ -165,6 +174,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "7c310fa3204c9edf953f",
+      "title": "消費税減税法案めぐり与野党意見交わす NHK日曜討論",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261206de87001",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-06T03:50:31+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "99abdf795730a82d8b34",
       "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",

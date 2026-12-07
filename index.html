@@ -489,10 +489,14 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <style id="aij-buscador-global-estilo">
 .aij-portada-bloque{width:100%;max-width:520px;padding:10px 12px;border:1px solid #86b5a9;border-radius:14px;background:#102b27;text-align:center;scroll-margin-top:12px}
 .aij-portada-bloque h2{margin:0 0 4px;font-size:1rem;line-height:1.3;color:#fff}
+.aij-portada-bloque > summary{min-height:44px;align-content:center;cursor:pointer;color:#fff;font-weight:750}
+.aij-portada-bloque > summary:focus-visible{outline:2px solid #ffe7a0;outline-offset:-3px}
+#inicio .aij-portada-bloque{padding:0 10px}
+#inicio .aij-portada-bloque[open]{padding-bottom:10px}
 .aij-portada-enlaces{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px}
 .aij-portada-enlaces a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 5px;color:#b4ffd1;text-decoration:underline;font-size:.92rem;font-weight:700}
 .aij-portada-enlaces a:focus-visible{outline:2px solid #ffe7a0;outline-offset:2px}
-#aij-portada-accesos{width:100%}
+#aij-redes-portada{width:100%;max-width:520px;gap:0 8px;background:#102b27;border-radius:12px}
 #aij-guias-practicas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}
 #aij-search-home{width:100%;box-sizing:border-box;margin:12px auto 15px;padding:15px 13px;border:2px solid #a8e4d1;border-radius:17px;background:rgba(8,35,31,.94);color:#fff;text-align:center}
 #aij-search-home h2{font-size:clamp(20px,5vw,26px);line-height:1.25;margin:0 0 8px;color:#ffe7a0}
@@ -629,13 +633,13 @@ details.subtema-card, #resultado, #resultadoContent > section,
 }
 @media (max-width:600px){
   #inicio.hero{padding:5px 9px 8px!important;min-height:100svh!important;justify-content:flex-start!important;align-items:flex-start!important;}
-  #inicio .hero-content{gap:6px!important;max-width:none!important;}
+  #inicio .hero-content{gap:4px!important;max-width:none!important;}
   #inicio #aij-japan-clock{font-size:11px!important;line-height:1.15!important;padding:2px 7px!important;margin:0 auto 2px!important;}
   #inicio .aij-banner-2026{width:calc(100% + 18px)!important;max-width:none!important;margin:1px -9px 3px!important;border-radius:0;}
   #inicio .aij-banner-original{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;}
   #inicio h1{font-size:clamp(20px,5.1vw,24px)!important;line-height:1.1!important;margin:2px auto 4px!important;}
   #inicio h1::after{margin-top:3px!important;}
-  #inicio .hero-sub{font-size:13px!important;line-height:1.3!important;margin:3px auto 7px!important;max-width:390px!important;}
+  #inicio .hero-sub{display:none;}
   #aij-search-home{padding:7px 9px!important;margin:5px auto!important;border-radius:12px!important;}
   #aij-search-home h2{font-size:18px!important;line-height:1.15!important;margin:0 0 3px!important;}
   #aij-search-home p{font-size:11px!important;line-height:1.2!important;margin:0 0 6px!important;}
@@ -652,6 +656,11 @@ details.subtema-card, #resultado, #resultadoContent > section,
   #inicio .hero-contact-actions{gap:7px!important;}
   #inicio .hero-contact-actions a{min-height:38px!important;padding:6px 8px!important;font-size:14px!important;}
   #inicio #arrowDown{min-height:44px!important;padding:7px 10px!important;margin:5px auto!important;font-size:16px!important;}
+}
+@media(max-width:360px){
+  #aij-redes-portada{gap:0 4px}
+  #aij-redes-portada a{padding:0 3px;font-size:.86rem}
+  #inicio #arrowDown{margin:3px auto!important}
 }
 </style>
 </head>
@@ -686,12 +695,14 @@ details.subtema-card, #resultado, #resultadoContent > section,
       <button id="arrowDown" class="arrow hero-continue" type="button" aria-controls="pantallaTurismo">
         Ver todas las secciones →
       </button>
-<nav id="aij-portada-accesos" class="aij-portada-enlaces" aria-label="Accesos rápidos de portada">
+<nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
   <a href="videoteca.html">Videoteca</a>
-  <a href="#aij-titulo-guias">Guías prácticas ↓</a>
-  <a href="#aij-redes-portada">Redes ↓</a>
+  <a href="https://www.youtube.com/@AyudaInmediataJaponCJ" target="_blank" rel="noopener noreferrer">YouTube</a>
+  <a href="https://www.facebook.com/share/1FNGPNxtE1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+  <a href="https://www.tiktok.com/@ayudainmediataenjp" target="_blank" rel="noopener noreferrer">TikTok</a>
 </nav>
-<section class="aij-portada-bloque" aria-labelledby="aij-titulo-guias">
+<details class="aij-portada-bloque">
+<summary>Guías prácticas y contacto</summary>
 <h2 id="aij-titulo-guias">Guías prácticas</h2>
 <nav aria-labelledby="aij-titulo-guias" id="aij-guias-practicas" class="aij-portada-enlaces">
   <a href="#faq-pasaporte">Perdí mi pasaporte</a>
@@ -701,15 +712,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <a href="seguros.html#farmacias-medicamentos">Farmacias y medicamentos</a>
   <a href="japones.html#art-cuenta">Pedir la cuenta en japonés</a>
 </nav>
-</section>
-<section id="aij-redes-portada" class="aij-portada-bloque" aria-labelledby="aij-titulo-redes">
-<h2 id="aij-titulo-redes">Síguenos en redes</h2>
-<nav aria-labelledby="aij-titulo-redes" class="aij-portada-enlaces">
-  <a href="https://www.youtube.com/@AyudaInmediataJaponCJ" target="_blank" rel="noopener noreferrer">YouTube</a>
-  <a href="https://www.facebook.com/share/1FNGPNxtE1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
-  <a href="https://www.tiktok.com/@ayudainmediataenjp" target="_blank" rel="noopener noreferrer">TikTok</a>
-</nav>
-</section>
 <div id="aij-compromiso-portada" style="text-align:center;margin:5px auto;padding:2px 0;background:none;border:0;box-shadow:none;"><a href="nuestro-compromiso.html" style="color:#b4ffd1;font-weight:800;font-size:18px;line-height:1.35;text-decoration:underline;">🛡️ Conoce nuestro compromiso contigo</a></div>
 <div class="hero-contact">
   <p class="hero-contact-title">¿Necesitas ayuda? Contáctanos.</p>
@@ -718,7 +720,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
     <a class="hero-contact-whatsapp" href="https://wa.me/819084462319?text=Hola%2C%20encontr%C3%A9%20su%20p%C3%A1gina%20Ayuda%20Inmediata%20en%20Jap%C3%B3n%20y%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">💬 WhatsApp</a>
   </div>
 </div>
-
+</details>
     </div>
 
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = "ayuda-japon-v30";
+const CACHE_NAME = "ayuda-japon-v31";
 
 const CORE_FILES = [
   "./",
@@ -14,6 +14,7 @@ const CORE_FILES = [
   "./japones.html",
   "./curso-japones-principiantes.html",
   "./videoteca.html",
+  "./cuadernillo-japones-01.html",
   "./ingles.html",
   "./apoyo.html",
   "./comentarios.html",

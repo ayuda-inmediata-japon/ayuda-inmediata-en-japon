@@ -3388,7 +3388,8 @@ alt=" zairyu en japon">
     <p><strong>Qué hacer:</strong> comprueba la fecha de vencimiento de tu tarjeta y consulta a Inmigración si deseas solicitar el nuevo formato o integrar My Number. No esperes a que caduque para renovarla.</p>
     <p><a href="https://www.moj.go.jp/isa/tokutei.html" target="_blank" rel="noopener noreferrer">🔗 Información oficial y preguntas frecuentes de Inmigración</a></p>
     <p><a href="https://www.moj.go.jp/isa/content/001472761.pdf" target="_blank" rel="noopener noreferrer">🔗 Comparación oficial de los diseños anteriores y nuevos (PDF)</a></p>
-    <p><small>Información revisada: 18 de noviembre de 2026.</small></p>
+    <p><a href="vida-tramites.html#renovar-residencia">Renovar el permiso de residencia: plazos, documentos y tarifas</a></p>
+    <p><small>Información sobre el diseño de la tarjeta revisada el 18 de noviembre de 2026.</small></p>
 
   </div>
 </details>

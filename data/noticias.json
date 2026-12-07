@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-06T21:51:21.469055+00:00",
+  "updated_at": "2026-12-07T03:28:35.694817+00:00",
   "items": [
+    {
+      "id": "3f18527e40452cc2e27f",
+      "title": "片山財務相 消費税減税法案“支援金本格導入時 最大28万検討”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87509",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-07T03:06:52+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
+    {
+      "id": "7c330d8247a995a7f7d4",
+      "title": "鹿児島市 4つの地区に避難指示",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87582",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-07T02:38:35+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "e56f44c00388a75c2431",
       "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
@@ -192,6 +210,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "3f18527e40452cc2e27f",
+      "title": "片山財務相 消費税減税法案“支援金本格導入時 最大28万検討”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87509",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-07T03:06:52+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "e56f44c00388a75c2431",
       "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",

@@ -493,6 +493,10 @@ details.subtema-card, #resultado, #resultadoContent > section,
 .aij-portada-bloque > summary:focus-visible{outline:2px solid #ffe7a0;outline-offset:-3px}
 #inicio .aij-portada-bloque{padding:0 10px}
 #inicio .aij-portada-bloque[open]{padding-bottom:10px}
+#inicio .hero-content:has(> #aij-panel-guias[open]) > :not(#aij-panel-guias){display:none!important}
+#inicio .hero-content:has(> #aij-panel-guias[open]){min-height:0;justify-content:flex-start}
+#aij-volver-buscador-portada{min-height:44px;padding:6px 12px;margin:4px 0 10px;border:1px solid #a8e4d1;border-radius:10px;background:#1c7654;color:#fff;font:inherit;font-weight:750;cursor:pointer}
+#aij-volver-buscador-portada:focus-visible{outline:2px solid #ffe7a0;outline-offset:2px}
 .aij-portada-enlaces{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px}
 .aij-portada-enlaces a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 5px;color:#b4ffd1;text-decoration:underline;font-size:.92rem;font-weight:700}
 .aij-portada-enlaces a:focus-visible{outline:2px solid #ffe7a0;outline-offset:2px}
@@ -688,7 +692,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 
 
 <section id="aij-search-home" aria-label="Buscador de toda la guía">
-<h2>🔎 ¿Qué necesitas saber sobre Japón?</h2>
+<h2 id="aij-titulo-buscador" tabindex="-1">🔎 ¿Qué necesitas saber sobre Japón?</h2>
 <form id="aij-global-form" role="search"><input id="aij-global-input" type="search" autocomplete="off" placeholder="Ej.: robo, policía, hotel, visa…" aria-label="Buscar información en toda la página" required><button type="submit">Buscar</button></form>
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
 </section>
@@ -701,8 +705,9 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <a href="https://www.facebook.com/share/1FNGPNxtE1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
   <a href="https://www.tiktok.com/@ayudainmediataenjp" target="_blank" rel="noopener noreferrer">TikTok</a>
 </nav>
-<details class="aij-portada-bloque">
+<details id="aij-panel-guias" class="aij-portada-bloque">
 <summary>Guías prácticas y contacto</summary>
+<button id="aij-volver-buscador-portada" type="button">← Volver al buscador</button>
 <h2 id="aij-titulo-guias">Guías prácticas</h2>
 <nav aria-labelledby="aij-titulo-guias" id="aij-guias-practicas" class="aij-portada-enlaces">
   <a href="#faq-pasaporte">Perdí mi pasaporte</a>
@@ -725,6 +730,22 @@ details.subtema-card, #resultado, #resultadoContent > section,
 
 
   </header>
+  <script>
+  {
+    const panel = document.getElementById('aij-panel-guias');
+    const searchTitle = document.getElementById('aij-titulo-buscador');
+    panel.addEventListener('toggle', () => {
+      if (panel.open && panel.getClientRects().length) {
+        panel.scrollIntoView({block: 'start'});
+      }
+    });
+    document.getElementById('aij-volver-buscador-portada').addEventListener('click', () => {
+      panel.open = false;
+      searchTitle.focus({preventScroll: true});
+      searchTitle.scrollIntoView({block: 'start'});
+    });
+  }
+  </script>
 
   <!-- ======================================================
        PANTALLA 2: TURISMO Y PLANIFICACIÓN

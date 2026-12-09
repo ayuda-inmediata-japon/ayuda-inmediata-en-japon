@@ -1115,7 +1115,7 @@ img:not(#aij-turismo-imagen){cursor:zoom-in}
 <ul>
 <li>Asakusa</li>
 <li>Sensō-ji</li>
-<li>Ueno</li>
+<li>Ueno · <a href="#museo-nacional-tokio">Museo Nacional de Tokio: equipaje y horarios</a></li>
 <li>Ginza y Tokyo Skytree</li>
 </ul>
 <div class="link-row">
@@ -2689,8 +2689,9 @@ img:not(#aij-turismo-imagen){cursor:zoom-in}
 <a class="mini-btn official" href="https://www.japan.travel/en/" target="_blank" rel="noopener noreferrer">Festivales y eventos — JNTO</a><a class="mini-btn official" href="https://www.biwako-visitors.jp/" target="_blank" rel="noopener noreferrer">Eventos de Shiga</a>
 </div>
 </div></details><!-- FIN: FESTIVALES --><!-- INICIO: EXPOSICIONES Y NOVEDADES --><details class="category-card"><summary>🆕 Exposiciones y novedades</summary><div class="lugar-content">
-<p><strong>Tokio — Museo Nacional de Tokio:</strong> exposición sobre Hiroshige y la colección de Uchiyama Susumu, del <strong>29 de septiembre al 20 de diciembre de 2026</strong>, según el calendario del museo. Consulta sala, entradas y cambios de horario.</p>
+<p hidden data-tnm-hasta="2026-12-21T00:00:00+09:00"><strong>Tokio — Museo Nacional de Tokio:</strong> exposición sobre Hiroshige y la colección de Uchiyama Susumu, del <strong>29 de septiembre al 20 de diciembre de 2026</strong>, según el calendario del museo. Consulta sala, entradas y cambios de horario.</p>
 <div class="link-row"><a class="mini-btn official" href="https://www.tnm.jp/?lang=en" target="_blank" rel="noopener noreferrer">Calendario del museo</a></div>
+<p><a href="#museo-nacional-tokio">Museo Nacional de Tokio: horarios y dónde dejar la maleta</a></p>
 <p>Para nuevas aperturas y otras exposiciones, consulta los avisos oficiales de cada lugar. La presencia en esta guía no implica una actualización automática.</p>
 </div></details><!-- FIN: EXPOSICIONES Y NOVEDADES -->
 </div></details><!-- FIN TARJETA: 02 TEMPORADAS Y NOVEDADES --><!-- INICIO TARJETA: 03 ATRACCIONES --><details class="turismo-tarjeta" id="tur-attractions"><summary>🎡 Atracciones</summary><div class="turismo-tarjeta-contenido">
@@ -3750,9 +3751,21 @@ img:not(#aij-turismo-imagen){cursor:zoom-in}
 <a class="mini-btn official" href="https://www.nagashima-onsen.co.jp/spaland/" target="_blank" rel="noopener noreferrer">Sitio oficial</a><a class="mini-btn " href="https://www.google.com/maps/search/?api=1&amp;query=Nagashima%20Spa%20Land%20Kuwana%2C%20Mie%20Japan" target="_blank" rel="noopener noreferrer">📍 Google Maps</a>
 </div></article>
 </div></div></details><!-- FIN: 03 ATRACCIONES SUBTEMA 10 --><!-- FIN: NUEVA CATEGORIA 1 --><!-- INICIO: NUEVA CATEGORIA 2 --><!-- INICIO: 03 ATRACCIONES SUBTEMA 11 --><details class="category-card"><summary>🏛️ Museos de historia, ciencia y transporte</summary><div class="lugar-content"><div class="attraction-grid">
-<article class="attraction"><h4>Museo Nacional de Tokio</h4>
+<article class="attraction" id="museo-nacional-tokio"><h4>Museo Nacional de Tokio</h4>
 <div class="jp-name">東京国立博物館</div>
 <p>Arte, arqueología y patrimonio cultural. Consulta las exposiciones y el calendario de cada edificio.</p>
+<p><strong>Antes de ir con equipaje:</strong> el museo no permite entrar al recinto con maletas de ruedas. Déjalas en tu alojamiento o comprueba si hay un casillero del tamaño adecuado en la estación JR Ueno.</p>
+<div class="link-row"><a class="mini-btn official" href="https://www.tnm.jp/news/786/" target="_blank" rel="noopener noreferrer">Norma del museo sobre maletas</a><a class="mini-btn official" href="https://www.jreast.co.jp/en/e/stations/e204.html" target="_blank" rel="noopener noreferrer">Mapa y casilleros de JR Ueno</a><a class="mini-btn" href="reservas.html#equipaje">Guía de envío y consigna de equipaje</a></div>
+<div hidden data-tnm-hasta="2027-01-02T00:00:00+09:00">
+<p><strong>Horarios especiales de fin de 2026 y Año Nuevo (hora de Japón):</strong></p>
+<ul>
+<li><strong>15 de diciembre:</strong> cerrado por mantenimiento.</li>
+<li><strong>22 al 25 de diciembre:</strong> solo abren la Galería de Tesoros de Hōryū-ji y el Pabellón Memorial Kuroda. La noche del 25 solo abre la galería.</li>
+<li><strong>26 al 31 de diciembre:</strong> cerrado.</li>
+<li><strong>1 de enero de 2027:</strong> de 12:00 a 20:00; última entrada a las 19:30.</li>
+</ul>
+</div>
+<p><a href="https://www.tnm.jp/modules/r_free_page/index.php?id=113-0&amp;lang=en">Horarios oficiales, salas abiertas y entradas</a></p>
 <span class="tag">Ueno, Tokio</span><span class="tag">2 a 4 horas</span><div class="link-row">
 <a class="mini-btn official" href="https://www.tnm.jp/?lang=en" target="_blank" rel="noopener noreferrer">Sitio oficial</a><a class="mini-btn " href="https://www.google.com/maps/search/?api=1&amp;query=Museo%20Nacional%20de%20Tokio%20Ueno%2C%20Tokio%20Japan" target="_blank" rel="noopener noreferrer">📍 Google Maps</a>
 </div></article><article class="attraction"><h4>Museo Nacional de Naturaleza y Ciencia</h4>
@@ -4956,6 +4969,9 @@ img:not(#aij-turismo-imagen){cursor:zoom-in}
 </script>
 <script id="aij-conexiones-contextuales">
 (() => {
+ document.querySelectorAll('[data-tnm-hasta]').forEach(notice => {
+  notice.hidden = !(Date.now() < Date.parse(notice.dataset.tnmHasta));
+ });
  const routes = {"llegada":["llegada","","✈️ Llegada a Japón"],"enviar-maletas":["llegada","Enviar equipaje","🧳 Enviar maletas"],"recoger-equipaje":["llegada","Recoger equipaje","🛬 Recoger equipaje"],"sim-internet":["llegada","Comprar chip","📶 SIM, eSIM y Wi-Fi"],"transporte-hotel":["llegada","Taxi o transporte al hotel","🚕 Del aeropuerto al hotel"],"check-in":["llegada","Check-in, Check-out","🏨 Check-in y check-out"],"llegar-hotel":["alojamiento","Cómo llegar a mi hotel","📍 Llegar a mi alojamiento"],"taxi":["transporte","Necesito tomar un taxi","🚕 Cómo tomar un taxi"],"trenes":["transporte","No entiendo el tren","🚆 Trenes y metro"],"billetes":["transporte","Cómo comprar ticket","🎫 Comprar billetes"],"shinkansen":["transporte","Cómo usar Shinkansen","🚄 Usar el Shinkansen"],"equipaje-transporte":["transporte","Viajo con equipaje","🧳 Maletas en el transporte"],"bus":["transporte","Cómo usar el bus","🚌 Cómo usar el bus"],"bicicletas":["transporte","Alquilar bicicleta","🚲 Alquilar bicicletas"],"cambio-dinero":["dinero","Quiero cambiar dinero","💱 Cambiar dinero"],"cajeros":["dinero","Necesito sacar dinero","🏧 Retirar efectivo"],"pagos":["dinero","Mi tarjeta o pago no funciona","💳 Problemas con pagos"],"hoteles":["alojamiento","Cómo funcionan los hoteles","🏨 Cómo funcionan los hoteles"],"konbini":["vida-diaria","Konbini","🏪 Tiendas konbini"],"supermercados":["vida-diaria","Supermercados y descuentos","🛒 Supermercados y descuentos"],"comida":["vida-diaria","Dónde comer barato","🍱 Comer económico"],"lavanderia":["vida-diaria","Lavandería","🧺 Lavar la ropa"],"banos":["vida-diaria","Baños públicos","🚻 Baños públicos"],"basura":["vida-diaria","Basura y reciclaje","🗑️ Basura y reciclaje"],"hospital":["salud","Necesito ir a un hospital grande","🏥 Hospitales"],"clinica":["salud","Quiero ir a una clínica","🩺 Clínicas"],"farmacia":["salud","Quiero comprar medicina","💊 Comprar medicamentos"],"seguro":["salud","Seguro de viaje para turistas","🛡️ Seguro de viaje"],"emergencias":["emergencia","","🚨 Emergencias"],"policia":["policia","","🚓 Ayuda de la policía"],"robo":["policia","Me robaron algo","🚨 Robo o estafa"],"perdidas":["policia","Perdí mi billetera","📄 Pérdida de documentos"],"koban":["policia","Cómo encontrar un Koban","📍 Encontrar un kōban"]};
  const source = "turismo";
  const configs = [["tur-destinations",["trenes","hoteles","comida"]],["tur-temporadas",["emergencias","trenes","hoteles"]],["tur-attractions",["billetes","trenes","comida"]],["tur-piscinas",["trenes","hospital","seguro"]],["tur-onsen",["banos","hoteles","transporte-hotel"]],["tur-caminatas",["emergencias","hospital","trenes"]],["tur-itineraries",["enviar-maletas","trenes","shinkansen","hoteles"]],["tur-linear",["taxi","trenes","bus","bicicletas","equipaje-transporte"]],["tur-climate",["emergencias","trenes","seguro"]],["tur-clothing",["lavanderia","supermercados","hoteles"]],["tur-consejos",["sim-internet","cambio-dinero","check-in","hospital","robo"]]];

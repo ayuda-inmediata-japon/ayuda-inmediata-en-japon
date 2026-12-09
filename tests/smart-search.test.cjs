@@ -39,3 +39,19 @@ test('La portada carga la versión nueva y conserva los destinos de ayuda', () =
  assert.match(html, /id="faq-pasaporte"/);
  assert.match(html, /"tarjeta-residencia":\["tramites"/);
 });
+
+for (const [query, url] of [
+  ['entradas ghibli', 'reservas.html#entradas-ghibli'],
+  ['comprar pase kyushu', 'reservas.html#aviso-jr-kyushu'],
+  ['perdí el último tren', 'cuadernillo-japones-01.html#ficha-ultimo-tren'],
+  ['perdi el ultimo tren', 'cuadernillo-japones-01.html#ficha-ultimo-tren'],
+  ['último tren en japonés', 'cuadernillo-japones-01.html#ficha-ultimo-tren'],
+  ['ojigi', 'cuadernillo-japones-01.html#ficha-ojigi'],
+  ['cómo hacer una reverencia', 'cuadernillo-japones-01.html#ficha-ojigi'],
+  ['como hacer una reverencia', 'cuadernillo-japones-01.html#ficha-ojigi']
+]) test('Reserva o práctica accesible desde portada: '+query, async () => {
+  const [[, links]] = await renderSearch(smart, index, [query]);
+  assert.equal(links[0]?.[1], url);
+  const [file, id] = url.split('#');
+  assert.ok(fs.readFileSync(path.join(base, file), 'utf8').includes('id="'+id+'"'));
+});

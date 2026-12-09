@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-09T02:35:55.917822+00:00",
+  "updated_at": "2026-12-09T16:36:58.560297+00:00",
   "items": [
+    {
+      "id": "f6f2eda554439c1311aa",
+      "title": "被用者保険 扶養家族数に応じて保険料上乗せする仕組みを検討",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de89214",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-09T11:09:29+00:00",
+      "language": "ja",
+      "category_es": "Seguros y pensiones"
+    },
     {
       "id": "9dfe14cb872a11ff370f",
       "title": "東北沖 過去の大地震震源域周辺でスロースリップ増加か",
@@ -219,6 +228,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "f6f2eda554439c1311aa",
+      "title": "被用者保険 扶養家族数に応じて保険料上乗せする仕組みを検討",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de89214",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-09T11:09:29+00:00",
+      "language": "ja",
+      "category_es": "Seguros y pensiones"
+    },
     {
       "id": "3f18527e40452cc2e27f",
       "title": "片山財務相 消費税減税法案“支援金本格導入時 最大28万検討”",

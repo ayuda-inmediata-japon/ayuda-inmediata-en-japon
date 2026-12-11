@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T06:51:34.785669+00:00",
+  "updated_at": "2026-12-11T00:07:21.093800+00:00",
   "items": [
+    {
+      "id": "f1982da50bd158b567e5",
+      "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-10T22:15:05+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "165fe34b478780cc8c28",
       "title": "食料品の消費税減税法案 あす高市首相に質疑で合意 自民・立民",
@@ -237,6 +246,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "f1982da50bd158b567e5",
+      "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-10T22:15:05+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "f6f2eda554439c1311aa",
       "title": "被用者保険 扶養家族数に応じて保険料上乗せする仕組みを検討",

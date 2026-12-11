@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-11T00:07:21.093800+00:00",
+  "updated_at": "2026-12-11T15:00:06.534467+00:00",
   "items": [
+    {
+      "id": "b30efb57e5f426f9f993",
+      "title": "【地震速報】北海道と青森県で震度４ 津波の心配なし",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90458",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-11T13:23:18+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "f1982da50bd158b567e5",
       "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",

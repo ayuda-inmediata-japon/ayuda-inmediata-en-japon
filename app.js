@@ -1670,6 +1670,8 @@ alt="Policia en Japón">
 
       <p>Si no aparece ese día, vuelve a preguntar más adelante.</p>
 
+      <p><strong>¿Qué documento perdiste?</strong> <a href="vida-tramites.html#reponer-tarjeta-residencia">Tarjeta de residencia: pedir otra en Inmigración</a> · <a href="index.html#faq-pasaporte">Pasaporte: policía y embajada o consulado</a>.</p>
+
       <p><strong>También debes saber:</strong> a veces el Koban puede estar temporalmente vacío porque el oficial salió a atender otro caso. Si eso ocurre, espera unos minutos o busca otro Koban cercano.</p>
 
       <p><strong>Gratificación:</strong> en Japón la persona que encontró y devolvió el objeto puede recibir una gratificación, generalmente entre 5% y 20% del valor, o un pequeño obsequio de agradecimiento.</p>
@@ -3389,6 +3391,7 @@ alt=" zairyu en japon">
     <p><strong>Qué hacer:</strong> comprueba la fecha de vencimiento de tu tarjeta y consulta a Inmigración si deseas solicitar el nuevo formato o integrar My Number. No esperes a que caduque para renovarla.</p>
     <p><a href="https://www.moj.go.jp/isa/tokutei.html" target="_blank" rel="noopener noreferrer">🔗 Información oficial y preguntas frecuentes de Inmigración</a></p>
     <p><a href="https://www.moj.go.jp/isa/content/001472761.pdf" target="_blank" rel="noopener noreferrer">🔗 Comparación oficial de los diseños anteriores y nuevos (PDF)</a></p>
+    <p><a href="vida-tramites.html#reponer-tarjeta-residencia">¿Perdiste la tarjeta de residencia? Cómo pedir otra</a></p>
     <p><a href="vida-tramites.html#renovar-residencia">Renovar el permiso de residencia: plazos, documentos y tarifas</a></p>
     <p><small>Información sobre el diseño de la tarjeta revisada el 18 de noviembre de 2026.</small></p>
 

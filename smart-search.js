@@ -417,16 +417,28 @@ function go(r){
 }
 function contact(){status.textContent='No encontramos información específica sobre ese tema. Puedes consultarnos directamente:';const p=document.createElement('p');const a=document.createElement('a');a.href='mailto:ayudainmediataenjapon@gmail.com';a.textContent='✉️ Correo';const b=document.createElement('a');b.href='https://wa.me/819084462319';b.target='_blank';b.rel='noopener noreferrer';b.textContent='💬 WhatsApp';p.append(a,' · ',b);results.append(p);}
 
+// Usa el mismo normalizador para los términos en japonés y para la consulta.
+const residenceCardJapanese = norm('在留カード');
+const mentionsResidenceCard = q =>
+ q.includes(residenceCardJapanese) ||
+ /\b(?:(?:tarjeta|carnet|carne|carnete) (?:de )?(?:extranjero|residencia)|zairyu(?: (?:card|kado|kaado))?(?! (?:shikaku|kikan)))\b/.test(q);
+const requestsLostCard = q =>
+ /\b(?:perd(?:i|io|iste|imos|ieron|er|ida|ido|idas|idos)|pierd(?:o|a|e)|extravi\w*|rob(?:o|aron|ada|ado)|desaparec\w*|no (?:la |lo )?(?:encuentro|encontre)|reposicion)\b/.test(q) ||
+ /(?:紛失|盗難)/.test(q);
+
 const intentRules=[
  {match:q=>/\b(?:pasaport(?:e|es)|pasapote|pasporte)\b/.test(q)&&/\b(?:perd\w*|extravi\w*|rob\w*|desaparec\w*|no encuentro)\b/.test(q),items:[
   ['🛂 Perdí mi pasaporte: policía y embajada o consulado','#faq-pasaporte'],
   ['🚓 Cómo declarar la pérdida ante la policía','index.html#ayuda-perdidas'],
   ['Vídeo: Policía en Japón','videoteca.html#video-policia']]},
+ {match:q=>mentionsResidenceCard(q)&&requestsLostCard(q),items:[
+  ['🪪 Perdí mi tarjeta de residencia: cómo pedir otra','vida-tramites.html#reponer-tarjeta-residencia'],
+  ['🚓 Cómo declarar la pérdida o el robo ante la policía','index.html#ayuda-perdidas']]},
  {match:q=>/^(?:(?:donde (?:queda|esta) )?(?:el |la )?)?(?:alcaldia|ayuntamiento|ayuntamieto|municipalidad|oficina municipal|city hall|shiyakusho|yakuba)$/.test(q),items:[
   ['🏛️ Ayuntamiento, alcaldía y trámites municipales','index.html#ayuda-tramites'],
   ['🏛️ Certificados de alcaldía y otros organismos','vida-tramites.html#certificados'],
   ['Vídeo: Registrar o cambiar tu domicilio','videoteca.html#video-tramites-municipales']]},
- {match:q=>/^(?:(?:que es|renovar|reponer|perdi|perdi mi) )?(?:(?:mi|la|el) )?(?:(?:carnet|carne|carnet[e]?|tarjeta) (?:de )?(?:extranjero|residencia)|zairyu(?: card)?|在留カード)(?: en japon)?$/.test(q),items:[
+ {match:q=>q===residenceCardJapanese||/^(?:(?:que es|renovar|reponer) )?(?:(?:mi|la|el) )?(?:(?:carnet|carne|carnet[e]?|tarjeta) (?:de )?(?:extranjero|residencia)|zairyu(?: card)?)(?: en japon)?$/.test(q),items:[
   ['🪪 Tarjeta de residencia (Zairyū Card): guía y trámites','index.html#ayuda-tarjeta-residencia'],
   ['📰 Novedades de las tarjetas de residencia','noticias.html#noticias-residencia']]},
  {match:q=>/^(?:farmacia(?:s)?|faramcia|farmcia|drogueria|(?:donde )?(?:puedo )?comprar (?:medicamentos|medicinas|medicina)(?: en japon)?)$/.test(q),items:[

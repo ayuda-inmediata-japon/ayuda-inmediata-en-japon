@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-13T00:05:03.709420+00:00",
+  "updated_at": "2026-12-13T13:24:48.724697+00:00",
   "items": [
+    {
+      "id": "caae5e2b7548b7690f0c",
+      "title": "自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90870",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-13T08:53:34+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "b30efb57e5f426f9f993",
       "title": "【地震速報】北海道と青森県で震度４ 津波の心配なし",
@@ -255,6 +264,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "caae5e2b7548b7690f0c",
+      "title": "自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90870",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-13T08:53:34+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "f1982da50bd158b567e5",
       "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",

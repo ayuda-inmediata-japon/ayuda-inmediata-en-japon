@@ -35,7 +35,7 @@ for (const [query, url] of [['hotel','reservas.html#hoteles'],['terremoto','#ayu
 });
 test('La portada carga la versión nueva y conserva los destinos de ayuda', () => {
  const html = fs.readFileSync(path.join(base, 'index.html'), 'utf8');
- assert.match(html, /src="smart-search\.js\?v=20261211-reposicion"/);
+ assert.match(html, /src="smart-search\.js\?v=20261213-bento"/);
  assert.match(html, /id="faq-pasaporte"/);
  assert.match(html, /"tarjeta-residencia":\["tramites"/);
 });
@@ -90,8 +90,19 @@ test('Guía enlazada desde el índice y las dos tarjetas; caché actualizada', (
   const sw = fs.readFileSync(path.join(base, 'sw.js'), 'utf8');
   const html = fs.readFileSync(path.join(base, 'index.html'), 'utf8');
   for (const filename of ['app.js', 'smart-search.js']) {
-    assert.ok(sw.includes('./' + filename + '?v=20261211-reposicion'));
-    assert.ok(html.includes('src="' + filename + '?v=20261211-reposicion'));
+    const asset = html.split('src="').find(value => value.startsWith(filename + '?v='))?.split('"')[0];
+    assert.ok(asset, filename + ' debe tener versión en la portada');
+    assert.ok(sw.includes('"./' + asset + '"'));
   }
   assert.ok(sw.includes('./vida-tramites.html'));
+});
+
+test('Encuentra la lección de takoyaki y abre la ficha exacta', async () => {
+  const destination = 'videoteca.html#video-pedir-uno-mas-06';
+  const queries = ['otro takoyaki por favor', 'kore mo kudasai', 'これもください'];
+  for (const [query, links] of await renderSearch(smart, index, queries)) {
+    assert.equal(links[0]?.[1], destination, query);
+  }
+  const html = fs.readFileSync(path.join(base, 'videoteca.html'), 'utf8');
+  assert.equal(html.match(/id="video-pedir-uno-mas-06"/g)?.length, 1);
 });

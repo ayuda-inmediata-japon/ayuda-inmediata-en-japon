@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-14T05:02:41.417677+00:00",
+  "updated_at": "2026-12-14T22:33:20.434139+00:00",
   "items": [
+    {
+      "id": "a47fc40cb2818acfbe8e",
+      "title": "食料品の消費税減税 円滑な実施や政策効果が焦点",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-14T19:57:25+00:00",
+      "language": "ja",
+      "category_es": "Costo de vida"
+    },
     {
       "id": "d2b89dd47fba2441b62b",
       "title": "食料品の消費税減税法案 まもなく採決へ 審議はヤマ場に",
@@ -261,15 +270,6 @@
       "published_at": "2026-11-14T15:29:59+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "82d1c2daf43329d48841",
-      "title": "杉原千畝「命のビザ」パスポートの複製 生存のユダヤ人に寄贈",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261114de75993",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-14T13:08:50+00:00",
-      "language": "ja",
-      "category_es": "Inmigración y residencia"
     }
   ],
   "archive": [

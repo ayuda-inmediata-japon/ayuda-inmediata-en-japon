@@ -180,6 +180,7 @@ const routes=[
 {"label":"🧳 Equipaje: prepara el viaje sin cargar de más","href":"planifica.html#paso-13","terms":["Equipaje: prepara el viaje sin cargar de más","🧳 Equipaje: prepara el viaje sin cargar de más"]},
 {"label":"🔌 Electricidad, enchufes, clima y preparación","href":"planifica.html#paso-14","terms":["Electricidad, enchufes, clima y preparación","🔌 Electricidad, enchufes, clima y preparación"]},
 {"label":"📋 Checklist final antes de salir","href":"planifica.html#paso-15","terms":["Checklist final antes de salir","📋 Checklist final antes de salir"]},
+{"label":"¿Tu tren se canceló por la nieve en Japón?","href":"videoteca.html#video-tren-cancelado-nieve","terms":["tren cancelado","tren cancelado por nieve","tren suspendido","qué hacer si cancelan mi tren","shinkansen cancelado","reembolso tren cancelado","transporte alternativo tren","perdí el último tren"]},
 {"label":"Vivir en Japón sin hablar japonés · El precio de no comprender","href":"videoteca.html#video-vivir-sin-japones","terms":["Vivir en Japón sin hablar japonés · El precio de no comprender","video Vivir en Japón sin hablar japonés · El precio de no comprender"]},
 {"label":"Lección 1 · En el konbini","href":"videoteca.html#video-konbini-01","terms":["Lección 1 · En el konbini","video Lección 1 · En el konbini"]},
 {"label":"Sumimasen: una palabra muy útil","href":"videoteca.html#video-sumimasen","terms":["Sumimasen: una palabra muy útil","video Sumimasen: una palabra muy útil"]},

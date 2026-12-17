@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-17T07:16:18.664607+00:00",
+  "updated_at": "2026-12-17T14:25:26.569545+00:00",
   "items": [
+    {
+      "id": "787af8f9d89232fd89ff",
+      "title": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93338",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-17T12:23:35+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "a47fc40cb2818acfbe8e",
       "title": "食料品の消費税減税 円滑な実施や政策効果が焦点",
@@ -261,18 +270,18 @@
       "published_at": "2026-11-14T21:53:10+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "25206d831e572cad7980",
-      "title": "【地震速報】熊本県で震度3 津波の心配なし",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261115de76024",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-14T15:29:59+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [
+    {
+      "id": "787af8f9d89232fd89ff",
+      "title": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93338",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-17T12:23:35+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "caae5e2b7548b7690f0c",
       "title": "自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る",

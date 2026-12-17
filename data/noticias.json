@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-17T19:44:40.520551+00:00",
+  "updated_at": "2026-12-17T23:37:29.445392+00:00",
   "items": [
+    {
+      "id": "a7c4b05b1a1458406c55",
+      "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-17T20:13:00+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "787af8f9d89232fd89ff",
       "title": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
@@ -261,18 +270,18 @@
       "published_at": "2026-11-17T03:16:19+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "3b91d09f2ca3c52f7cc0",
-      "title": "【地震情報】熊本県で震度3 津波の心配なし(06:17）",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261115de76036",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-14T21:53:10+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [
+    {
+      "id": "a7c4b05b1a1458406c55",
+      "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-17T20:13:00+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "787af8f9d89232fd89ff",
       "title": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",

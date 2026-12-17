@@ -180,7 +180,7 @@ const routes=[
 {"label":"🧳 Equipaje: prepara el viaje sin cargar de más","href":"planifica.html#paso-13","terms":["Equipaje: prepara el viaje sin cargar de más","🧳 Equipaje: prepara el viaje sin cargar de más"]},
 {"label":"🔌 Electricidad, enchufes, clima y preparación","href":"planifica.html#paso-14","terms":["Electricidad, enchufes, clima y preparación","🔌 Electricidad, enchufes, clima y preparación"]},
 {"label":"📋 Checklist final antes de salir","href":"planifica.html#paso-15","terms":["Checklist final antes de salir","📋 Checklist final antes de salir"]},
-{"label":"¿Tu tren se canceló por la nieve en Japón?","href":"videoteca.html#video-tren-cancelado-nieve","terms":["tren cancelado","tren cancelado por nieve","tren suspendido","qué hacer si cancelan mi tren","shinkansen cancelado","reembolso tren cancelado","transporte alternativo tren","perdí el último tren"]},
+{"label":"¿Tu tren se canceló por la nieve en Japón?","href":"videoteca.html#video-tren-cancelado-nieve","terms":["tren cancelado","tren cancelado por nieve","tren suspendido","qué hacer si cancelan mi tren","shinkansen cancelado","reembolso tren cancelado","transporte alternativo tren"]},
 {"label":"Vivir en Japón sin hablar japonés · El precio de no comprender","href":"videoteca.html#video-vivir-sin-japones","terms":["Vivir en Japón sin hablar japonés · El precio de no comprender","video Vivir en Japón sin hablar japonés · El precio de no comprender"]},
 {"label":"Lección 1 · En el konbini","href":"videoteca.html#video-konbini-01","terms":["Lección 1 · En el konbini","video Lección 1 · En el konbini"]},
 {"label":"Sumimasen: una palabra muy útil","href":"videoteca.html#video-sumimasen","terms":["Sumimasen: una palabra muy útil","video Sumimasen: una palabra muy útil"]},
@@ -428,7 +428,17 @@ const requestsLostCard = q =>
  /\b(?:perd(?:i|io|iste|imos|ieron|er|ida|ido|idas|idos)|pierd(?:o|a|e)|extravi\w*|rob(?:o|aron|ada|ado)|desaparec\w*|no (?:la |lo )?(?:encuentro|encontre)|reposicion)\b/.test(q) ||
  /(?:紛失|盗難)/.test(q);
 
+// Mientras el aviso esté vigente, abrir la ficha en Noticias; después, JR Central.
+const nozomiNoticeEnd = Date.parse('2027-01-12T00:00:00+09:00');
+const currentNozomiRoute = () => Date.now() < nozomiNoticeEnd
+ ? [['🚄 Nozomi: fechas y reservas de Año Nuevo','noticias.html#nozomi-reservas']]
+ : [['🚄 Nozomi: fechas y reservas oficiales de JR Central','https://global.jr-central.co.jp/en/nozomi/']];
 const intentRules=[
+ {match:q=>/\b(?:tren(?:es)?|shinkansen|nozomi)\b/.test(q)&&/\b(?:nieve|nevadas?|nevo)\b/.test(q)&&/\b(?:cancel\w*|suspend\w*|suspensi\w*|retras\w*|no (?:sale|salen|circula|circulan))\b/.test(q),items:[
+  ['🚆 ¿Tu tren se canceló por la nieve en Japón?','videoteca.html#video-tren-cancelado-nieve']]},
+ {match:q=>/\bultimo tren\b/.test(q)&&/\b(?:perd\w*|pierd\w*|no alcanc\w*|se me fue|no llegue)\b/.test(q),items:[
+  ['🚉 Perdí el último tren: qué hacer y qué decir','cuadernillo-japones-01.html#ficha-ultimo-tren']]},
+ {match:q=>/\bnozomi\b/.test(q),items:currentNozomiRoute},
  {match:q=>/\b(?:pasaport(?:e|es)|pasapote|pasporte)\b/.test(q)&&/\b(?:perd\w*|extravi\w*|rob\w*|desaparec\w*|no encuentro)\b/.test(q),items:[
   ['🛂 Perdí mi pasaporte: policía y embajada o consulado','#faq-pasaporte'],
   ['🚓 Cómo declarar la pérdida ante la policía','index.html#ayuda-perdidas'],
@@ -466,7 +476,7 @@ function update(){
  const q=norm(input.value);results.replaceChildren();status.textContent='';if(!q)return;
  const intent=intentRules.find(rule=>rule.match(q));
  if(intent){
-  for(const [label,url] of intent.items){const a=document.createElement('a');a.href=url;a.textContent=label;if(url==='#faq-pasaporte')a.addEventListener('click',openPassport);results.append(a);}
+  for(const [label,url] of (typeof intent.items==='function'?intent.items():intent.items)){const a=document.createElement('a');a.href=url;a.textContent=label;if(url==='#faq-pasaporte')a.addEventListener('click',openPassport);results.append(a);}
   status.textContent='Apartados relacionados con tu búsqueda:';return;
  }
  const hits=[];

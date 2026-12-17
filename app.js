@@ -1672,6 +1672,8 @@ alt="Policia en Japón">
 
       <p><strong>¿Qué documento perdiste?</strong> <a href="vida-tramites.html#reponer-tarjeta-residencia">Tarjeta de residencia: pedir otra en Inmigración</a> · <a href="index.html#faq-pasaporte">Pasaporte: policía y embajada o consulado</a>.</p>
 
+      <p><a href="videoteca.html#video-billetera-koban">Ver el vídeo y practicar cómo reportar una pérdida en el kōban</a>.</p>
+
       <p><strong>También debes saber:</strong> a veces el Koban puede estar temporalmente vacío porque el oficial salió a atender otro caso. Si eso ocurre, espera unos minutos o busca otro Koban cercano.</p>
 
       <p><strong>Gratificación:</strong> en Japón la persona que encontró y devolvió el objeto puede recibir una gratificación, generalmente entre 5% y 20% del valor, o un pequeño obsequio de agradecimiento.</p>

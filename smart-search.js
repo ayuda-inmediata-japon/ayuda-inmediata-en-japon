@@ -30,7 +30,7 @@ const routes=[
 
 /* AIJ-INDICE-SECCIONES-EXISTENTES-INICIO */
 {"label":"🗾 Prefecturas y ciudades","href":"turismo.html#tur-destinations","terms":["Prefecturas y ciudades"]},
-{"label":"Hokkaidō","href":"turismo.html#pref-hokkaido","terms":["Hokkaidō"]},
+{"label":"Hokkaidō","href":"turismo.html#pref-hokkaido","terms":["Hokkaidō","北海道"]},
 {"label":"Aomori","href":"turismo.html#pref-aomori","terms":["Aomori"]},
 {"label":"Iwate","href":"turismo.html#pref-iwate","terms":["Iwate"]},
 {"label":"Miyagi","href":"turismo.html#pref-miyagi","terms":["Miyagi"]},
@@ -44,7 +44,7 @@ const routes=[
 {"label":"Chiba","href":"turismo.html#pref-chiba","terms":["Chiba"]},
 {"label":"Tokio","href":"turismo.html#pref-tokyo","terms":["Tokio"]},
 {"label":"Kanagawa","href":"turismo.html#pref-kanagawa","terms":["Kanagawa"]},
-{"label":"Kamakura","href":"turismo.html#art-kamakura","terms":["Kamakura"]},
+{"label":"Kamakura","href":"turismo.html#art-kamakura","terms":["Kamakura","鎌倉"]},
 {"label":"Niigata","href":"turismo.html#pref-niigata","terms":["Niigata"]},
 {"label":"Toyama","href":"turismo.html#pref-toyama","terms":["Toyama"]},
 {"label":"Ishikawa","href":"turismo.html#pref-ishikawa","terms":["Ishikawa"]},
@@ -85,8 +85,8 @@ const routes=[
 {"label":"✨ Temporadas y novedades","href":"turismo.html#tur-temporadas","terms":["Temporadas y novedades"]},
 {"label":"🎡 Atracciones","href":"turismo.html#tur-attractions","terms":["Atracciones"]},
 {"label":"🏊 Piscinas y parques acuáticos","href":"turismo.html#tur-piscinas","terms":["Piscinas y parques acuáticos"]},
-{"label":"♨️ Onsen y descanso","href":"turismo.html#tur-onsen","terms":["Onsen y descanso"]},
-{"label":"🥾 Caminatas y senderos","href":"turismo.html#tur-caminatas","terms":["Caminatas y senderos"]},
+{"label":"♨️ Onsen y descanso","href":"turismo.html#tur-onsen","terms":["Onsen y descanso","温泉"]},
+{"label":"🥾 Caminatas y senderos","href":"turismo.html#tur-caminatas","terms":["Caminatas y senderos","senderismo"]},
 {"label":"🗓️ Itinerarios","href":"turismo.html#tur-itineraries","terms":["Itinerarios"]},
 {"label":"🚆 Rutas","href":"turismo.html#tur-linear","terms":["Rutas"]},
 {"label":"🌤️ Clima","href":"turismo.html#tur-climate","terms":["Clima"]},
@@ -259,6 +259,10 @@ const routes=[
 {label:'🚨 Emergencias y trámites',screen:'buscador',terms:['emergencias y tramites','orientacion y consultas']}
 ];
 const consultasUsuario=[
+{label:'Tokio',href:'turismo.html#pref-tokyo',terms:['Tōkyō','東京']},
+{label:'🏧 Retirar efectivo',href:'#ayuda-cajeros',terms:['sacar efectivo','retirar efectivo']},
+{label:'🧳 Enviar maletas',href:'#ayuda-enviar-maletas',terms:['mandar maletas','enviar maletas']},
+{label:'📍 Encontrar un kōban',href:'#ayuda-koban',terms:['交番']},
 {label:'¿Se deja propina en Japón? · Ficha práctica',href:'cuadernillo-japones-01.html#ficha-propinas',terms:['propina','propinas','dejar propina','propinas en japon','kokorozuke','心付け']},
 {label:'🌊 Qué hacer durante un terremoto',href:'#ayuda-terremoto',terms:['terremoto','terremotos','jishin','地震','sismo','sismos','seismo','temblor','temblores','esta temblando','hubo un temblor','que hacer si tiembla','que hacer si hay un terremoto','que hacer durante un terremoto']},
 {"label":"🎟️ Shinkansen Tōkaidō","href":"reservas.html#res-shinkansen-tokaido","terms":["Shinkansen Tōkaidō","shinkansen","tren bala","tokaido","tokio a osaka","tokio a kioto"]},
@@ -411,12 +415,11 @@ function score(q,record,route=false){
 
 }
 function showScreen(id){if(typeof window.aijMostrarPantalla==='function')window.aijMostrarPantalla(id,false);}
-function go(r){
- if(r.href||r.url&&!r.url.startsWith('#')){location.href=r.href||r.url;return;}
- if(r.key){showScreen('buscador');setTimeout(()=>document.querySelector('#buscador .chips-wrap [data-key="'+r.key+'"]')?.click(),80);return;}
- if(r.weather){showScreen('pantallaTurismo');setTimeout(()=>document.getElementById('aij-weather')?.scrollIntoView({block:'start'}),80);return;}
- if(r.screen){showScreen(r.screen);return;}
- if(r.url?.startsWith('#'))location.hash=r.url;
+function openWeather(ev){
+ if(typeof window.aijMostrarPantalla!=='function')return;
+ ev.preventDefault();
+ window.aijMostrarPantalla('pantallaTurismo');
+ document.getElementById('aij-weather')?.scrollIntoView({block:'start'});
 }
 function contact(){status.textContent='No encontramos información específica sobre ese tema. Puedes consultarnos directamente:';const p=document.createElement('p');const a=document.createElement('a');a.href='mailto:ayudainmediataenjapon@gmail.com';a.textContent='✉️ Correo';const b=document.createElement('a');b.href='https://wa.me/819084462319';b.target='_blank';b.rel='noopener noreferrer';b.textContent='💬 WhatsApp';p.append(a,' · ',b);results.append(p);}
 
@@ -431,6 +434,7 @@ const requestsLostCard = q =>
 
 // Mientras el aviso esté vigente, abrir la ficha en Noticias; después, JR Central.
 const nozomiNoticeEnd = Date.parse('2027-01-12T00:00:00+09:00');
+const nozomiJapanese = norm('のぞみ');
 const currentNozomiRoute = () => Date.now() < nozomiNoticeEnd
  ? [['🚄 Nozomi: fechas y reservas de Año Nuevo','noticias.html#nozomi-reservas']]
  : [['🚄 Nozomi: fechas y reservas oficiales de JR Central','https://global.jr-central.co.jp/en/nozomi/']];
@@ -439,7 +443,7 @@ const intentRules=[
   ['🚆 ¿Tu tren se canceló por la nieve en Japón?','videoteca.html#video-tren-cancelado-nieve']]},
  {match:q=>/\bultimo tren\b/.test(q)&&/\b(?:perd\w*|pierd\w*|no alcanc\w*|se me fue|no llegue)\b/.test(q),items:[
   ['🚉 Perdí el último tren: qué hacer y qué decir','cuadernillo-japones-01.html#ficha-ultimo-tren']]},
- {match:q=>/\bnozomi\b/.test(q),items:currentNozomiRoute},
+ {match:q=>/\bnozomi\b/.test(q)||q.includes(nozomiJapanese),items:currentNozomiRoute},
  {match:q=>/\b(?:pasaport(?:e|es)|pasapote|pasporte)\b/.test(q)&&/\b(?:perd\w*|extravi\w*|rob\w*|desaparec\w*|no encuentro)\b/.test(q),items:[
   ['🛂 Perdí mi pasaporte: policía y embajada o consulado','#faq-pasaporte'],
   ['🚓 Cómo declarar la pérdida ante la policía','index.html#ayuda-perdidas'],
@@ -489,14 +493,20 @@ function update(){
  if(best>=180&&h.n<180)continue;if(/^reservas\.html#alojamiento-[a-z]/.test(h.url||''))h.label='🏨 Alojamientos en '+h.label.replace(/^🏨\s*/,'').replace(/^Alojamientos en /i,'');
  const label=norm(h.label),key=h.url.replace(/^index\.html(?=#)/,'');
  if(unique.has(key)||labels.has(label))continue;unique.add(key);labels.add(label);
- const a=document.createElement('a');a.href=h.url;a.textContent=h.label;a.addEventListener('click',ev=>{if(h.r.key||h.r.screen||h.r.weather){ev.preventDefault();go(h.r);}});results.append(a);if(++shown>=6)break;}
+ const a=document.createElement('a');a.href=h.url;a.textContent=h.label;if(h.r.weather)a.addEventListener('click',openWeather);results.append(a);if(++shown>=6)break;}
  if(!shown)contact();else status.textContent=shown===1?'Encontramos este apartado:':'Apartados relacionados con tu búsqueda:';
 }
 /* La búsqueda antigua de Ayuda usa el mismo índice y resultados que la portada. */
 const secondary=document.getElementById('searchInput'),secondaryBtn=document.getElementById('searchBtn');
-function useMainSearch(ev){if(!secondary||!secondary.value.trim())return;ev.preventDefault();ev.stopImmediatePropagation();showScreen('inicio');input.value=secondary.value;update();setTimeout(()=>{input.focus({preventScroll:true});form.scrollIntoView({block:'center'});},80);}
+function useMainSearch(ev){if(!secondary||!secondary.value.trim())return;ev.preventDefault();ev.stopImmediatePropagation();window.aijMostrarPantalla?.('inicio');input.value=secondary.value;update();setTimeout(()=>{input.focus({preventScroll:true});form.scrollIntoView({block:'center'});},80);}
 if(secondaryBtn)secondaryBtn.addEventListener('click',useMainSearch,true);
 if(secondary)secondary.addEventListener('keydown',ev=>{if(ev.key==='Enter')useMainSearch(ev);},true);
+// Al volver con Atrás, restaura la consulta aunque el navegador reconstruya la portada.
+results.addEventListener('click',ev=>{
+ if(ev.target.closest('a')?.parentElement!==results)return;
+ history.replaceState({...history.state,aijSearchQuery:input.value},'');
+},true);
+input.value=history.state?.aijSearchQuery||input.value;
 input.addEventListener('input',update);
 form.addEventListener('submit',ev=>{ev.preventDefault();const first=results.querySelector('a');if(first&&first.parentElement===results)first.click();else update();});
 fetch('search-index.json?v=20261218',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('index');return r.json();}).then(data=>{if(Array.isArray(data)){entries=data;update();}}).catch(()=>{status.textContent='Puedes buscar las secciones principales. Algunas búsquedas detalladas podrían no estar disponibles temporalmente.';});

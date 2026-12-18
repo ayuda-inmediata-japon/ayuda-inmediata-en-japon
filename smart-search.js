@@ -259,7 +259,8 @@ const routes=[
 {label:'🚨 Emergencias y trámites',screen:'buscador',terms:['emergencias y tramites','orientacion y consultas']}
 ];
 const consultasUsuario=[
-{label:'🌊 Qué hacer durante un terremoto',href:'#ayuda-terremoto',terms:['terremoto','terremotos','sismo','sismos','seismo','temblor','temblores','esta temblando','hubo un temblor','que hacer si tiembla','que hacer si hay un terremoto','que hacer durante un terremoto']},
+{label:'¿Se deja propina en Japón? · Ficha práctica',href:'cuadernillo-japones-01.html#ficha-propinas',terms:['propina','propinas','dejar propina','propinas en japon','kokorozuke','心付け']},
+{label:'🌊 Qué hacer durante un terremoto',href:'#ayuda-terremoto',terms:['terremoto','terremotos','jishin','地震','sismo','sismos','seismo','temblor','temblores','esta temblando','hubo un temblor','que hacer si tiembla','que hacer si hay un terremoto','que hacer durante un terremoto']},
 {"label":"🎟️ Shinkansen Tōkaidō","href":"reservas.html#res-shinkansen-tokaido","terms":["Shinkansen Tōkaidō","shinkansen","tren bala","tokaido","tokio a osaka","tokio a kioto"]},
 {"label":"🎟️ Pases regionales de tren","href":"reservas.html#res-pases-regionales-de-tren","terms":["Pases regionales de tren","pases regionales","jr kansai wide","pase kyushu","pase hokkaido"]},
 {"label":"🎟️ Tokyo Subway Ticket","href":"reservas.html#res-tokyo-subway-ticket","terms":["Tokyo Subway Ticket","tokyo subway ticket","pase metro tokio","pase metro tokyo"]},
@@ -486,7 +487,8 @@ function update(){
  const unique=new Set(),labels=new Set();let shown=0;const best=hits[0]?.n||0;
  for(const h of hits){if(best>=1000&&q.length<4&&h.n<1000)continue;
  if(best>=180&&h.n<180)continue;if(/^reservas\.html#alojamiento-[a-z]/.test(h.url||''))h.label='🏨 Alojamientos en '+h.label.replace(/^🏨\s*/,'').replace(/^Alojamientos en /i,'');
- const label=norm(h.label);if(unique.has(h.url)||labels.has(label))continue;unique.add(h.url);labels.add(label);
+ const label=norm(h.label),key=h.url.replace(/^index\.html(?=#)/,'');
+ if(unique.has(key)||labels.has(label))continue;unique.add(key);labels.add(label);
  const a=document.createElement('a');a.href=h.url;a.textContent=h.label;a.addEventListener('click',ev=>{if(h.r.key||h.r.screen||h.r.weather){ev.preventDefault();go(h.r);}});results.append(a);if(++shown>=6)break;}
  if(!shown)contact();else status.textContent=shown===1?'Encontramos este apartado:':'Apartados relacionados con tu búsqueda:';
 }

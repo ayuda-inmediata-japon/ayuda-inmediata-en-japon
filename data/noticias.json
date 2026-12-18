@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-18T11:24:25.080613+00:00",
+  "updated_at": "2026-12-18T17:42:27.909971+00:00",
   "items": [
+    {
+      "id": "fc0fe16a5590cec62fb5",
+      "title": "気象庁と防災庁が会見 後発地震注意情報",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94102",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-18T17:38:21+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
+    {
+      "id": "d36050709b469c333015",
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-18T17:23:06+00:00",
+      "language": "ja",
+      "category_es": "Trámites y servicios"
+    },
+    {
+      "id": "0cf655a6a703ef1cda7c",
+      "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-18T16:42:13+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
+    {
+      "id": "d4486ee72eb59be6d08c",
+      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-18T15:48:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
+    {
+      "id": "2e24a8b77c537ae740d1",
+      "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-18T13:41:10+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "a7c4b05b1a1458406c55",
       "title": "自民 維新 税制改正大綱決定 私たちの暮らしは？ 地域は？",
@@ -225,54 +270,18 @@
       "published_at": "2026-11-21T06:08:00+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "2d26f19fbfc836a72164",
-      "title": "新築マンション 投機的な取り引き抑制を検討 来年度税制改正",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261121de79532",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-21T01:05:48+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "e58541f1b60485beed3a",
-      "title": "物価高 アイスは値上げ 居酒屋やピザ店は低価格で 農家は悲鳴",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261120de78800",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-20T10:02:00+00:00",
-      "language": "ja",
-      "category_es": "Costo de vida"
-    },
-    {
-      "id": "9a6742e197b9285c42d6",
-      "title": "【地震情報】熊本県で震度5弱 熊本地震の一連 1週間程度は注意",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78097",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-19T02:46:30+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "c053901d1ed59f102246",
-      "title": "来年度税制改正 東京と地方の偏在是正など論点 自民税制調査会",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78073",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-18T20:31:00+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "f3289850e1842a0e128e",
-      "title": "“M9.9”誤った緊急地震速報 背景に二重のエラー 気象庁が修正",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261117de76926",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-17T03:16:19+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [
+    {
+      "id": "d36050709b469c333015",
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-18T17:23:06+00:00",
+      "language": "ja",
+      "category_es": "Trámites y servicios"
+    },
     {
       "id": "a7c4b05b1a1458406c55",
       "title": "自民 維新 税制改正大綱決定 私たちの暮らしは？ 地域は？",

@@ -497,6 +497,6 @@ if(secondaryBtn)secondaryBtn.addEventListener('click',useMainSearch,true);
 if(secondary)secondary.addEventListener('keydown',ev=>{if(ev.key==='Enter')useMainSearch(ev);},true);
 input.addEventListener('input',update);
 form.addEventListener('submit',ev=>{ev.preventDefault();const first=results.querySelector('a');if(first&&first.parentElement===results)first.click();else update();});
-fetch('search-index.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('index');return r.json();}).then(data=>{if(Array.isArray(data)){entries=data;update();}}).catch(()=>{status.textContent='Puedes buscar las secciones principales. Algunas búsquedas detalladas podrían no estar disponibles temporalmente.';});
+fetch('search-index.json?v=20261218',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('index');return r.json();}).then(data=>{if(Array.isArray(data)){entries=data;update();}}).catch(()=>{status.textContent='Puedes buscar las secciones principales. Algunas búsquedas detalladas podrían no estar disponibles temporalmente.';});
 if(new URLSearchParams(location.search).has('buscar')){setTimeout(()=>{input.focus({preventScroll:true});form.scrollIntoView({block:'center'});},180);}
 })();

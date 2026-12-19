@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-19T17:37:02.309565+00:00",
+  "updated_at": "2026-12-19T21:14:28.091704+00:00",
   "items": [
+    {
+      "id": "efb2ed2e054811144c27",
+      "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94390",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-19T20:38:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "8bebf6e8ce8a34fdd525",
       "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
@@ -261,15 +270,6 @@
       "published_at": "2026-11-24T05:39:41+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "e3c50bc58d9cd3516fcf",
-      "title": "【地震情報】熊本県で震度3 津波の心配なし",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261122de80074",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-22T18:19:05+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [

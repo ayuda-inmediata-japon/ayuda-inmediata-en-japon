@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-19T21:14:28.091704+00:00",
+  "updated_at": "2026-12-19T23:52:57.189558+00:00",
   "items": [
+    {
+      "id": "8783be969a60eb02772f",
+      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-19T23:20:24+00:00",
+      "language": "ja",
+      "category_es": "Transporte y aeropuertos"
+    },
     {
       "id": "efb2ed2e054811144c27",
       "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
@@ -259,15 +268,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261127de82796",
       "source": "NHK Noticias",
       "published_at": "2026-11-27T14:43:30+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "593b810c9ac3b15cf8e5",
-      "title": "消費税減税法案めぐり 立民が最大5万円給付など対案を国会提出",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261124de80414",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-24T05:39:41+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
     }

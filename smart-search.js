@@ -4,6 +4,7 @@ const form=document.getElementById('aij-global-form'),input=document.getElementB
 if(!form||!input||!status||!results)return;
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
 const routes=[
+{label:'🐉 Las aventuras de Gabu en Japón · Capítulo 1',href:'videoteca.html#video-gabu-capitulo-1',terms:['gabu','ガブ','aventuras de gabu','dragon gabu','capitulo 1 gabu','gabu llego a japon','gabu aeropuerto','gabu escalera mecanica','video gabu']},
 {label:'🏪 Calentar comida en el konbini: frases para el bentō',href:'cuadernillo-japones-01.html#ficha-calentar-bento',terms:['calentar comida','calentar la comida','bentō','calentar bento','calentar el bento','atatamete kudasai','温めてください']},
 {label:'🆘 Ayuda inmediata',screen:'buscador',terms:['ayuda','ayudar','necesito ayuda','ayuda inmediata','auxilio','orientacion','consulta']},
 {label:'🪭 Curso japonés · Abanico de lecciones y ejercicios',href:'curso-japones-principiantes.html',terms:['curso japones','aprender japones','estudiar japones','clases japones','japones desde cero','clases de idioma japones','idioma japones','lecciones japones','ejercicios japones','practicar japones','japones practico','frases japonesas','clase de japones','repaso japones','curso japones gratis','pronunciacion japonesa','romaji','hiragana','katakana']},

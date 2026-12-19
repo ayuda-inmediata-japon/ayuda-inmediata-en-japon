@@ -669,6 +669,25 @@ details.subtema-card, #resultado, #resultadoContent > section,
   #inicio #arrowDown{margin:3px auto!important}
 }
 </style>
+<style id="aij-portada-compacta-20261220">
+#inicio #aij-accesos-portada,#inicio #aij-novedades-portada{display:grid;width:100%;max-width:520px;box-sizing:border-box;gap:5px}
+#inicio #aij-accesos-portada{grid-template-columns:repeat(3,minmax(0,1fr))}
+#inicio #aij-novedades-portada{grid-template-columns:repeat(2,minmax(0,1fr))}
+#inicio #aij-accesos-portada a,#inicio #aij-novedades-portada a{display:flex;align-items:center;justify-content:center;gap:3px;min-height:44px;padding:4px 3px;box-sizing:border-box;border:1px solid #86b5a9;border-radius:10px;background:#102b27;color:#fff;font-size:clamp(12px,3.5vw,16px);font-weight:750;line-height:1.2;text-decoration:none;text-align:center;overflow-wrap:anywhere}
+#inicio #aij-accesos-portada a:focus-visible,#inicio #aij-novedades-portada a:focus-visible{outline:3px solid #ffe7a0;outline-offset:2px}
+@media(max-width:600px){
+#inicio.hero{padding:5px 9px 8px!important;min-height:0!important;height:auto!important}
+#inicio .hero-content{gap:5px!important;padding:0!important;min-height:0!important}
+#inicio .aij-banner-2026{width:min(100%, 29svh, 310px)!important;margin:0 auto!important;border-radius:8px!important}
+#inicio h1{font-size:clamp(18px,5vw,22px)!important;margin:0!important;line-height:1.15!important}
+#inicio #aij-search-home{margin:0!important;padding:6px 8px!important}
+#inicio #aij-search-home h2{font-size:16px!important}
+#inicio #arrowDown{margin:0!important;min-height:44px!important}
+#inicio #aij-redes-portada{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:0!important;padding:0!important}
+#inicio #aij-redes-portada a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:2px!important;font-size:12px!important}
+#inicio #aij-panel-guias{margin:0!important}
+}
+</style>
 </head>
 
 <body>
@@ -698,11 +717,14 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <form id="aij-global-form" role="search"><input id="aij-global-input" type="search" autocomplete="off" placeholder="Ej.: robo, policía, hotel, visa…" aria-label="Buscar información en toda la página" required><button type="submit">Buscar</button></form>
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
 </section>
+<nav id="aij-accesos-portada" aria-label="Accesos rápidos">
+<a href="noticias.html">📰 Noticias</a><a href="#ayuda-emergencias">🚨 Emergencias</a><a href="turismo.html">🗾 Turismo</a><a href="#ayuda-tramites">📋 Trámites</a><a href="japones.html">📚 Japonés</a><a href="videoteca.html">🎬 Videoteca</a>
+</nav>
       <button id="arrowDown" class="arrow hero-continue" type="button" aria-controls="pantallaTurismo">
         Ver todas las secciones →
       </button>
+<div id="aij-novedades-portada" aria-label="Novedades"><a href="noticias.html">📰 Últimas noticias <span aria-hidden="true">›</span></a><a href="videoteca.html">🎬 Videos recientes <span aria-hidden="true">›</span></a></div>
 <nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
-  <a href="videoteca.html">Videoteca</a>
   <a href="https://www.youtube.com/@AyudaInmediataJapon" target="_blank" rel="noopener noreferrer">YouTube</a>
   <a href="https://www.facebook.com/104010165228800" target="_blank" rel="noopener noreferrer">Facebook</a>
   <a href="https://www.tiktok.com/@ayudainmediataenjp" target="_blank" rel="noopener noreferrer">TikTok</a>

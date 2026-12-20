@@ -811,6 +811,23 @@ details.subtema-card, #resultado, #resultadoContent > section,
  #inicio.hero:not(.aij-index-view) #aij-redes-portada a svg{width:20px;height:20px}
 }
 </style>
+<style id="aij-portada-ajuste-altura">
+#inicio.hero:not(.aij-index-view){padding-block:5px 8px!important}
+#inicio.hero:not(.aij-index-view) .hero-content{gap:5px!important;justify-content:flex-start!important;min-height:0!important}
+#inicio.hero:not(.aij-index-view) #aij-japan-clock{margin-block:0!important}
+#inicio.hero:not(.aij-index-view) .hero-sub.aij-course-note{margin-block:0!important}
+#inicio.hero:not(.aij-index-view) .hero-content>.aij-dynamic-hero{height:clamp(108px,17svh,162px)!important}
+#inicio.hero:not(.aij-index-view) #aij-search-home{margin:0 auto!important;padding:6px 8px!important}
+#inicio.hero:not(.aij-index-view) #aij-search-home h2{margin:0 0 4px!important;font-size:clamp(1rem,2.5vw,1.3rem)!important}
+#inicio.hero:not(.aij-index-view) #aij-global-status:empty{margin:0!important}
+#inicio.hero:not(.aij-index-view) #aij-global-form :is(input,button){font-size:1rem!important;min-height:44px!important;padding-block:5px!important}
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon>summary,#aij-abrir-tarjetas,#aij-indice-portada>summary,#aij-panel-guias>summary){min-height:44px!important;padding-block:5px!important}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view) .hero-content{gap:4px!important}
+ #inicio.hero:not(.aij-index-view) .hero-content>.aij-dynamic-hero{height:clamp(93px,15svh,127px)!important}
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada{gap:4px}
+}
+</style>
 </head>
 
 <body>
@@ -1099,6 +1116,12 @@ details.subtema-card, #resultado, #resultadoContent > section,
           🚆 Transporte
         </button>
 
+<!-- INICIO: TRABAJO EN JAPÓN -->
+<a href="trabajo.html" class="chip"
+   style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;">
+  💼 Trabajo en Japón
+</a>
+<!-- FIN: TRABAJO EN JAPÓN -->
         <button class="chip" type="button" data-key="salud">
           🏥 Salud
         </button>
@@ -1115,13 +1138,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
           🏠 Vida diaria
         </button>
 
-<!-- INICIO: TRABAJO EN JAPÓN -->
-<a href="trabajo.html" class="chip"
-   style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;">
-  💼 Trabajo en Japón
-</a>
-<!-- FIN: TRABAJO EN JAPÓN -->
-<a id="aij-vida-noticias" href="noticias.html" class="chip">📰 Noticias útiles</a>
+
 
         <button class="chip" type="button" data-key="tramites">
           📄 Trámites
@@ -1132,6 +1149,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
         style="grid-column:1 / -1;justify-self:center;width:50%;box-sizing:border-box;">
   🧰 Servicios
 </button>
+<a id="aij-vida-noticias" href="noticias.html" class="chip">📰 Noticias útiles</a>
 
       </div>
 

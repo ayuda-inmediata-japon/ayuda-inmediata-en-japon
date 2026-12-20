@@ -4365,8 +4365,12 @@ airbnb: "alojamiento",
     if (tituloTramites) {
       tituloTramites.setAttribute("tabindex", "-1");
       tituloTramites.focus({preventScroll:true});
-      resultado.scrollIntoView({behavior:"instant",block:"start"});
-    } else resultado.scrollIntoView({behavior:"smooth",block:"start"});
+    }
+    if (buscadorTramites?.matches(".aij-guia-portada,.aij-vida-vista")) {
+      window.scrollTo({top:0,behavior:"instant"});
+    } else {
+      resultado.scrollIntoView({behavior:tituloTramites ? "instant" : "smooth",block:"start"});
+    }
   };
 
 const mostrarNoEncontrado = () => {

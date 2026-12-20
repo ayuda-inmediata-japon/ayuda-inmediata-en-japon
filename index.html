@@ -734,6 +734,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 @media(max-width:350px){#inicio .aij-index-columns{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style id="aij-tarjetas-ayuda">
+#buscador:is(.aij-guia-portada,.aij-vida-vista){padding-top:clamp(20px,4vw,32px)!important}
 #buscador.aij-guia-portada>.panel>:not(style):not(#resultado){display:none!important}
 #buscador.aij-guia-portada #resultado:not(.oculto){display:flex;flex-direction:column;margin-top:0}
 #buscador.aij-guia-portada #resultado .resultado-head{order:1;border:0;padding:.25rem 1rem 1rem}
@@ -1500,7 +1501,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261220-tramites"></script>
+  <script src="app.js?v=20261220-titulos-portada"></script>
 
   <!-- Service Worker -->
   <script>
@@ -1780,7 +1781,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   const button=Array.from(document.querySelectorAll('.chip[data-key]')).find(b=>b.dataset.key===route[0]);
   if(!button)return;
   showHelp();button.click();result.classList.remove('oculto');
-  if(document.getElementById('buscador').classList.contains('aij-guia-portada')) document.getElementById('volverBtn').textContent='← Volver a la portada';
+  const vistaGuiaPortada=document.getElementById('buscador').classList.contains('aij-guia-portada');
+  if(vistaGuiaPortada) document.getElementById('volverBtn').textContent='← Volver a la portada';
   const footer=document.getElementById('aijLegalFooter');if(footer)footer.style.display='none';
   const details=Array.from(content.querySelectorAll('details'));
   const selected=route[1]?details.find(d=>{const s=d.querySelector('summary');return s&&normalize(s.textContent).includes(normalize(route[1]));}):null;
@@ -1788,7 +1790,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   decorate();
   requestAnimationFrame(()=>requestAnimationFrame(()=>{
    const target=selected||content.querySelector('h2')||result;
-   target.setAttribute('tabindex','-1');target.focus({preventScroll:true});target.scrollIntoView({block:'start',behavior:'instant'});
+   target.setAttribute('tabindex','-1');
+   target.focus({preventScroll:true});
+   if(vistaGuiaPortada&&!selected) window.scrollTo({top:0,behavior:'instant'});
+   else target.scrollIntoView({block:'start',behavior:'instant'});
   }));
  }
  content.addEventListener('click',event=>{

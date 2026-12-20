@@ -719,8 +719,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio .aij-index-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
 #inicio .aij-index-columns ul{display:flex;flex-direction:column;gap:.38rem;min-width:0;list-style:none;margin:0;padding:0}
 #inicio .aij-index-columns li{list-style:none;margin:0;padding:0;min-width:0}
-#inicio .aij-index-columns a,#inicio #aij-indice-volver{display:flex;align-items:center;box-sizing:border-box;min-height:48px;padding:.5em .65em;border:1px solid #84ad9b;border-radius:8px;background:#deede5;color:#16362d;font:inherit;font-size:1rem;font-weight:700;line-height:1.25;overflow-wrap:break-word;text-decoration:underline;text-underline-offset:.14em;text-align:left}
-#inicio #aij-indice-volver{margin:.65rem auto 0;background:#163e34;color:#fff;cursor:pointer}
+#inicio .aij-index-columns a{display:flex;align-items:center;box-sizing:border-box;min-height:48px;padding:.5em .65em;border:1px solid #84ad9b;border-radius:8px;background:#deede5;color:#16362d;font:inherit;font-size:1rem;font-weight:700;line-height:1.25;overflow-wrap:break-word;text-decoration:underline;text-underline-offset:.14em;text-align:left}
 #inicio .aij-home-disclosure>summary:focus-visible,#inicio #aij-weather :is(button,select,a,summary):focus-visible{outline:3px solid #e3a92f;outline-offset:3px}
 #inicio .aij-index-panel :is(a,button):focus-visible{outline:3px solid #145643;outline-offset:2px}
 #inicio #aij-clima-portada #aij-weather{width:100%;max-width:none;margin:.4rem 0 0!important;padding:.75rem!important;font-size:1rem!important;line-height:1.45!important}
@@ -755,10 +754,14 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio.hero.aij-index-view .hero-content{gap:0!important;min-height:0!important}
 #inicio.hero.aij-index-view .hero-content > :not(.aij-active-curtain){display:none!important}
 #inicio.hero.aij-index-view #aij-indice-portada{max-width:740px}
+#inicio.hero.aij-index-view:has(#aij-indice-portada.aij-active-curtain) #aij-japan-clock{display:block!important}
+#inicio.hero.aij-index-view:has(#aij-indice-portada.aij-active-curtain) #aij-redes-portada{display:grid!important}
+#inicio.hero.aij-index-view #aij-indice-portada.aij-active-curtain>summary{display:none}
+@media(max-width:600px){#inicio.hero.aij-index-view #aij-indice-portada .aij-index-columns ul{gap:3px}}
 #inicio.hero.aij-index-view .aij-index-panel{padding:clamp(8px,1.6vw,14px)}
 #inicio.hero.aij-index-view .aij-index-panel h2{margin:.5rem 0;scroll-margin-top:.7rem}
 #inicio.hero.aij-index-view .aij-index-columns ul{gap:4px}
-#inicio #aij-indice-portada-volver{display:flex;align-items:center;box-sizing:border-box;min-height:48px;padding:.38em .7em;border:1px solid #437667;border-radius:8px;background:#fff;color:#16362d;font:inherit;font-size:1rem;font-weight:730;line-height:1.25;cursor:pointer;text-align:left}
+#inicio #aij-indice-portada-volver{display:flex;align-items:center;box-sizing:border-box;min-height:48px;margin:.45rem auto 0;padding:.38em .7em;border:1px solid #437667;border-radius:8px;background:#163e34;color:#fff;font:inherit;font-size:1rem;font-weight:730;line-height:1.25;cursor:pointer;text-align:left}
 #inicio #aij-indice-portada-volver:focus-visible,#inicio #aij-titulo-indice:focus-visible{outline:3px solid #145643;outline-offset:2px}
 @media(max-width:600px){
  #inicio.hero:not(.aij-index-view) .hero-content{gap:4px!important}
@@ -933,10 +936,9 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <details id="aij-indice-portada" class="aij-home-disclosure">
   <summary>Ver todas las secciones</summary>
   <div class="aij-index-panel">
-    <button id="aij-indice-portada-volver" type="button">← Volver a la portada</button>
     <h2 id="aij-titulo-indice" tabindex="-1">Índice de la guía (A–Z)</h2>
     <nav class="aij-index-columns" aria-labelledby="aij-titulo-indice"><ul><li><a href="apoyo.html">Apoyar la guía</a></li><li><a href="japones.html">Aprende japonés</a></li><li><a href="comentarios.html">Comentarios y sugerencias</a></li><li><a href="tax-free.html">Compras sin impuesto</a></li><li><a href="descubre-japon.html">Cultura e historia</a></li><li><a href="estudiar-trabajar.html">Educación y estudios</a></li><li><a href="#ayuda-emergencias">Emergencias</a></li><li><a href="ingles.html">Guía en inglés</a></li><li><a id="aij-indice-guias" href="#aij-panel-guias">Guías prácticas y contacto</a></li><li><a href="noticias.html">Noticias útiles en Japón</a></li></ul><ul><li><a href="nuestro-compromiso.html">Nuestro compromiso</a></li><li><a href="planifica.html">Planifica tu viaje</a></li><li><a href="reservas.html">Reservas</a></li><li><a href="seguros.html">Salud y seguros</a></li><li><a href="trabajo.html">Trabajo</a></li><li><a href="vida-tramites.html">Trámites y documentos</a></li><li><a href="turismo.html">Turismo</a></li><li><a href="videoteca.html">Videoteca</a></li><li><a href="#buscador">Vivir en Japón</a></li></ul></nav>
-    <button id="aij-indice-volver" type="button">↑ Volver al buscador</button>
+    <button id="aij-indice-portada-volver" type="button">← Volver a la portada</button>
   </div>
 </details>
 <details id="aij-panel-guias" class="aij-portada-bloque">
@@ -967,7 +969,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <script>
   {
     const home = document.getElementById('inicio');
-    const searchTitle = document.getElementById('aij-titulo-buscador');
     const panels = [
       {id:'clima-en-japon', heading:'#aij-weather h2', back:'#aij-clima-volver'},
       {id:'aij-indice-portada', heading:'#aij-titulo-indice', back:'#aij-indice-portada-volver'},
@@ -1038,14 +1039,12 @@ details.subtema-card, #resultado, #resultadoContent > section,
         if (anchor && active === p && !byHash(anchor.getAttribute('href'))) show(null);
       });
     }
-    const index = panels.find(p => p.id === 'aij-indice-portada');
     document.getElementById('aij-indice-guias').addEventListener('click', event => {
       if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       history.pushState({...history.state, aijCurtainEntry:'aij-panel-guias', aijGuiasFromIndex:true}, '', '#aij-panel-guias');
       show(byHash(location.hash));
     });
-    document.getElementById('aij-indice-volver').addEventListener('click', () => close(index, searchTitle));
     function syncCurtain() {
       const next = byHash(location.hash);
       if (next) {

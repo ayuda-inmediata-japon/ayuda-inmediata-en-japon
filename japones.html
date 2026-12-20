@@ -76,19 +76,33 @@
 <style id="aij-readable-links">.jpn-page .accordion-content a:not(.resource-btn):not(.traductor-btn):not(.final-btn),.jpn-page .resource-card a:not(.resource-btn):not(.traductor-btn):not(.final-btn){color:#8ed2ff!important;text-decoration:underline;text-underline-offset:3px}.jpn-page .accordion-content a:not(.resource-btn):visited,.jpn-page .resource-card a:not(.resource-btn):visited{color:#b7dfff!important}</style>
 <link rel="stylesheet" href="cortinas-aij.css?v=2">
 <script src="cortinas-aij.js?v=4" defer></script>
+<style id="jpn-indice-simple">
+#jpn-entrada{text-align:left;margin:.2rem 0 .8rem}
+#jpn-entrada h1{text-align:left;margin:.35rem 0;font-size:clamp(1.4rem,3.8vw,1.9rem);line-height:1.22}
+#jpn-entrada p{font-size:1rem;line-height:1.48;margin:.28rem 0}
+#jpn-indice{display:block;width:100%}
+.jpn-indice-panel{border:1px solid #82ae9c;border-radius:14px;background:#152a25;margin:.5rem 0;color:#f2fbf6}
+.jpn-indice-panel>summary{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:48px;padding:.68rem .85rem;font-size:1.04rem;line-height:1.3;font-weight:800;cursor:pointer;list-style:none}
+.jpn-indice-panel>summary::-webkit-details-marker{display:none}
+.jpn-indice-panel>summary::after{content:"⌄";color:#a9f4b9}
+.jpn-indice-panel[open]>summary::after{content:"⌃"}
+.jpn-indice-contenido{padding:.35rem .72rem .55rem}
+.jpn-indice-contenido .accordion-list{margin:0}
+#jpn-pie{margin:1rem 0}
+#jpn-pie>nav{display:flex;flex-wrap:wrap;gap:.45rem}
+#jpn-pie>nav a{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:.4rem .62rem;border:0;border-radius:8px;background:transparent;color:#b5edd8;font:inherit;text-decoration:underline}
+#jpn-pie #jpn-compartir{margin-top:.6rem}
+#jpn-entrada,#jpn-indice,#jpn-pie{max-width:760px;margin-inline:auto}
+:is(#jpn-indice,#jpn-pie) :focus-visible{outline:3px solid #f6d789;outline-offset:2px}
+#aij-zoom.aij-cortina-oculta[open]{display:flex!important}
+</style>
 </head>
 <body id="top">
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
-<style id="aij-return-search-style">#aij-return-search{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9990;background:#102c29;color:#fff;border:1px solid #d3e8db;border-radius:22px;padding:9px 13px;font:600 13px/1.3 system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 12px #0006}#aij-return-search:focus-visible{outline:3px solid #f9ce62}body{padding-bottom:55px}</style>
-<a id="aij-return-search" href="index.html?buscar=1#inicio" aria-label="Volver al buscador de Ayuda Inmediata en Japón">🔎 Volver al buscador</a>
-
 <main class="jpn-page">
-<a class="back-btn" href="index.html">⬅ Volver al inicio</a>
-<section id="cuadernillo-de-practica" aria-labelledby="titulo-cuadernillo" style="background:#121e20;border:1px solid #3f8771;border-radius:18px;padding:18px;margin-bottom:20px">
-<h2 id="titulo-cuadernillo" style="color:#a7efb6;margin-top:0">Cuadernillo de práctica</h2>
-<p>Prácticas para los vídeos 1 a 4 de la serie <i>Japonés para la vida diaria</i>. Repasa frases, completa diálogos y revisa tus respuestas.</p>
-<div class="lesson-actions"><a class="resource-btn" href="cuadernillo-japones-01.html">Abrir el cuadernillo</a><a class="resource-btn" href="cuadernillo-japones-01.pdf" download>Descargar PDF A4</a></div>
-</section>
+<header id="jpn-entrada"><h1>🗣️ Aprende japonés práctico</h1><p>Elige una lección, una frase o una práctica.</p></header>
+<nav id="jpn-indice" aria-label="Elige qué quieres aprender">
+<details id="empezar-curso" class="jpn-indice-panel"><summary>Empieza el curso</summary><div class="jpn-indice-contenido">
 <section aria-label="Curso y vídeos" style="background:#121e20;border:1px solid #3f8771;border-radius:18px;padding:18px;margin-bottom:20px">
 <h2 style="color:#a7efb6;margin-top:0">🇯🇵 Curso gratuito de japonés para principiantes</h2>
 <p>Empieza desde cero y sigue las lecciones <strong>en orden</strong>, con tres expresiones por tema, explicaciones, ejemplos y ejercicios resueltos. Los vídeos están organizados aparte.</p>
@@ -106,38 +120,6 @@
 <a class="resource-btn" href="curso-japones-principiantes.html#leccion-11">🆘 Emergencias</a>
 </div></details>
 </section>
-<section class="hero-jpn">
-<h1>🗣️ Aprende japonés práctico</h1>
-<p>Guía sencilla y ampliable para aprender japonés útil para la vida diaria en Japón.</p>
-<img alt="Aprender japonés práctico" class="hero-img" src="Img/aprendejapones.webp"/>
-</section>
-
-<details id="estudiar-japones-japon" class="accordion-card" style="border-color:#4b9e85;scroll-margin-top:16px"><summary>🎓 Venir a Japón a estudiar japonés y trabajar</summary><div class="accordion-content"><p>Si quieres estudiar en una escuela de japonés en Japón, consulta cómo elegir un instituto autorizado, solicitar el visado de estudiante, calcular costos y alojamiento, obtener becas y trabajar a tiempo parcial con el permiso correspondiente.</p><p><a href="estudiar-trabajar.html#escuelas">🏫 Escuelas de japonés y directorios oficiales</a></p><p><a href="estudiar-trabajar.html#estudiante">📋 Requisitos y documentación para la visa</a></p><p><a href="estudiar-trabajar.html#arubaito">💼 Trabajar mientras estudias</a></p><p><a href="estudiar-trabajar.html#working-holiday">🌏 Alternativa Working Holiday si tu país tiene convenio</a></p></div></details>
-
-<!-- AIJ-ARTICULO-JAPONES-VIDA-2026: bloque independiente, ampliable -->
-<details id="japones-para-vivir-trabajar" class="accordion-card" style="border-color:#4b9e85;scroll-margin-top:16px" open>
-<summary>🇯🇵 ¿Por qué aprender japonés para vivir y trabajar?</summary>
-<div class="accordion-content">
-<p><strong>Vivir en Japón sin dominar el idioma es posible, pero comprender japonés nos da independencia, seguridad y más oportunidades.</strong> No se trata de hablar perfectamente ni de renunciar a nuestra cultura. Se trata de poder entender, preguntar y expresar lo que necesitamos.</p>
-<h3>🏭 1. En el trabajo: seguridad y confianza</h3>
-<p>Comprender instrucciones, horarios, cambios de tarea, avisos de peligro y normas de seguridad ayuda a prevenir errores y accidentes. Si una indicación no quedó clara, es mejor pedir que la repitan que contestar «wakarimashita» (entendido) sin haber comprendido.</p>
-<p>El idioma también facilita explicar problemas, plantear dudas, aprender nuevas tareas y aspirar a puestos con más responsabilidad. No garantiza un ascenso ni sustituye los derechos laborales.</p>
-<h3>🏥 2. Salud y emergencias</h3>
-<p>En una consulta médica, saber describir síntomas, alergias, medicamentos y antecedentes facilita la comunicación. Ante una emergencia, entender las indicaciones y saber pedir ayuda puede ser especialmente importante. Cuando el asunto sea complejo, solicita intérprete o apoyo profesional; no improvises con información que no comprendes.</p>
-<h3>🏢 3. Trámites y vida cotidiana</h3>
-<p>Leer avisos de la municipalidad, cartas del seguro, documentos escolares, instrucciones de transporte, contratos y normas de separación de basura permite resolver más asuntos sin depender siempre de otra persona. Antes de firmar un documento, pide una explicación o traducción si no lo entiendes.</p>
-<h3>🤝 4. Vecinos, costumbres y convivencia</h3>
-<p>Saludar, comprender normas del edificio o del barrio y preguntar con respeto puede reducir malentendidos. Conocer costumbres japonesas ayuda a convivir, pero adaptarse no significa aceptar abusos ni perder la propia identidad.</p>
-<h3>⚖️ 5. Malentendidos no son lo mismo que discriminación</h3>
-<p>Una instrucción mal comprendida puede causar conflictos, pero <strong>no todos los problemas son culpa del idioma</strong>. La discriminación, el acoso y el trato injusto existen y no deben justificarse por no hablar japonés. Si te sientes perjudicado, anota lo sucedido, conserva mensajes y busca orientación apropiada.</p>
-<h3>🗣️ Frases para empezar hoy</h3>
-<div class="phrase-box"><p><strong>すみません、もう一度お願いします。</strong><br><em>Sumimasen, mō ichido onegaishimasu.</em><br>Disculpe, ¿puede repetirlo?</p><p><strong>ゆっくり話してください。</strong><br><em>Yukkuri hanashite kudasai.</em><br>Por favor, hable despacio.</p><p><strong>よく分かりません。</strong><br><em>Yoku wakarimasen.</em><br>No lo entiendo bien.</p><p><strong>確認してもいいですか。</strong><br><em>Kakunin shite mo ii desu ka.</em><br>¿Puedo confirmarlo?</p><p><strong>日本語を勉強しています。</strong><br><em>Nihongo o benkyō shite imasu.</em><br>Estoy estudiando japonés.</p></div>
-<h3>📅 Un plan sencillo y sostenible</h3>
-<ol><li>Aprende cinco palabras relacionadas con tu trabajo o tu vida cotidiana cada semana.</li><li>Practica una frase útil al día en una situación real.</li><li>Escucha japonés breve, repite en voz alta y comprueba lo que entendiste.</li><li>Guarda las palabras que no comprendiste y pregúntalas después.</li><li>Avanza paso a paso: la constancia importa más que memorizar mucho de golpe.</li></ol>
-<p><strong>🎬 Vídeo de Muse:</strong> «Vivir en Japón sin hablar japonés: el precio de no comprender». <a href="videoteca.html#video-vivir-sin-japones">Encuentra el vídeo completo y el Short en nuestra Videoteca</a>.</p>
-<p class="hint">Esta guía es educativa y se ampliará con nuevas lecciones, situaciones laborales, expresiones y vídeos. No sustituye asesoría médica, legal o laboral.</p>
-</div></details>
-<!-- FIN AIJ-ARTICULO-JAPONES-VIDA-2026 -->
 <details id="leccion-01-konbini" class="accordion-card" style="border-color:#d9b55b;scroll-margin-top:12px"><summary>🎬 Lección 1 · En el konbini</summary><div class="resource-card">
 <h2>🎬 Japonés para la vida diaria</h2><h3>Lección 1 · Cómo comprar en un konbini</h3>
 <p>Nivel principiante · Aprende a pedir un producto y responder cuando te ofrecen una bolsa. Un konbini (コンビニ) es una tienda de conveniencia.</p>
@@ -158,80 +140,9 @@
 <details class="accordion-card"><summary>📝 Ejercicio: completa la frase</summary><div class="accordion-content"><p>Para pedir «Esto, por favor», ¿qué palabra falta en これを＿＿＿?</p><p>Respuesta: ください (kudasai).</p></div></details>
 <h3>Información relacionada</h3><ul><li><a href="index.html#ayuda-konbini">Servicios de los konbini en Japón</a></li><li><a href="index.html#ayuda-comida">Dónde comer barato</a></li><li><a href="videoteca.html">Todos nuestros vídeos educativos</a></li></ul>
 <p class="hint">Actualizado: 22 de noviembre de 2026 · Ayuda Inmediata en Japón</p></div></div></details>
-<div class="accordion-list">
-<details class="accordion-card">
-<summary>🇯🇵 ¿Qué es el japonés?</summary>
-<div class="accordion-content">
-<p>El japonés utiliza <strong>Hiragana</strong>, <strong>Katakana</strong> y <strong>Kanji</strong>.</p>
-<p>Aprender poco a poco y usar frases prácticas ayuda mucho en trenes, hospitales, tiendas, restaurantes y trámites.</p>
-</div>
-</details>
-<details class="accordion-card" id="guia-ilustrada">
-<summary>📘 Guía didáctica ilustrada</summary>
-<div class="accordion-content">
-<p>Lecciones visuales con japonés, pronunciación en rōmaji y significado en español.</p>
-<div class="resource-card">
-<h3>Lección 1 · Saludos básicos</h3>
-<img alt="Saludos básicos en japonés" class="lesson-img" src="Img/saludosbasicos.webp"/>
-<!-- AIJ-LECCION-1-ACCIONES -->
-<div class="lesson-actions">
-<a class="resource-btn download-btn" download="japones-saludos-ayuda-inmediata.webp" href="Img/saludosbasicos.webp">⬇️ Descargar imagen de saludos</a>
-<a class="resource-btn back-lesson-btn" href="#guia-ilustrada">⬅ Volver a la guía</a>
-</div>
-<p class="hint">Toca la imagen para ampliarla. Si tu teléfono la abre en vez de descargarla, mantén presionada la imagen y elige «Guardar en Fotos» o «Guardar imagen», según tu navegador. Después usa «Volver a la guía».</p>
-</div>
-<div class="resource-card">
-<h3>Lección 2 · Partículas básicas</h3>
-<img alt="Partículas básicas en japonés" class="lesson-img" src="Img/particulasbasicas.webp"/>
-<!-- AIJ-LECCION-2-ACCIONES -->
-<div class="lesson-actions">
-<a class="resource-btn download-btn" download="japones-particulas-ayuda-inmediata.webp" href="Img/particulasbasicas.webp">⬇️ Descargar imagen de partículas</a>
-<a class="resource-btn back-lesson-btn" href="#guia-ilustrada">⬅ Volver a la guía</a>
-</div>
-<p class="hint">Toca la imagen para ampliarla. Si tu teléfono la abre en vez de descargarla, mantén presionada la imagen y elige «Guardar en Fotos» o «Guardar imagen», según tu navegador. Después usa «Volver a la guía».</p>
-</div>
-<div class="resource-card">
-<h3>Lección 3 · Vocabulario básico</h3>
-<img alt="Vocabulario básico en japonés" class="lesson-img" src="Img/vocabulariobasico.webp"/>
-<!-- AIJ-LECCION-3-ACCIONES -->
-<div class="lesson-actions">
-<a class="resource-btn download-btn" download="japones-vocabulario-ayuda-inmediata.webp" href="Img/vocabulariobasico.webp">⬇️ Descargar imagen de vocabulario</a>
-<a class="resource-btn back-lesson-btn" href="#guia-ilustrada">⬅ Volver a la guía</a>
-</div>
-<p class="hint">Toca la imagen para ampliarla. Si tu teléfono la abre en vez de descargarla, mantén presionada la imagen y elige «Guardar en Fotos» o «Guardar imagen», según tu navegador. Después usa «Volver a la guía».</p>
-</div>
-<div class="soon-note">Las lecciones ilustradas seguirán creciendo. Mientras tanto, encontrarás explicaciones y frases completas en las secciones de abajo.</div>
-<div class="material-note">Materiales propios de <strong>Ayuda Inmediata en Japón</strong>. Uso personal conservando la marca y los derechos reservados.</div>
-</div>
-</details>
-<!-- INICIO: CURSO GRATUITO OFICIAL TSUNAHIRO -->
-<details class="accordion-card" id="curso-gobierno-japon">
-<summary>🇯🇵 Curso gratuito del Gobierno de Japón · TSUNAHIRO</summary>
-<div class="accordion-content">
-<p><strong>TSUNAHIRO</strong> (つながるひろがる にほんごでのくらし) es una plataforma pública de aprendizaje de japonés para la vida cotidiana, ofrecida por la Agencia para Asuntos Culturales de Japón.</p>
-<p>Está pensada especialmente para personas extranjeras que viven en Japón. Puedes practicar japonés mediante vídeos y situaciones habituales, como hacer compras, usar servicios y comunicarte en la comunidad.</p>
-<div class="resource-card">
-<h3>📚 ¿Qué encontrarás?</h3>
-<ul>
-<li>Lecciones organizadas por situaciones de la vida diaria.</li>
-<li>Vídeos y expresiones japonesas útiles.</li>
-<li>Una interfaz con apoyo en español para empezar con más facilidad.</li>
-</ul>
-<p class="hint">El contenido, las opciones de idioma y los niveles disponibles pueden cambiar en el sitio oficial.</p>
-</div>
-<a class="resource-btn" href="https://tsunagarujp.mext.go.jp/?lang_id=ES" target="_blank" rel="noopener noreferrer">▶ Comenzar el curso gratuito oficial en español</a>
-<p class="hint">El botón abre el sitio oficial en otra pestaña. No necesitas pagar a Ayuda Inmediata en Japón para utilizarlo. Nuestra página solo te orienta y enlaza al recurso público.</p>
-</div>
-</details>
-<!-- FIN: CURSO GRATUITO OFICIAL TSUNAHIRO -->
-<details class="accordion-card">
-<summary>🎓 Curso gratuito de NHK</summary>
-<div class="accordion-content">
-<p>NHK World Japan ofrece lecciones, audios y explicaciones sencillas.</p>
-<a class="resource-btn" href="https://www3.nhk.or.jp/nhkworld/es/learnjapanese/" rel="noopener noreferrer" target="_blank">🎓 Ir al curso gratuito de NHK</a>
-</div>
-</details>
-<details class="accordion-card">
+</div></details>
+<details id="frases-por-situacion" class="jpn-indice-panel"><summary>Frases por situación</summary><div class="jpn-indice-contenido">
+<div class="accordion-list"><details class="accordion-card">
 <summary>🗣️ Saludos y frases básicas</summary>
 <div class="accordion-content"><details id="art-sumimasen" class="aij-video-art"><summary>Sumimasen: una palabra muy útil</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Sumimasen: una palabra muy útil</h3><p><strong lang='ja'>すみません</strong> (Sumimasen) significa «disculpe» o «perdón». Sirve para pedir atención, pasar entre otras personas o disculparte por una pequeña molestia.</p><p>Para preguntar por una estación: すみません、駅はどこですか？ (Sumimasen, eki wa doko desu ka?).</p><p><b>En un restaurante.</b> Si necesitas llamar al personal, di <span lang="ja">すみません</span> con voz tranquila. Cuando se acerque, puedes continuar con <span lang="ja">お会計お願いします</span> (<em>Okaikei onegai shimasu</em>, «La cuenta, por favor»). <a href="#art-cuenta">Practicar cómo pedir la cuenta</a>.</p><p><a style="color:#8ed2ff" href="https://www.youtube.com/shorts/tbRyuLI8OlQ" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-sumimasen">← Videoteca</a></p></div></details>
 <div class="phrase-box"><p><strong>Español:</strong> Buenos días.</p><p><strong>Rōmaji:</strong> Ohayō gozaimasu.</p><p class="jp-big">おはようございます。</p></div>
@@ -239,16 +150,6 @@
 <div class="phrase-box"><p><strong>Español:</strong> Buenas noches.</p><p><strong>Rōmaji:</strong> Konbanwa.</p><p class="jp-big">こんばんは。</p></div>
 <div class="phrase-box"><p><strong>Español:</strong> Gracias.</p><p><strong>Rōmaji:</strong> Arigatō gozaimasu.</p><p class="jp-big">ありがとうございます。</p></div>
 <div class="phrase-box"><p><strong>Español:</strong> Disculpe / Perdón.</p><p><strong>Rōmaji:</strong> Sumimasen.</p><p class="jp-big">すみません。</p></div>
-</div>
-</details>
-<details class="accordion-card">
-<summary>🔤 Partículas básicas</summary>
-<div class="accordion-content">
-<div class="phrase-box"><p><strong>は (wa):</strong> marca el tema.</p><p class="jp-big">私は学生です。</p><p>Watashi wa gakusei desu. · Yo soy estudiante.</p></div>
-<div class="phrase-box"><p><strong>が (ga):</strong> marca el sujeto.</p><p class="jp-big">猫がいます。</p><p>Neko ga imasu. · Hay un gato.</p></div>
-<div class="phrase-box"><p><strong>を (o):</strong> marca el objeto directo.</p><p class="jp-big">りんごを食べます。</p><p>Ringo o tabemasu. · Como una manzana.</p></div>
-<div class="phrase-box"><p><strong>に (ni):</strong> destino o tiempo.</p><p class="jp-big">学校に行きます。</p><p>Gakkō ni ikimasu. · Voy a la escuela.</p></div>
-<div class="phrase-box"><p><strong>で (de):</strong> lugar o medio.</p><p class="jp-big">電車で行きます。</p><p>Densha de ikimasu. · Voy en tren.</p></div>
 </div>
 </details>
 <details class="accordion-card">
@@ -313,15 +214,133 @@
 <div class="phrase-box"><p>¿Dónde está el baño?</p><p>Toire wa doko desu ka?</p><p class="jp-big">トイレはどこですか？</p></div>
 <div class="phrase-box"><p>¿Puede mostrarme en el mapa?</p><p>Chizu de oshiete moraemasu ka?</p><p class="jp-big">地図で教えてもらえますか？</p></div>
 <div class="phrase-box"><p>¿Está lejos de aquí?</p><p>Koko kara tōi desu ka?</p><p class="jp-big">ここから遠いですか？</p></div></div></details>
-<details class="accordion-card"><summary>🈶 Kanji frecuentes</summary><div class="accordion-content"><p>No necesitas memorizar todos los kanji para empezar. Estos aparecen con frecuencia en lugares públicos.</p>
-<table class="jpn-mini-table"><tr><th>Kanji</th><th>Significado</th><th>Lectura habitual</th></tr><tr><td>駅</td><td>Estación</td><td>Eki</td></tr><tr><td>入口 / 出口</td><td>Entrada / salida</td><td>Iriguchi / deguchi</td></tr><tr><td>病院</td><td>Hospital</td><td>Byōin</td></tr><tr><td>薬局</td><td>Farmacia</td><td>Yakkyoku</td></tr><tr><td>禁止</td><td>Prohibido</td><td>Kinshi</td></tr><tr><td>注意</td><td>Precaución</td><td>Chūi</td></tr><tr><td>非常口</td><td>Salida de emergencia</td><td>Hijōguchi</td></tr><tr><td>営業中 / 準備中</td><td>Abierto / preparando (no atendiendo)</td><td>Eigyōchū / junbichū</td></tr></table>
-<p class="hint">La lectura puede cambiar según la palabra. Usa el significado y el contexto como primera ayuda.</p></div></details>
 <details class="accordion-card"><summary>📱 Frases para mostrar en pantalla</summary><div class="accordion-content"><p>Si no puedes pronunciar la frase, pulsa «Mostrar en grande» y enseña la pantalla. Estas frases son de uso cotidiano.</p>
 <div class="phrase-box"><p>Disculpe, no entiendo japonés.</p><p>Sumimasen, nihongo ga wakarimasen.</p><button class="phrase-show" data-phrase="すみません、日本語がわかりません。" type="button">すみません、日本語がわかりません。</button></div>
 <div class="phrase-box"><p>Por favor, hable más despacio.</p><p>Motto yukkuri hanashite kudasai.</p><button class="phrase-show" data-phrase="もっとゆっくり話してください。" type="button">もっとゆっくり話してください。</button></div>
 <div class="phrase-box"><p>¿Puede escribirlo?</p><p>Kaite moraemasu ka?</p><button class="phrase-show" data-phrase="書いてもらえますか？" type="button">書いてもらえますか？</button></div>
 <div class="phrase-box"><p>Necesito ayuda.</p><p>Tasukete kudasai.</p><button class="phrase-show" data-phrase="助けてください。" type="button">助けてください。</button></div>
-<p class="hint">Al pulsar una frase se abre en pantalla grande. Toca «Cerrar» para regresar a la lección.</p></div></details>
+<p class="hint">Al pulsar una frase se abre en pantalla grande. Toca «Cerrar» para regresar a la lección.</p></div></details></div>
+</div></details>
+<details id="practicar-japones" class="jpn-indice-panel"><summary>Cuadernillo de práctica</summary><div class="jpn-indice-contenido">
+<section id="cuadernillo-de-practica" aria-labelledby="titulo-cuadernillo" style="background:#121e20;border:1px solid #3f8771;border-radius:18px;padding:18px;margin-bottom:20px">
+<h2 id="titulo-cuadernillo" style="color:#a7efb6;margin-top:0">Cuadernillo de práctica</h2>
+<p>Prácticas para los vídeos 1 a 4 de la serie <i>Japonés para la vida diaria</i>. Repasa frases, completa diálogos y revisa tus respuestas.</p>
+<div class="lesson-actions"><a class="resource-btn" href="cuadernillo-japones-01.html">Abrir el cuadernillo</a><a class="resource-btn" href="cuadernillo-japones-01.pdf" download>Descargar PDF A4</a></div>
+</section>
+</div></details>
+<details id="recursos-de-japones" class="jpn-indice-panel"><summary>Guías y recursos</summary><div class="jpn-indice-contenido">
+<details class="accordion-card" id="infografia-japones"><summary>Infografía de japonés práctico</summary><section class="hero-jpn">
+
+<img alt="Aprender japonés práctico" class="hero-img" src="Img/aprendejapones.webp"/>
+</section></details>
+<details id="estudiar-japones-japon" class="accordion-card" style="border-color:#4b9e85;scroll-margin-top:16px"><summary>🎓 Venir a Japón a estudiar japonés y trabajar</summary><div class="accordion-content"><p>Si quieres estudiar en una escuela de japonés en Japón, consulta cómo elegir un instituto autorizado, solicitar el visado de estudiante, calcular costos y alojamiento, obtener becas y trabajar a tiempo parcial con el permiso correspondiente.</p><p><a href="estudiar-trabajar.html#escuelas">🏫 Escuelas de japonés y directorios oficiales</a></p><p><a href="estudiar-trabajar.html#estudiante">📋 Requisitos y documentación para la visa</a></p><p><a href="estudiar-trabajar.html#arubaito">💼 Trabajar mientras estudias</a></p><p><a href="estudiar-trabajar.html#working-holiday">🌏 Alternativa Working Holiday si tu país tiene convenio</a></p></div></details>
+<!-- AIJ-ARTICULO-JAPONES-VIDA-2026: bloque independiente, ampliable -->
+<details id="japones-para-vivir-trabajar" class="accordion-card" style="border-color:#4b9e85;scroll-margin-top:16px">
+<summary>🇯🇵 ¿Por qué aprender japonés para vivir y trabajar?</summary>
+<div class="accordion-content">
+<p><strong>Vivir en Japón sin dominar el idioma es posible, pero comprender japonés nos da independencia, seguridad y más oportunidades.</strong> No se trata de hablar perfectamente ni de renunciar a nuestra cultura. Se trata de poder entender, preguntar y expresar lo que necesitamos.</p>
+<h3>🏭 1. En el trabajo: seguridad y confianza</h3>
+<p>Comprender instrucciones, horarios, cambios de tarea, avisos de peligro y normas de seguridad ayuda a prevenir errores y accidentes. Si una indicación no quedó clara, es mejor pedir que la repitan que contestar «wakarimashita» (entendido) sin haber comprendido.</p>
+<p>El idioma también facilita explicar problemas, plantear dudas, aprender nuevas tareas y aspirar a puestos con más responsabilidad. No garantiza un ascenso ni sustituye los derechos laborales.</p>
+<h3>🏥 2. Salud y emergencias</h3>
+<p>En una consulta médica, saber describir síntomas, alergias, medicamentos y antecedentes facilita la comunicación. Ante una emergencia, entender las indicaciones y saber pedir ayuda puede ser especialmente importante. Cuando el asunto sea complejo, solicita intérprete o apoyo profesional; no improvises con información que no comprendes.</p>
+<h3>🏢 3. Trámites y vida cotidiana</h3>
+<p>Leer avisos de la municipalidad, cartas del seguro, documentos escolares, instrucciones de transporte, contratos y normas de separación de basura permite resolver más asuntos sin depender siempre de otra persona. Antes de firmar un documento, pide una explicación o traducción si no lo entiendes.</p>
+<h3>🤝 4. Vecinos, costumbres y convivencia</h3>
+<p>Saludar, comprender normas del edificio o del barrio y preguntar con respeto puede reducir malentendidos. Conocer costumbres japonesas ayuda a convivir, pero adaptarse no significa aceptar abusos ni perder la propia identidad.</p>
+<h3>⚖️ 5. Malentendidos no son lo mismo que discriminación</h3>
+<p>Una instrucción mal comprendida puede causar conflictos, pero <strong>no todos los problemas son culpa del idioma</strong>. La discriminación, el acoso y el trato injusto existen y no deben justificarse por no hablar japonés. Si te sientes perjudicado, anota lo sucedido, conserva mensajes y busca orientación apropiada.</p>
+<h3>🗣️ Frases para empezar hoy</h3>
+<div class="phrase-box"><p><strong>すみません、もう一度お願いします。</strong><br><em>Sumimasen, mō ichido onegaishimasu.</em><br>Disculpe, ¿puede repetirlo?</p><p><strong>ゆっくり話してください。</strong><br><em>Yukkuri hanashite kudasai.</em><br>Por favor, hable despacio.</p><p><strong>よく分かりません。</strong><br><em>Yoku wakarimasen.</em><br>No lo entiendo bien.</p><p><strong>確認してもいいですか。</strong><br><em>Kakunin shite mo ii desu ka.</em><br>¿Puedo confirmarlo?</p><p><strong>日本語を勉強しています。</strong><br><em>Nihongo o benkyō shite imasu.</em><br>Estoy estudiando japonés.</p></div>
+<h3>📅 Un plan sencillo y sostenible</h3>
+<ol><li>Aprende cinco palabras relacionadas con tu trabajo o tu vida cotidiana cada semana.</li><li>Practica una frase útil al día en una situación real.</li><li>Escucha japonés breve, repite en voz alta y comprueba lo que entendiste.</li><li>Guarda las palabras que no comprendiste y pregúntalas después.</li><li>Avanza paso a paso: la constancia importa más que memorizar mucho de golpe.</li></ol>
+<p><strong>🎬 Vídeo de Muse:</strong> «Vivir en Japón sin hablar japonés: el precio de no comprender». <a href="videoteca.html#video-vivir-sin-japones">Encuentra el vídeo completo y el Short en nuestra Videoteca</a>.</p>
+<p class="hint">Esta guía es educativa y se ampliará con nuevas lecciones, situaciones laborales, expresiones y vídeos. No sustituye asesoría médica, legal o laboral.</p>
+</div></details>
+<!-- FIN AIJ-ARTICULO-JAPONES-VIDA-2026 -->
+<div class="accordion-list"><details class="accordion-card">
+<summary>🇯🇵 ¿Qué es el japonés?</summary>
+<div class="accordion-content">
+<p>El japonés utiliza <strong>Hiragana</strong>, <strong>Katakana</strong> y <strong>Kanji</strong>.</p>
+<p>Aprender poco a poco y usar frases prácticas ayuda mucho en trenes, hospitales, tiendas, restaurantes y trámites.</p>
+</div>
+</details>
+<details class="accordion-card" id="guia-ilustrada">
+<summary>📘 Guía didáctica ilustrada</summary>
+<div class="accordion-content">
+<p>Lecciones visuales con japonés, pronunciación en rōmaji y significado en español.</p>
+<div class="resource-card">
+<h3>Lección 1 · Saludos básicos</h3>
+<img alt="Saludos básicos en japonés" class="lesson-img" src="Img/saludosbasicos.webp"/>
+<!-- AIJ-LECCION-1-ACCIONES -->
+<div class="lesson-actions">
+<a class="resource-btn download-btn" download="japones-saludos-ayuda-inmediata.webp" href="Img/saludosbasicos.webp">⬇️ Descargar imagen de saludos</a>
+<a class="resource-btn back-lesson-btn" href="#guia-ilustrada">⬅ Volver a la guía</a>
+</div>
+<p class="hint">Toca la imagen para ampliarla. Si tu teléfono la abre en vez de descargarla, mantén presionada la imagen y elige «Guardar en Fotos» o «Guardar imagen», según tu navegador. Después usa «Volver a la guía».</p>
+</div>
+<div class="resource-card">
+<h3>Lección 2 · Partículas básicas</h3>
+<img alt="Partículas básicas en japonés" class="lesson-img" src="Img/particulasbasicas.webp"/>
+<!-- AIJ-LECCION-2-ACCIONES -->
+<div class="lesson-actions">
+<a class="resource-btn download-btn" download="japones-particulas-ayuda-inmediata.webp" href="Img/particulasbasicas.webp">⬇️ Descargar imagen de partículas</a>
+<a class="resource-btn back-lesson-btn" href="#guia-ilustrada">⬅ Volver a la guía</a>
+</div>
+<p class="hint">Toca la imagen para ampliarla. Si tu teléfono la abre en vez de descargarla, mantén presionada la imagen y elige «Guardar en Fotos» o «Guardar imagen», según tu navegador. Después usa «Volver a la guía».</p>
+</div>
+<div class="resource-card">
+<h3>Lección 3 · Vocabulario básico</h3>
+<img alt="Vocabulario básico en japonés" class="lesson-img" src="Img/vocabulariobasico.webp"/>
+<!-- AIJ-LECCION-3-ACCIONES -->
+<div class="lesson-actions">
+<a class="resource-btn download-btn" download="japones-vocabulario-ayuda-inmediata.webp" href="Img/vocabulariobasico.webp">⬇️ Descargar imagen de vocabulario</a>
+<a class="resource-btn back-lesson-btn" href="#guia-ilustrada">⬅ Volver a la guía</a>
+</div>
+<p class="hint">Toca la imagen para ampliarla. Si tu teléfono la abre en vez de descargarla, mantén presionada la imagen y elige «Guardar en Fotos» o «Guardar imagen», según tu navegador. Después usa «Volver a la guía».</p>
+</div>
+<div class="soon-note">Las lecciones ilustradas seguirán creciendo. Mientras tanto, encontrarás explicaciones y frases completas en las secciones de abajo.</div>
+<div class="material-note">Materiales propios de <strong>Ayuda Inmediata en Japón</strong>. Uso personal conservando la marca y los derechos reservados.</div>
+</div>
+</details>
+<details class="accordion-card" id="curso-gobierno-japon">
+<summary>🇯🇵 Curso gratuito del Gobierno de Japón · TSUNAHIRO</summary>
+<div class="accordion-content">
+<p><strong>TSUNAHIRO</strong> (つながるひろがる にほんごでのくらし) es una plataforma pública de aprendizaje de japonés para la vida cotidiana, ofrecida por la Agencia para Asuntos Culturales de Japón.</p>
+<p>Está pensada especialmente para personas extranjeras que viven en Japón. Puedes practicar japonés mediante vídeos y situaciones habituales, como hacer compras, usar servicios y comunicarte en la comunidad.</p>
+<div class="resource-card">
+<h3>📚 ¿Qué encontrarás?</h3>
+<ul>
+<li>Lecciones organizadas por situaciones de la vida diaria.</li>
+<li>Vídeos y expresiones japonesas útiles.</li>
+<li>Una interfaz con apoyo en español para empezar con más facilidad.</li>
+</ul>
+<p class="hint">El contenido, las opciones de idioma y los niveles disponibles pueden cambiar en el sitio oficial.</p>
+</div>
+<a class="resource-btn" href="https://tsunagarujp.mext.go.jp/?lang_id=ES" target="_blank" rel="noopener noreferrer">▶ Comenzar el curso gratuito oficial en español</a>
+<p class="hint">El botón abre el sitio oficial en otra pestaña. No necesitas pagar a Ayuda Inmediata en Japón para utilizarlo. Nuestra página solo te orienta y enlaza al recurso público.</p>
+</div>
+</details>
+<details class="accordion-card">
+<summary>🎓 Curso gratuito de NHK</summary>
+<div class="accordion-content">
+<p>NHK World Japan ofrece lecciones, audios y explicaciones sencillas.</p>
+<a class="resource-btn" href="https://www3.nhk.or.jp/nhkworld/es/learnjapanese/" rel="noopener noreferrer" target="_blank">🎓 Ir al curso gratuito de NHK</a>
+</div>
+</details>
+<details class="accordion-card">
+<summary>🔤 Partículas básicas</summary>
+<div class="accordion-content">
+<div class="phrase-box"><p><strong>は (wa):</strong> marca el tema.</p><p class="jp-big">私は学生です。</p><p>Watashi wa gakusei desu. · Yo soy estudiante.</p></div>
+<div class="phrase-box"><p><strong>が (ga):</strong> marca el sujeto.</p><p class="jp-big">猫がいます。</p><p>Neko ga imasu. · Hay un gato.</p></div>
+<div class="phrase-box"><p><strong>を (o):</strong> marca el objeto directo.</p><p class="jp-big">りんごを食べます。</p><p>Ringo o tabemasu. · Como una manzana.</p></div>
+<div class="phrase-box"><p><strong>に (ni):</strong> destino o tiempo.</p><p class="jp-big">学校に行きます。</p><p>Gakkō ni ikimasu. · Voy a la escuela.</p></div>
+<div class="phrase-box"><p><strong>で (de):</strong> lugar o medio.</p><p class="jp-big">電車で行きます。</p><p>Densha de ikimasu. · Voy en tren.</p></div>
+</div>
+</details>
+<details class="accordion-card"><summary>🈶 Kanji frecuentes</summary><div class="accordion-content"><p>No necesitas memorizar todos los kanji para empezar. Estos aparecen con frecuencia en lugares públicos.</p>
+<table class="jpn-mini-table"><tr><th>Kanji</th><th>Significado</th><th>Lectura habitual</th></tr><tr><td>駅</td><td>Estación</td><td>Eki</td></tr><tr><td>入口 / 出口</td><td>Entrada / salida</td><td>Iriguchi / deguchi</td></tr><tr><td>病院</td><td>Hospital</td><td>Byōin</td></tr><tr><td>薬局</td><td>Farmacia</td><td>Yakkyoku</td></tr><tr><td>禁止</td><td>Prohibido</td><td>Kinshi</td></tr><tr><td>注意</td><td>Precaución</td><td>Chūi</td></tr><tr><td>非常口</td><td>Salida de emergencia</td><td>Hijōguchi</td></tr><tr><td>営業中 / 準備中</td><td>Abierto / preparando (no atendiendo)</td><td>Eigyōchū / junbichū</td></tr></table>
+<p class="hint">La lectura puede cambiar según la palabra. Usa el significado y el contexto como primera ayuda.</p></div></details>
 <details class="accordion-card">
 <summary>📚 Libros y folletos recomendados</summary>
 <div class="accordion-content">
@@ -343,7 +362,6 @@
 <summary>💡 Consejo importante</summary>
 <div class="accordion-content"><div class="material-note">No intentes aprender todo de golpe. La práctica diaria es más importante que memorizar demasiado.</div></div>
 </details>
-<!-- RECURSOS CONTRASTADOS: opciones gratuitas y comerciales, noviembre de 2026 -->
 <details class="accordion-card" id="comparativa-recursos-japones">
 <summary>📚 Dónde estudiar japonés: recursos gratuitos y aplicaciones</summary>
 <div class="accordion-content">
@@ -367,7 +385,6 @@
 <p class="hint">Información revisada en noviembre de 2026. Las funciones y condiciones de las aplicaciones pueden cambiar. Nuestro curso gratuito de Ayuda Inmediata en Japón sigue siendo independiente.</p>
 </div>
 </details>
-<!-- RECURSO EXTERNO YUKIGO: presentado para evaluacion, no recomendacion verificada -->
 <details class="accordion-card" id="herramienta-yukigo">
 <summary>📱 Herramienta complementaria: Yukigo (en evaluación)</summary>
 <div class="accordion-content">
@@ -384,28 +401,12 @@
 <p class="hint">Recurso opcional de terceros. Puedes seguir nuestro curso gratuito sin instalar esta aplicación.</p>
 </div>
 </div>
-</details>
-<!-- ============================================================
-     INICIO: AMPLIACIONES DE APRENDER JAPONÉS
-     Para añadir una nueva lección, noticia, imagen o recurso:
-     pega un nuevo bloque <details class="accordion-card"> aquí,
-     ANTES de la línea FIN. No borres el contenido existente.
-     Las imágenes se guardan en la carpeta Img/ de GitHub.
-     ============================================================ -->
-<!-- INICIO: NUEVAS LECCIONES, NOTICIAS E IMÁGENES -->
-<!-- Pega aquí los próximos bloques. Ejemplo:
-<details class="accordion-card">
-  <summary>📰 Título de la novedad</summary>
-  <div class="accordion-content">
-    <p>Texto de la noticia o nueva lección.</p>
-    <img class="lesson-img" src="Img/nombre-de-la-imagen.webp" alt="Descripción de la imagen"/>
-  </div>
-</details>
--->
-<!-- FIN: NUEVAS LECCIONES, NOTICIAS E IMÁGENES -->
-<!-- FIN: AMPLIACIONES DE APRENDER JAPONÉS -->
-</div>
-<div class="share-row">
+</details></div>
+</div></details>
+</nav>
+<footer id="jpn-pie">
+<nav aria-label="Navegación de Japonés"><a class="back-btn" href="index.html">⬅ Volver al inicio</a> <a id="aij-return-search" href="index.html?buscar=1#inicio" aria-label="Volver al buscador de Ayuda Inmediata en Japón">🔎 Volver al buscador</a></nav>
+<details class="jpn-indice-panel" id="jpn-compartir"><summary>Compartir y apoyar la guía</summary><div class="jpn-indice-contenido"><div class="share-row">
 <button onclick="aijCompartir()" type="button">↗ Compartir</button>
 <button onclick="alert('Para guardar usa favoritos del navegador ⭐')" type="button">⭐ Guardar</button>
 <a href="apoyo.html">❤️ Apoyar</a>
@@ -415,7 +416,25 @@
 <a class="final-btn" href="index.html">⬅ Volver al inicio</a>
 </div>
 <p class="last-update">📅 Última actualización: 5 de noviembre de 2026</p>
-<p class="copyright">© 2026 Derechos reservados – Ayuda Inmediata en Japón</p>
+<p class="copyright">© 2026 Derechos reservados – Ayuda Inmediata en Japón</p></div></details>
+</footer>
+<!-- AIJ-LECCION-1-ACCIONES -->
+<!-- AIJ-LECCION-2-ACCIONES -->
+<!-- AIJ-LECCION-3-ACCIONES -->
+<!-- INICIO: CURSO GRATUITO OFICIAL TSUNAHIRO -->
+<!-- FIN: CURSO GRATUITO OFICIAL TSUNAHIRO -->
+<!-- RECURSOS CONTRASTADOS: opciones gratuitas y comerciales, noviembre de 2026 -->
+<!-- RECURSO EXTERNO YUKIGO: presentado para evaluacion, no recomendacion verificada -->
+<!-- ============================================================
+     INICIO: AMPLIACIONES DE APRENDER JAPONÉS
+     Para añadir una nueva lección, noticia, imagen o recurso:
+     pega un nuevo bloque <details class="accordion-card"> aquí,
+     ANTES de la línea FIN. No borres el contenido existente.
+     Las imágenes se guardan en la carpeta Img/ de GitHub.
+     ============================================================ -->
+<!-- INICIO: NUEVAS LECCIONES, NOTICIAS E IMÁGENES -->
+<!-- FIN: NUEVAS LECCIONES, NOTICIAS E IMÁGENES -->
+<!-- FIN: AMPLIACIONES DE APRENDER JAPONÉS -->
 </main>
 <!-- AIJ-VISOR-IMAGENES-Y-FRASES -->
 <div aria-label="Imagen o frase ampliada" aria-modal="true" class="aij-zoom" id="aij-zoom" role="dialog" tabindex="-1">
@@ -424,29 +443,6 @@
 <div class="jp-big" hidden="" id="aij-zoom-phrase" style="font-size:clamp(35px,9vw,80px);text-align:center;overflow-wrap:anywhere"></div>
 <p>También puedes cerrar con la tecla Escape.</p>
 </div><script>
-  document.addEventListener("click", (event) => {
-    const summary = event.target.closest("summary");
-    if (!summary) return;
-    const current = summary.parentElement;
-    if (!current.classList.contains("accordion-card")) return;
-
-    document.querySelectorAll(".accordion-card").forEach((details) => {
-      if (details !== current) details.removeAttribute("open");
-    });
-  });
-
-  // Mismo movimiento automático utilizado en Llegada a Japón.
-  document.addEventListener("toggle", (event) => {
-    if (event.target.matches("details.accordion-card") && event.target.open) {
-      setTimeout(() => {
-        event.target.scrollIntoView({
-          behavior: "smooth",
-          block: "start"
-        });
-      }, 150);
-    }
-  }, true);
-</script><script>
 // AIJ-JAPONES-2026: visor de imágenes y frases, retorno y compartir.
 (function(){
   const dialog=document.getElementById('aij-zoom');

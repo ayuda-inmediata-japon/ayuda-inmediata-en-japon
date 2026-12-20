@@ -738,7 +738,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <style id="aij-index-focus-and-fit">
 #inicio.hero.aij-index-view{padding:clamp(8px,2vw,18px)!important;min-height:0!important;overflow:visible!important}
 #inicio.hero.aij-index-view .hero-content{gap:0!important;min-height:0!important}
-#inicio.hero.aij-index-view .hero-content > :not(#aij-indice-portada){display:none!important}
+#inicio.hero.aij-index-view .hero-content > :not(.aij-active-curtain){display:none!important}
 #inicio.hero.aij-index-view #aij-indice-portada{max-width:740px}
 #inicio.hero.aij-index-view .aij-index-panel{padding:clamp(8px,1.6vw,14px)}
 #inicio.hero.aij-index-view .aij-index-panel h2{margin:.5rem 0;scroll-margin-top:.7rem}
@@ -754,6 +754,11 @@ details.subtema-card, #resultado, #resultadoContent > section,
 @media(max-width:360px){
  #inicio.hero.aij-index-view .aij-index-columns{grid-template-columns:minmax(0,1fr)}
 }
+#inicio.hero.aij-index-view .aij-active-curtain{width:100%!important;max-width:740px!important;margin:0 auto!important}
+#inicio.hero.aij-index-view #aij-clima-portada,#inicio.hero.aij-index-view #aij-panel-guias{max-width:740px}
+#inicio.hero.aij-index-view #aij-clima-portada #aij-weather{font-size:1rem!important}
+#inicio.hero.aij-index-view #aij-clima-volver,#inicio.hero.aij-index-view #aij-volver-buscador-portada{display:flex;align-items:center;box-sizing:border-box;min-height:48px;margin:.4rem 0;padding:.38em .7em;border:1px solid #437667;border-radius:8px;background:#fff;color:#16362d;font:inherit;font-size:1rem;font-weight:730;line-height:1.25;cursor:pointer;text-align:left}
+#inicio.hero.aij-index-view :is(#aij-clima-volver,#aij-volver-buscador-portada):focus-visible{outline:3px solid #d39e23;outline-offset:2px}
 </style>
 </head>
 
@@ -782,7 +787,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </section>
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>
-  <div id="aij-clima-portada"><section id="aij-weather" aria-label="Clima de Japón">
+  <div id="aij-clima-portada"><button id="aij-clima-volver" type="button">← Volver a la portada</button><section id="aij-weather" aria-label="Clima de Japón">
   <h2>🌤️ Clima de Japón</h2>
   <div class="wx-controls"><label for="wx-pref">Prefectura</label><select id="wx-pref"><option value="016000">Hokkaidō · Sapporo</option><option value="020000">Aomori</option><option value="030000">Iwate</option><option value="040000">Miyagi</option><option value="050000">Akita</option><option value="060000">Yamagata</option><option value="070000">Fukushima</option><option value="080000">Ibaraki</option><option value="090000">Tochigi</option><option value="100000">Gunma</option><option value="110000">Saitama</option><option value="120000">Chiba</option><option value="130000" selected>Tokio</option><option value="140000">Kanagawa</option><option value="150000">Niigata</option><option value="160000">Toyama</option><option value="170000">Ishikawa</option><option value="180000">Fukui</option><option value="190000">Yamanashi</option><option value="200000">Nagano</option><option value="210000">Gifu</option><option value="220000">Shizuoka</option><option value="230000">Aichi</option><option value="240000">Mie</option><option value="250000">Shiga</option><option value="260000">Kioto</option><option value="270000">Osaka</option><option value="280000">Hyōgo</option><option value="290000">Nara</option><option value="300000">Wakayama</option><option value="310000">Tottori</option><option value="320000">Shimane</option><option value="330000">Okayama</option><option value="340000">Hiroshima</option><option value="350000">Yamaguchi</option><option value="360000">Tokushima</option><option value="370000">Kagawa</option><option value="380000">Ehime</option><option value="390000">Kōchi</option><option value="400000">Fukuoka</option><option value="410000">Saga</option><option value="420000">Nagasaki</option><option value="430000">Kumamoto</option><option value="440000">Ōita</option><option value="450000">Miyazaki</option><option value="460100">Kagoshima</option><option value="471000">Okinawa · Naha</option></select><button type="button" id="wx-refresh" aria-label="Actualizar pronóstico">Actualizar</button></div>
   <div id="wx-status" role="status" aria-live="polite">Consultando el pronóstico oficial…</div>
@@ -812,7 +817,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </details>
 <details id="aij-panel-guias" class="aij-portada-bloque">
 <summary>Guías prácticas y contacto</summary>
-<button id="aij-volver-buscador-portada" type="button">← Volver al buscador</button>
+<button id="aij-volver-buscador-portada" type="button">← Volver a la portada</button>
 <h2 id="aij-titulo-guias">Guías prácticas</h2>
 <nav aria-labelledby="aij-titulo-guias" id="aij-guias-practicas" class="aij-portada-enlaces">
   <a href="#faq-pasaporte">Perdí mi pasaporte</a>
@@ -837,84 +842,79 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </header>
   <script>
   {
-    const panel = document.getElementById('aij-panel-guias');
-    const searchTitle = document.getElementById('aij-titulo-buscador');
-    const indexPanel = document.getElementById('aij-indice-portada');
-    const weatherPanel = document.getElementById('clima-en-japon');
     const home = document.getElementById('inicio');
-    const indexHash = '#aij-indice-portada';
-    const indexTrigger = indexPanel.querySelector('summary');
-    const indexHeading = document.getElementById('aij-titulo-indice');
+    const searchTitle = document.getElementById('aij-titulo-buscador');
+    const panels = [
+      {id:'clima-en-japon', heading:'#aij-weather h2', back:'#aij-clima-volver'},
+      {id:'aij-indice-portada', heading:'#aij-titulo-indice', back:'#aij-indice-portada-volver'},
+      {id:'aij-panel-guias', heading:'#aij-titulo-guias', back:'#aij-volver-buscador-portada'}
+    ].map(({id,heading,back})=>{
+      const details = document.getElementById(id);
+      return {id, details, trigger:details.querySelector('summary'), heading:details.querySelector(heading), back:details.querySelector(back)};
+    });
+    let active = null;
     let focusOnReturn = null;
-    function setIndexView(show, moveFocus = true) {
-      if (show) {
-        if (home.style.display === 'none' && typeof window.aijMostrarPantalla === 'function') window.aijMostrarPantalla('inicio', false);
-        indexPanel.open = true;
-        if (home.classList.contains('aij-index-view')) return;
-        weatherPanel.open = false;
-        panel.open = false;
-        document.dispatchEvent(new Event('aij:index-view'));
-        home.classList.add('aij-index-view');
-        if (moveFocus) indexHeading.focus({preventScroll:true});
-        window.scrollTo(0, 0);
-      } else {
-        indexPanel.open = false;
-        home.classList.remove('aij-index-view');
+    const byHash = hash => panels.find(p => hash === '#' + p.id || (p.id === 'clima-en-japon' && hash === '#aij-weather'));
+    function show(next) {
+      if (next === active) return;
+      if (next && home.style.display === 'none' && typeof window.aijMostrarPantalla === 'function') window.aijMostrarPantalla('inicio', false);
+      active = next || null;
+      for (const p of panels) {
+        p.details.open = p === active;
+        p.details.classList.toggle('aij-active-curtain', p === active);
       }
+      home.classList.toggle('aij-index-view', Boolean(active));
+      if (!active) return;
+      document.dispatchEvent(new Event('aij:index-view'));
+      active.heading.setAttribute('tabindex','-1');
+      active.heading.focus({preventScroll:true});
+      window.scrollTo(0, 0);
     }
-    function restoreFocus(target) {
+    function restore(target) {
       if (!target || home.style.display === 'none') return;
       target.focus({preventScroll:true});
       target.scrollIntoView({block:'nearest'});
     }
-    function closeIndex(target) {
-      if (location.hash === indexHash && history.state?.aijIndexEntry) {
+    function close(p, target) {
+      if (byHash(location.hash) === p && history.state?.aijCurtainEntry === p.id) {
         focusOnReturn = target;
         history.back();
-      } else {
-        if (location.hash === indexHash) history.replaceState(history.state, '', location.pathname + location.search);
-        setIndexView(false);
-        restoreFocus(target);
+        return;
       }
+      if (byHash(location.hash) === p) history.replaceState(history.state, '', location.pathname + location.search);
+      show(null);
+      restore(target);
     }
-    indexTrigger.addEventListener('click', event => {
-      event.preventDefault();
-      if (indexPanel.open) { closeIndex(indexTrigger); return; }
-      if (location.hash !== indexHash) history.pushState({...history.state, aijIndexEntry:true}, '', indexHash);
-      setIndexView(true);
-    });
-    document.getElementById('aij-indice-portada-volver').addEventListener('click', () => closeIndex(indexTrigger));
-    document.getElementById('aij-indice-volver').addEventListener('click', () => closeIndex(searchTitle));
-    indexPanel.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && indexPanel.open) { event.preventDefault(); closeIndex(indexTrigger); }
-    });
-    function revealHomePanel() {
-      const hash = location.hash;
-      if (hash === indexHash) { setIndexView(true); return; }
-      if (home.classList.contains('aij-index-view')) {
-        setIndexView(false);
-        const focusTarget = focusOnReturn || (!hash || hash === '#inicio' ? indexTrigger : null);
-        focusOnReturn = null;
-        if (focusTarget) requestAnimationFrame(() => restoreFocus(focusTarget));
-      }
-      if (hash === '#clima-en-japon' || hash === '#aij-weather') {
-        if (home.style.display === 'none' && typeof window.aijMostrarPantalla === 'function') window.aijMostrarPantalla('inicio', false);
-        weatherPanel.open = true;
-        requestAnimationFrame(() => weatherPanel.scrollIntoView({block:'start'}));
-      }
+    for (const p of panels) {
+      p.trigger.addEventListener('click', event => {
+        event.preventDefault();
+        if (active === p) { close(p, p.trigger); return; }
+        if (byHash(location.hash) !== p) history.pushState({...history.state, aijCurtainEntry:p.id}, '', '#' + p.id);
+        show(p);
+      });
+      p.back.addEventListener('click', () => close(p, p.trigger));
+      p.details.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && active === p) { event.preventDefault(); close(p, p.trigger); }
+      });
+      p.details.addEventListener('click', event => {
+        if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const anchor = event.target.closest('a[href^="#"]');
+        if (anchor && active === p && !byHash(anchor.getAttribute('href'))) show(null);
+      });
     }
-    window.addEventListener('hashchange', revealHomePanel);
-    window.addEventListener('load', revealHomePanel, {once:true});
-    panel.addEventListener('toggle', () => {
-      if (panel.open && panel.getClientRects().length) {
-        panel.scrollIntoView({block: 'start'});
-      }
-    });
-    document.getElementById('aij-volver-buscador-portada').addEventListener('click', () => {
-      panel.open = false;
-      searchTitle.focus({preventScroll: true});
-      searchTitle.scrollIntoView({block: 'start'});
-    });
+    const index = panels.find(p => p.id === 'aij-indice-portada');
+    document.getElementById('aij-indice-volver').addEventListener('click', () => close(index, searchTitle));
+    function syncCurtain() {
+      const next = byHash(location.hash);
+      if (next) { show(next); return; }
+      if (!active) return;
+      const target = focusOnReturn || (!location.hash || location.hash === '#inicio' ? active.trigger : null);
+      focusOnReturn = null;
+      show(null);
+      if (target) requestAnimationFrame(() => restore(target));
+    }
+    window.addEventListener('hashchange', syncCurtain);
+    window.addEventListener('load', syncCurtain, {once:true});
   }
   </script>
 

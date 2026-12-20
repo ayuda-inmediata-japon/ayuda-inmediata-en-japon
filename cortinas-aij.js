@@ -57,6 +57,12 @@
     html.classList.remove('aij-cortina-lectura');
     if (active) active.classList.remove('aij-cortina-contenido');
   }
+  function focusStart(panel) {
+    const start = q(':scope > summary, :scope > h1, :scope > h2, :scope > h3',panel) || panel;
+    if (start.tagName!=='SUMMARY' && !start.hasAttribute('tabindex'))start.setAttribute('tabindex','-1');
+    start.focus({preventScroll:true});
+    start.scrollIntoView({block:'start',behavior:'instant'});
+  }
   function show(panel, opener, jump = true) {
     const root = rootFor(panel);
     if (!root || panel.closest(excluded)) return;
@@ -86,12 +92,8 @@
     active.classList.add('aij-cortina-contenido');
     html.classList.add('aij-cortina-lectura');
     back.textContent = above(panel) ? words.up : words.back;
-    panel.before(back);
-    // El botón de regreso no se inserta como hermano de un summary.
-    if (jump) {
-      back.focus({preventScroll:true});
-      back.scrollIntoView({block:'start',behavior:'instant'});
-    }
+    panel.append(back);
+    if (jump) focusStart(panel);
     if (!home) document.dispatchEvent(new Event('aij:index-view'));
   }
   function reset() {unmask();active=null;}
@@ -120,8 +122,7 @@
       trigger.focus({preventScroll:true});
       trigger.scrollIntoView({block:'nearest',behavior:'instant'});
     } else if(parent) {
-      back.focus({preventScroll:true});
-      back.scrollIntoView({block:'start',behavior:'instant'});
+      focusStart(parent);
     } else {
       const fallback = q('main h1, header h1, main h2, h1');
       if(fallback){fallback.setAttribute('tabindex','-1');fallback.focus({preventScroll:true});fallback.scrollIntoView({block:'start',behavior:'instant'});}

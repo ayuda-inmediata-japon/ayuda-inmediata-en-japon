@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T20:02:13.401532+00:00",
+  "updated_at": "2026-12-20T23:30:54.997782+00:00",
   "items": [
+    {
+      "id": "1ab33298baf909170542",
+      "title": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261221de94789",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-20T22:13:41+00:00",
+      "language": "ja",
+      "category_es": "Transporte y aeropuertos"
+    },
+    {
+      "id": "5d1af4a732de253265c1",
+      "title": "昭和南海地震から80年 次の巨大地震のエネルギー蓄積の可能性",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94743",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-20T21:21:45+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "0833db95cee5cfd40d31",
       "title": "「北海道・三陸沖後発地震注意情報」冬の避難 想定した備えを",
@@ -9,15 +27,6 @@
       "published_at": "2026-12-20T19:49:12+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "1ab33298baf909170542",
-      "title": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261221de94789",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-20T19:47:21+00:00",
-      "language": "ja",
-      "category_es": "Transporte y aeropuertos"
     },
     {
       "id": "8783be969a60eb02772f",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-01T02:37:00+00:00",
       "language": "ja",
       "category_es": "Inmigración y residencia"
-    },
-    {
-      "id": "9204d7bf1daed4c618a4",
-      "title": "与党“定数削減 消費税減税 成立を”野党“関大臣 追及”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84014",
-      "source": "NHK Noticias",
-      "published_at": "2026-11-30T20:08:28+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
     }
   ],
   "archive": [

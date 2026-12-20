@@ -82,6 +82,9 @@
   window.addEventListener('blur', () => {
     if (document.activeElement?.matches?.(videoFrames)) stopForVideo();
   });
+  document.addEventListener('aij:index-view', () => {
+    if (pending || (player && !player.paused)) stop();
+  });
   window.addEventListener('pagehide', () => stop());
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
 

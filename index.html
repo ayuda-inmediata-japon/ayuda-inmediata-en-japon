@@ -735,6 +735,26 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio #aij-clima-portada #aij-weather #wx-more>summary{justify-content:flex-start;gap:.45rem;text-decoration:underline}#inicio #aij-clima-portada #wx-more>summary::before{content:"";flex:0 0 auto;width:.45em;height:.45em;border:solid currentColor;border-width:0 .12em .12em 0;transform:rotate(-45deg)}#inicio #aij-clima-portada #wx-more[open]>summary::before{transform:rotate(45deg)}
 @media(max-width:350px){#inicio .aij-index-columns{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style id="aij-index-focus-and-fit">
+#inicio.hero.aij-index-view{padding:clamp(8px,2vw,18px)!important;min-height:0!important;overflow:visible!important}
+#inicio.hero.aij-index-view .hero-content{gap:0!important;min-height:0!important}
+#inicio.hero.aij-index-view .hero-content > :not(#aij-indice-portada){display:none!important}
+#inicio.hero.aij-index-view #aij-indice-portada{max-width:740px}
+#inicio.hero.aij-index-view .aij-index-panel{padding:clamp(8px,1.6vw,14px)}
+#inicio.hero.aij-index-view .aij-index-panel h2{margin:.5rem 0;scroll-margin-top:.7rem}
+#inicio.hero.aij-index-view .aij-index-columns ul{gap:4px}
+#inicio #aij-indice-portada-volver{display:flex;align-items:center;box-sizing:border-box;min-height:48px;padding:.38em .7em;border:1px solid #437667;border-radius:8px;background:#fff;color:#16362d;font:inherit;font-size:1rem;font-weight:730;line-height:1.25;cursor:pointer;text-align:left}
+#inicio #aij-indice-portada-volver:focus-visible,#inicio #aij-titulo-indice:focus-visible{outline:3px solid #145643;outline-offset:2px}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view) .hero-content{gap:4px!important}
+ #inicio.hero:not(.aij-index-view) .aij-dynamic-hero{height:clamp(132px,21.3svh,193px)!important}
+ #inicio.hero:not(.aij-index-view) #aij-search-home{padding-block:6px!important}
+ #inicio.hero:not(.aij-index-view) .hero-sub.aij-course-note{margin-bottom:3px!important}
+}
+@media(max-width:360px){
+ #inicio.hero.aij-index-view .aij-index-columns{grid-template-columns:minmax(0,1fr)}
+}
+</style>
 </head>
 
 <body>
@@ -784,7 +804,8 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <details id="aij-indice-portada" class="aij-home-disclosure">
   <summary>Ver todas las secciones</summary>
   <div class="aij-index-panel">
-    <h2 id="aij-titulo-indice">Índice de la guía (A–Z)</h2>
+    <button id="aij-indice-portada-volver" type="button">← Volver a la portada</button>
+    <h2 id="aij-titulo-indice" tabindex="-1">Índice de la guía (A–Z)</h2>
     <nav class="aij-index-columns" aria-labelledby="aij-titulo-indice"><ul><li><a href="apoyo.html">Apoyar la guía</a></li><li><a href="comentarios.html">Comentarios y sugerencias</a></li><li><a href="tax-free.html">Compras sin impuesto</a></li><li><a href="descubre-japon.html">Cultura e historia</a></li><li><a href="estudiar-trabajar.html">Educación y estudios</a></li><li><a href="#ayuda-emergencias">Emergencias</a></li><li><a href="ingles.html">Guía en inglés</a></li><li><a href="japones.html">Japonés</a></li><li><a href="noticias.html">Noticias útiles en Japón</a></li></ul><ul><li><a href="nuestro-compromiso.html">Nuestro compromiso</a></li><li><a href="planifica.html">Planifica tu viaje</a></li><li><a href="reservas.html">Reservas</a></li><li><a href="seguros.html">Salud y seguros</a></li><li><a href="trabajo.html">Trabajo</a></li><li><a href="vida-tramites.html">Trámites y documentos</a></li><li><a href="turismo.html">Turismo</a></li><li><a href="videoteca.html">Videoteca</a></li><li><a href="#buscador">Vivir en Japón</a></li></ul></nav>
     <button id="aij-indice-volver" type="button">↑ Volver al buscador</button>
   </div>
@@ -820,18 +841,67 @@ details.subtema-card, #resultado, #resultadoContent > section,
     const searchTitle = document.getElementById('aij-titulo-buscador');
     const indexPanel = document.getElementById('aij-indice-portada');
     const weatherPanel = document.getElementById('clima-en-japon');
-    document.getElementById('aij-indice-volver').addEventListener('click', () => {
-      indexPanel.open = false;
-      searchTitle.focus({preventScroll:true});
-      searchTitle.scrollIntoView({block:'start'});
+    const home = document.getElementById('inicio');
+    const indexHash = '#aij-indice-portada';
+    const indexTrigger = indexPanel.querySelector('summary');
+    const indexHeading = document.getElementById('aij-titulo-indice');
+    let focusOnReturn = null;
+    function setIndexView(show, moveFocus = true) {
+      if (show) {
+        if (home.style.display === 'none' && typeof window.aijMostrarPantalla === 'function') window.aijMostrarPantalla('inicio', false);
+        indexPanel.open = true;
+        if (home.classList.contains('aij-index-view')) return;
+        weatherPanel.open = false;
+        panel.open = false;
+        document.dispatchEvent(new Event('aij:index-view'));
+        home.classList.add('aij-index-view');
+        if (moveFocus) indexHeading.focus({preventScroll:true});
+        window.scrollTo(0, 0);
+      } else {
+        indexPanel.open = false;
+        home.classList.remove('aij-index-view');
+      }
+    }
+    function restoreFocus(target) {
+      if (!target || home.style.display === 'none') return;
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'nearest'});
+    }
+    function closeIndex(target) {
+      if (location.hash === indexHash && history.state?.aijIndexEntry) {
+        focusOnReturn = target;
+        history.back();
+      } else {
+        if (location.hash === indexHash) history.replaceState(history.state, '', location.pathname + location.search);
+        setIndexView(false);
+        restoreFocus(target);
+      }
+    }
+    indexTrigger.addEventListener('click', event => {
+      event.preventDefault();
+      if (indexPanel.open) { closeIndex(indexTrigger); return; }
+      if (location.hash !== indexHash) history.pushState({...history.state, aijIndexEntry:true}, '', indexHash);
+      setIndexView(true);
+    });
+    document.getElementById('aij-indice-portada-volver').addEventListener('click', () => closeIndex(indexTrigger));
+    document.getElementById('aij-indice-volver').addEventListener('click', () => closeIndex(searchTitle));
+    indexPanel.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && indexPanel.open) { event.preventDefault(); closeIndex(indexTrigger); }
     });
     function revealHomePanel() {
       const hash = location.hash;
-      const target = hash === '#clima-en-japon' || hash === '#aij-weather' ? weatherPanel : hash === '#aij-indice-portada' ? indexPanel : null;
-      if (!target) return;
-      if (typeof window.aijMostrarPantalla === 'function' && document.getElementById('inicio').style.display === 'none') window.aijMostrarPantalla('inicio', false);
-      target.open = true;
-      requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+      if (hash === indexHash) { setIndexView(true); return; }
+      if (home.classList.contains('aij-index-view')) {
+        setIndexView(false);
+        const focusTarget = focusOnReturn || (!hash || hash === '#inicio' ? indexTrigger : null);
+        focusOnReturn = null;
+        if (focusTarget) requestAnimationFrame(() => restoreFocus(focusTarget));
+      }
+      if (hash === '#clima-en-japon' || hash === '#aij-weather') {
+        if (home.style.display === 'none' && typeof window.aijMostrarPantalla === 'function') window.aijMostrarPantalla('inicio', false);
+        weatherPanel.open = true;
+        requestAnimationFrame(() => weatherPanel.scrollIntoView({block:'start'}));
+      }
     }
     window.addEventListener('hashchange', revealHomePanel);
     window.addEventListener('load', revealHomePanel, {once:true});
@@ -1633,7 +1703,7 @@ setInterval(()=>{if(document.visibilityState==='visible'&&document.getElementByI
   button.addEventListener('click', () => setPlaying(timer === null));
   setPlaying(!reducedMotion.matches);
 })();
-</script><script src="musica-lectura.js?v=20261220-paseo" defer></script>
+</script><script src="musica-lectura.js?v=20261220-indice" defer></script>
 </body>
 
 </html>

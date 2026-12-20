@@ -1,0 +1,12 @@
+/* Mantener únicamente la rama activa sin destruir sus nodos ni enlaces. */
+.aij-cortina-oculta{display:none!important}
+.aij-cortina-rama{display:block!important;min-width:0!important}
+.aij-cortina-contenido,.aij-cortina-retorno{box-sizing:border-box;max-width:100%;margin-inline:auto}
+.aij-cortina-contenido{grid-column:1/-1;min-width:0;overflow-wrap:anywhere}
+.aij-cortina-retorno{display:block;grid-column:1/-1;min-height:48px;width:fit-content;margin:0 0 .7rem;padding:.55rem .85rem;border:2px solid #a5d1c3;border-radius:12px;background:#17312e;color:#eefbf6;font:inherit;font-weight:700;text-align:start;cursor:pointer;scroll-margin-top:12px}
+.aij-cortina-retorno:focus-visible,.aij-cortina-ficha summary:focus-visible{outline:3px solid #f1d67d;outline-offset:3px}
+.aij-cortina-ficha{margin:.55rem 0;border:1px solid #629889;border-radius:14px;background:#152823;color:#effbf5}
+.aij-cortina-ficha>summary{box-sizing:border-box;min-height:48px;padding:.75rem .9rem;cursor:pointer;font-weight:700}
+.aij-cortina-ficha>:is(section,article){margin:.4rem .6rem}
+@media print{.aij-cortina-retorno{display:none!important}.aij-cortina-oculta{display:revert!important}}
+.aij-noticias-tema a:not(.fuente){color:#b4f5df;text-decoration:underline;text-underline-offset:.16em}

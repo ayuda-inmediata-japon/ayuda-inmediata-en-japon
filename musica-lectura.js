@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   // Paseo tranquilo: instrumental original de Ayuda Inmediata en Japón.
-  const anchor = document.querySelector('.aij-course-note') || document.querySelector('h1');
+  const anchor = document.querySelector('#inicio #clima-en-japon') || document.querySelector('.aij-course-note') || document.querySelector('h1');
   if (!anchor) return;
   const track = new URL('audio/paseo-tranquilo.mp3', document.currentScript.src).href;
   const control = document.createElement('div');

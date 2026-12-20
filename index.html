@@ -862,6 +862,14 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio.hero:not(.aij-index-view) .aij-music-control button::before{content:"";position:absolute;z-index:-1;inset:8px 0;border:1px solid #7da090;border-radius:999px;background:#f8faf6}
 #inicio.hero:not(.aij-index-view) .aij-music-control button:focus-visible{outline-offset:-4px}
 </style>
+<style id="aij-clima-musica-en-fila">
+#inicio.hero:not(.aij-index-view) #aij-abrir-tarjetas{grid-column:1/-1}
+#inicio.hero:not(.aij-index-view) .aij-music-control{grid-column:2;width:100%;align-self:stretch}
+#inicio.hero:not(.aij-index-view) .aij-music-control button{width:100%;height:100%;padding:5px 8px!important;border:1px solid #a2c6b7!important;border-radius:12px!important;background:#e5f0ea!important;color:#194439!important;font-size:clamp(.75rem,3.45vw,.92rem)!important}
+#inicio.hero:not(.aij-index-view) .aij-music-control button::before{content:none}
+#inicio.hero:not(.aij-index-view) .aij-music-control button[aria-pressed="true"]{background:#cce9db!important}
+#inicio.hero:not(.aij-index-view) .aij-music-control small:empty,#inicio.hero:not(.aij-index-view) .aij-music-control span:empty{display:none}
+</style>
 </head>
 
 <body>
@@ -898,7 +906,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <small>Fuente: <a href="https://www.data.jma.go.jp/multi/yoho/index.html?lang=es" target="_blank" rel="noopener noreferrer">Agencia Meteorológica de Japón (JMA)</a>. Predicción resumida en español; zona representativa, no toda la prefectura.</small>
 </section></div>
 </details>
-<a id="aij-abrir-tarjetas" href="#vida-diaria-en-japon"><span><span aria-hidden="true">🏠 </span>Vida diaria en Japón</span><span aria-hidden="true">›</span></a>
 <nav id="aij-accesos-portada" aria-label="Accesos rápidos">
 <a id="aij-llegada-destacada" href="#ayuda-llegada"><span aria-hidden="true">✈️</span><span>Llegada a Japón</span></a>
 <a href="#ayuda-transporte"><span aria-hidden="true">🚆</span><span class="aij-access-label">Transporte</span></a>
@@ -910,6 +917,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <a href="japones.html"><span aria-hidden="true">📚</span><span class="aij-access-label">Japonés</span></a>
 <a href="videoteca.html"><span aria-hidden="true">🎬</span><span class="aij-access-label">Videoteca</span></a>
 </nav>
+<a id="aij-abrir-tarjetas" href="#vida-diaria-en-japon"><span><span aria-hidden="true">🏠 </span>Vida diaria en Japón</span><span aria-hidden="true">›</span></a>
 <nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
   <a href="https://www.youtube.com/@AyudaInmediataJapon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0033"/><path d="M10 8l6 4-6 4z" fill="white"/></svg><span>YouTube</span></a>
   <a href="https://www.facebook.com/104010165228800" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="#0866FF"/><path fill="white" d="M13.7 22V13h3l.5-3h-3.5V8c0-1 .4-1.5 1.6-1.5H17V3.8c-.6-.1-1.5-.3-2.6-.3-2.8 0-4.6 1.7-4.6 4.7V10H7v3h2.8v9z"/></svg><span>Facebook</span></a>
@@ -1863,7 +1871,7 @@ setInterval(()=>{if(document.visibilityState==='visible'&&document.getElementByI
   button.addEventListener('click', () => setPlaying(timer === null));
   setPlaying(!reducedMotion.matches);
 })();
-</script><script src="musica-lectura.js?v=20261220-indice" defer></script>
+</script><script src="musica-lectura.js?v=20261220-controles" defer></script>
 </body>
 
 </html>

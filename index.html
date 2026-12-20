@@ -735,14 +735,10 @@ details.subtema-card, #resultado, #resultadoContent > section,
 @media(max-width:350px){#inicio .aij-index-columns{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style id="aij-tarjetas-ayuda">
-#inicio #aij-llegada-destacada{display:flex;justify-content:space-between;align-items:center;gap:.7rem;width:100%;max-width:520px;box-sizing:border-box;min-height:56px;margin:0 auto;padding:.55rem .8rem;border:1px solid #315e50;border-radius:12px;background:#164e3f;color:#fff;text-decoration:none;line-height:1.25;text-align:left}
-#inicio #aij-llegada-destacada strong{display:block;font-size:1.12rem}
-#inicio #aij-llegada-destacada small{display:block;margin-top:.22rem;color:#eef9f3;font-size:.9rem}
-#inicio #aij-llegada-destacada:focus-visible{outline:3px solid #e3a92f;outline-offset:3px}
-#buscador.aij-llegada-portada>.panel>:not(style):not(#resultado){display:none!important}
-#buscador.aij-llegada-portada #resultado:not(.oculto){display:flex;flex-direction:column;margin-top:0}
-#buscador.aij-llegada-portada #resultado .resultado-head{order:1;border:0;padding:.25rem 1rem 1rem}
-#buscador.aij-llegada-portada #resultado .volver-btn{min-height:48px}
+#buscador.aij-guia-portada>.panel>:not(style):not(#resultado){display:none!important}
+#buscador.aij-guia-portada #resultado:not(.oculto){display:flex;flex-direction:column;margin-top:0}
+#buscador.aij-guia-portada #resultado .resultado-head{order:1;border:0;padding:.25rem 1rem 1rem}
+#buscador.aij-guia-portada #resultado .volver-btn{min-height:48px}
 #inicio #aij-abrir-tarjetas{display:flex;justify-content:space-between;align-items:center;gap:.6rem;width:100%;max-width:520px;box-sizing:border-box;min-height:48px;margin:0 auto;padding:.55em .85em;border:1px solid #79a99c;border-radius:12px;background:#123e34;color:#fff;font-weight:760;font-size:1.05rem;line-height:1.25;text-align:left;text-decoration:none}
 #inicio #aij-abrir-tarjetas:focus-visible,#buscador #aij-tarjetas-volver:focus-visible{outline:3px solid #e3a92f;outline-offset:3px}
 #buscador #aij-tarjetas-titulo,#buscador #aij-tarjetas-volver{display:none}
@@ -790,6 +786,31 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #buscador.aij-tramites-activo .subtema-content a{color:#b8eeff;text-decoration:underline;text-underline-offset:.14em}
 #buscador.aij-tramites-activo #tramites-frases,#buscador.aij-tramites-activo #tramites-consejos{margin:.65rem 0}
 </style>
+<style id="aij-portada-nueve">
+#inicio #aij-accesos-portada{grid-template-columns:repeat(3,minmax(0,1fr))}
+#inicio #aij-accesos-portada a{font-size:clamp(.875rem,3.7vw,1rem);overflow-wrap:normal;line-height:1.14;min-width:0;padding:4px}
+#inicio #aij-accesos-portada #aij-llegada-destacada{background:#164e3f}
+#inicio .aij-emergency-icon{background:#802e37;border-radius:6px;padding:1px 2px}
+#buscador:not(.aij-vida-vista) #aij-vida-noticias{display:none!important}
+#buscador.aij-vida-vista .chips-wrap>.chip:not([data-key="policia"]):not([data-key="salud"]):not([data-key="servicios"]):not([href="trabajo.html"]):not(#aij-vida-noticias){display:none!important}
+#buscador.aij-vida-vista .chips-wrap>.chip{width:100%!important;grid-column:auto!important;display:flex;align-items:center;justify-content:center}
+#buscador.aij-vida-vista .chips-wrap>[data-key="policia"]{order:1}
+#buscador.aij-vida-vista .chips-wrap>[href="trabajo.html"]{order:2}
+#buscador.aij-vida-vista .chips-wrap>[data-key="salud"]{order:3}
+#buscador.aij-vida-vista .chips-wrap>[data-key="servicios"]{order:4}
+#buscador.aij-vida-vista #aij-vida-noticias{order:5;grid-column:1/-1!important}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view) .hero-content{gap:4px!important}
+ #inicio.hero:not(.aij-index-view) .hero-content>.aij-dynamic-hero{height:clamp(96px,15svh,130px)!important}
+ #inicio.hero:not(.aij-index-view) .aij-brand-fixed{padding-block:4px!important}
+ #inicio.hero:not(.aij-index-view) .aij-brand-fixed strong{font-size:clamp(14px,4vw,20px)!important}
+ #inicio.hero:not(.aij-index-view) .aij-brand-fixed small{font-size:clamp(11px,3vw,14px)!important}
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada a{flex-direction:column;gap:1px;min-height:44px}
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada a span[aria-hidden]{line-height:1}
+ #inicio.hero:not(.aij-index-view) :is(#clima-en-japon>summary,#aij-abrir-tarjetas,#aij-indice-portada>summary,#aij-panel-guias>summary){min-height:44px!important;padding-block:5px!important}
+ #inicio.hero:not(.aij-index-view) #aij-redes-portada a svg{width:20px;height:20px}
+}
+</style>
 </head>
 
 <body>
@@ -815,9 +836,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <form id="aij-global-form" role="search"><input id="aij-global-input" type="search" autocomplete="off" placeholder="Ej.: robo, policía, hotel, visa…" aria-label="Buscar información en toda la página" required><button type="submit">Buscar</button></form>
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
 </section>
-<a id="aij-llegada-destacada" href="#ayuda-llegada">
-  <span><strong><span aria-hidden="true">✈️ </span>Llegada a Japón</strong><small>Del aeropuerto a tu alojamiento: equipaje, internet y transporte.</small></span><span aria-hidden="true">›</span>
-</a>
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>
   <div id="aij-clima-portada"><button id="aij-clima-volver" type="button">← Volver a la portada</button><section id="aij-weather" aria-label="Clima de Japón">
@@ -830,9 +848,17 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </section></div>
 </details>
 <nav id="aij-accesos-portada" aria-label="Accesos rápidos">
-<a href="#ayuda-emergencias">🚨 Emergencias</a><a href="turismo.html">🗾 Turismo</a><a href="japones.html">📚 Japonés</a><a href="videoteca.html">🎬 Videoteca</a>
+<a id="aij-llegada-destacada" href="#ayuda-llegada"><span aria-hidden="true">✈️</span><span>Llegada a Japón</span></a>
+<a href="#ayuda-transporte"><span aria-hidden="true">🚆</span> Transporte</a>
+<a href="#ayuda-alojamiento"><span aria-hidden="true">🏨</span> Alojamiento</a>
+<a href="#ayuda-emergencias"><span class="aij-emergency-icon" aria-hidden="true">🚨</span> Emergencias</a>
+<a href="#ayuda-dinero"><span aria-hidden="true">💴</span> Dinero</a>
+<a href="turismo.html"><span aria-hidden="true">🗾</span> Turismo</a>
+<a href="#ayuda-tramites"><span aria-hidden="true">🗂️</span> Trámites</a>
+<a href="japones.html"><span aria-hidden="true">📚</span> Japonés</a>
+<a href="videoteca.html"><span aria-hidden="true">🎬</span> Videoteca</a>
 </nav>
-<a id="aij-abrir-tarjetas" href="#tarjetas-de-ayuda"><span><span aria-hidden="true">🗂️ </span>Tarjetas de ayuda</span><span aria-hidden="true">›</span></a>
+<a id="aij-abrir-tarjetas" href="#vida-diaria-en-japon"><span><span aria-hidden="true">🏠 </span>Vida diaria en Japón</span><span aria-hidden="true">›</span></a>
 <nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
   <a href="https://www.youtube.com/@AyudaInmediataJapon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0033"/><path d="M10 8l6 4-6 4z" fill="white"/></svg><span>YouTube</span></a>
   <a href="https://www.facebook.com/104010165228800" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="#0866FF"/><path fill="white" d="M13.7 22V13h3l.5-3h-3.5V8c0-1 .4-1.5 1.6-1.5H17V3.8c-.6-.1-1.5-.3-2.6-.3-2.8 0-4.6 1.7-4.6 4.7V10H7v3h2.8v9z"/></svg><span>Facebook</span></a>
@@ -1095,6 +1121,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   💼 Trabajo en Japón
 </a>
 <!-- FIN: TRABAJO EN JAPÓN -->
+<a id="aij-vida-noticias" href="noticias.html" class="chip">📰 Noticias útiles</a>
 
         <button class="chip" type="button" data-key="tramites">
           📄 Trámites
@@ -1489,13 +1516,20 @@ document.addEventListener('DOMContentLoaded', function () {
   const volver = document.getElementById('volverBtn');
   const tarjetasTitulo = document.getElementById('aij-tarjetas-titulo');
   let ultimaTarjeta = null;
+  const accesosGuias = new Map(
+    Array.from(document.querySelectorAll('#aij-accesos-portada a[href^="#ayuda-"]'))
+      .map(enlace => [enlace.hash, enlace])
+  );
+  ayuda.addEventListener('click', event => {
+    const enlace = accesosGuias.get(location.hash);
+    if (!enlace || !ayuda.classList.contains('aij-guia-portada') || !event.target.closest('#volverBtn')) return;
+    queueMicrotask(() => {
+      mostrar('inicio');
+      enlace.focus();
+    });
+  }, true);
 
   ayuda.addEventListener('click', event => {
-    if (ayuda.classList.contains('aij-llegada-portada') && event.target.closest('#volverBtn')) {
-      mostrar('inicio');
-      document.getElementById('aij-llegada-destacada').focus();
-      return;
-    }
     if (!ayuda.classList.contains('aij-tarjetas-vista')) return;
     if (event.target.closest('#volverBtn')) {
       (ultimaTarjeta || tarjetasTitulo).focus({preventScroll:true});
@@ -1504,7 +1538,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const tarjeta = event.target.closest('button.chip[data-key]');
     if (!tarjeta || resultado.classList.contains('oculto')) return;
     ultimaTarjeta = tarjeta;
-    volver.textContent = '← Volver a las tarjetas';
+    volver.textContent = ayuda.classList.contains('aij-vida-vista') ? '← Volver a Vida diaria' : '← Volver a las tarjetas';
     const titulo = resultado.querySelector('article h2, article h3') || resultado;
     titulo.setAttribute('tabindex', '-1');
     titulo.focus({preventScroll:true});
@@ -1512,9 +1546,12 @@ document.addEventListener('DOMContentLoaded', function () {
   function mostrar(id, registrar = true) {
     if (id === 'pantallaFinal') id = 'pantallaApoyo';
     if (!ids.includes(id)) return;
-    const esTarjetas = id === 'buscador' && !registrar && location.hash === '#tarjetas-de-ayuda';
+    const esVida = id === 'buscador' && !registrar && location.hash === '#vida-diaria-en-japon';
+    const esTarjetas = esVida || (id === 'buscador' && !registrar && location.hash === '#tarjetas-de-ayuda');
+    ayuda.classList.toggle('aij-vida-vista', esVida);
+    tarjetasTitulo.textContent = esVida ? 'Vida diaria en Japón' : 'Tarjetas de ayuda';
     ayuda.classList.toggle('aij-tarjetas-vista', esTarjetas);
-    ayuda.classList.toggle('aij-llegada-portada', id === 'buscador' && location.hash === '#ayuda-llegada');
+    ayuda.classList.toggle('aij-guia-portada', id === 'buscador' && accesosGuias.has(location.hash));
     if (esTarjetas || (id === 'buscador' && (registrar || location.hash === '#buscador'))) window.aijCerrarFichaTramites?.();
     if (esTarjetas) {
       resultado.classList.add('oculto');
@@ -1542,7 +1579,7 @@ document.addEventListener('DOMContentLoaded', function () {
   window.aijMostrarPantalla = mostrar;
   function restaurarPantalla() {
     const id = location.hash.slice(1) || 'inicio';
-    if (id === 'tarjetas-de-ayuda') mostrar('buscador', false);
+    if (id === 'tarjetas-de-ayuda' || id === 'vida-diaria-en-japon') mostrar('buscador', false);
     else if (ids.includes(id)) mostrar(id, false);
   }
   window.addEventListener('hashchange', restaurarPantalla);
@@ -1654,7 +1691,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const button=Array.from(document.querySelectorAll('.chip[data-key]')).find(b=>b.dataset.key===route[0]);
   if(!button)return;
   showHelp();button.click();result.classList.remove('oculto');
-  if(location.hash==='#ayuda-llegada') document.getElementById('volverBtn').textContent='← Volver a la portada';
+  if(document.getElementById('buscador').classList.contains('aij-guia-portada')) document.getElementById('volverBtn').textContent='← Volver a la portada';
   const footer=document.getElementById('aijLegalFooter');if(footer)footer.style.display='none';
   const details=Array.from(content.querySelectorAll('details'));
   const selected=route[1]?details.find(d=>{const s=d.querySelector('summary');return s&&normalize(s.textContent).includes(normalize(route[1]));}):null;

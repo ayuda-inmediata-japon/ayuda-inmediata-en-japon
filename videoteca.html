@@ -19,21 +19,8 @@
 #videoteca-redes .medicion-opcional{margin-bottom:4px}
 @media(max-width:420px){main{padding-inline:12px}#indice-videos .category,.video-entry{padding-inline:9px}}
 </style>
-<style id="aij-lista-videoteca-css">
-#lista-videos{margin:14px 0 22px}
-#abrir-lista-videos,#volver-lista-videos{display:block;min-height:48px;border:1px solid #9ed4c5;border-radius:12px;background:#203b36;color:#eefbf6;font:inherit;font-weight:750;padding:.5rem .9rem;cursor:pointer}
-#abrir-lista-videos{width:100%;text-align:left;margin-top:.6rem}
-#volver-lista-videos{margin-top:1.1rem}
-#lista-videos :focus-visible,#abrir-lista-videos:focus-visible{outline:3px solid #fbd18c;outline-offset:3px}
-#lista-videos h2{color:#e1f6ee}
-.aij-lista-grupo{padding:0;list-style:none;margin:.4rem 0 1.1rem}
-.aij-lista-grupo li+li{margin-top:.35rem}
-.aij-video-fila{display:grid;grid-template-columns:clamp(54px,17vw,88px) minmax(0,1fr) auto;align-items:center;gap:.6rem;padding:.45rem;background:#152622;border:1px solid #50786f;border-radius:9px;min-height:55px;overflow-wrap:anywhere}
-.aij-video-fila strong{color:#f4faf7}.aij-video-fila small{display:block;color:#c8e1d9}
-.aij-video-mini{position:relative;aspect-ratio:16/9;border-radius:5px;background:#25453d;overflow:hidden;display:grid;place-items:center;color:#e1f6ee}
-.aij-video-mini img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.aij-video-ver{display:inline-grid;min-width:44px;min-height:44px;place-items:center;padding:.25rem .45rem;border:1px solid #9ed4c5;border-radius:8px;font-weight:750;text-decoration:underline}
-@media(max-width:350px){.aij-video-fila{gap:.35rem}.aij-video-ver{padding-inline:.3rem}}
+<style id="aij-catalogo-youtube-css">
+#lista-videos{display:flex;align-items:center;min-height:48px;width:100%;margin-top:.6rem;padding:.5rem .9rem;border:1px solid #9ed4c5;border-radius:12px;background:#203b36;color:#eefbf6;font-weight:750;scroll-margin-top:1rem}
 </style></head><body>
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
 <style id="aij-return-search-style">#aij-return-search{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9990;background:#102c29;color:#fff;border:1px solid #d3e8db;border-radius:22px;padding:9px 13px;font:600 13px/1.3 system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 12px #0006}#aij-return-search:focus-visible{outline:3px solid #f9ce62}body{padding-bottom:55px}</style>
@@ -41,17 +28,11 @@
 <main><a class="back" href="index.html">← Volver al inicio</a><h1>🎬 Videoteca</h1><p>Encuentra un vídeo o una guía en español para viajar, vivir o aprender japonés.</p><section id="videoteca-buscar" aria-label="Buscar en la Videoteca">
   <label for="search">Busca por tema o título</label>
   <input id="search" type="search" placeholder="Ej. tren, restaurante o Gabu" autocomplete="off" enterkeyhint="search">
-  <button type="button" id="abrir-lista-videos" aria-controls="lista-videos" hidden>▶ Ver todos los vídeos</button>
+  <a id="lista-videos" href="https://www.youtube.com/@AyudaInmediataJapon">▶ Ver todos los vídeos en YouTube</a>
   <button type="button" id="abrir-indice-videos" aria-controls="indice-videos" hidden>☰ Índice de vídeos</button>
   <p id="count" role="status" hidden></p>
   <ul id="resultados-videoteca" aria-label="Resultados de búsqueda" hidden></ul>
   <p id="empty" hidden>No encontramos fichas con esa búsqueda. Prueba con otra palabra o abre el índice.</p>
-</section>
-<section id="lista-videos" aria-labelledby="titulo-lista-videos" hidden>
-  <h2 id="titulo-lista-videos" tabindex="-1">Todos los vídeos de la Videoteca</h2>
-  <p>Elige «Ver» para reproducir el vídeo completo o el Short.</p>
-  <div id="filas-lista-videos"></div>
-  <button type="button" id="volver-lista-videos">← Volver a buscar</button>
 </section>
 <section id="indice-videos" aria-labelledby="titulo-indice-videos">
   <button type="button" id="volver-busqueda-videos" hidden>← Volver a buscar</button>
@@ -678,9 +659,6 @@
   const open=q('#abrir-indice-videos'), back=q('#volver-busqueda-videos');
   const output=q('#resultados-videoteca'), status=q('#count'), empty=q('#empty');
   const heading=q('#titulo-indice-videos');
-  const list=q('#lista-videos'), listHeading=q('#titulo-lista-videos');
-  const openList=q('#abrir-lista-videos'), backList=q('#volver-lista-videos');
-  const rows=q('#filas-lista-videos');
   const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const cards=Array.from(index.querySelectorAll('details.video-entry[id]')).map(card=>{
     const title=q(':scope > summary .video-title',card).textContent.trim();
@@ -702,81 +680,18 @@
     status.textContent=matching.length+(matching.length===1?' ficha encontrada':' fichas encontradas');
     status.hidden=false;output.hidden=!matching.length;empty.hidden=!!matching.length;
   }
-  function videoLinks(x){
-    if(x.label) return [];
-    const yt=new Map();
-    const validID=id=>/^[A-Za-z0-9_-]{11}$/.test(id||'');
-    for(const a of x.card.querySelectorAll(':scope > .links a[href]')){
-      const u=new URL(a.href);
-      if(u.protocol!=='https:'||!['www.youtube.com','youtube.com','youtu.be'].includes(u.hostname)) continue;
-      const short=u.pathname.startsWith('/shorts/');
-      const id=u.hostname==='youtu.be'?u.pathname.slice(1):short?u.pathname.split('/')[2]:u.pathname==='/watch'?u.searchParams.get('v'):null;
-      if(!validID(id))continue;
-      const specific=a.textContent.trim().match(/^Ver el Short\s*·\s*(.+)$/i);
-      yt.set(id,{id,short,title:specific?specific[1]:x.title});
-    }
-    for(const frame of x.card.querySelectorAll(':scope > iframe.video-player')){
-      const u=new URL(frame.src);
-      const id=u.pathname.match(/^\/embed\/([A-Za-z0-9_-]{11})\/?$/)?.[1];
-      if(u.protocol!=='https:'||!['www.youtube-nocookie.com','www.youtube.com'].includes(u.hostname)||!validID(id))continue;
-      const row=yt.get(id);
-      if(!row)yt.set(id,{id,short:frame.classList.contains('video-player-vertical'),title:x.title});
-      else if(yt.size>1 && x.card.querySelectorAll(':scope > iframe.video-player').length>1 && frame.title)row.title=frame.title;
-    }
-    if(yt.size) return [...yt.values()].sort((a,b)=>Number(a.short)-Number(b.short)).map(v=>({...v,href:'https://www.youtube.com/'+(v.short?'shorts/':'watch?v=')+v.id,label:v.short?'Short · YouTube':'Completo · YouTube'}));
-    const clip=[...x.card.querySelectorAll(':scope > .links a[href]')].find(a=>/^https:\/\/www\.tiktok\.com\/@[^/]+\/video\/\d+\/?(?:\?.*)?$/.test(a.href));
-    return clip?[{title:x.title,href:clip.href,short:true,label:'Clip · TikTok'}]:[];
-  }
-  function buildList(){
-    if(rows.childElementCount)return;
-    const groups=new Map(), seen=new Set();
-    for(const x of cards){
-      const items=videoLinks(x).filter(v=>{const key=v.id||v.href;if(seen.has(key))return false;seen.add(key);return true;});
-      if(!items.length)continue;
-      if(!groups.has(x.cat))groups.set(x.cat,[]);
-      groups.get(x.cat).push(...items);
-    }
-    for(const [cat, items] of groups){
-      if(items.length===0)continue;
-      if(items[0].title.includes('Episodio 1')) items.sort((a,b)=>Number(a.short)-Number(b.short));
-      const title=doc.createElement('h3'), ul=doc.createElement('ul');
-      title.textContent=cat;ul.className='aij-lista-grupo';ul.setAttribute('aria-label',cat);
-      for(const v of items){
-        const li=doc.createElement('li'), mini=doc.createElement('span'), info=doc.createElement('div'), label=doc.createElement('small'), name=doc.createElement('strong'), play=doc.createElement('a');
-        li.className='aij-video-fila';mini.className='aij-video-mini';mini.setAttribute('aria-hidden','true');mini.textContent='▶';
-        if(v.id){
-          const img=doc.createElement('img');img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
-          img.addEventListener('error',()=>img.remove(),{once:true});img.src='https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg';mini.append(img);
-        }
-        name.textContent=v.title;label.textContent=v.label;info.append(name,label);
-        play.href=v.href;play.className='aij-video-ver';play.textContent='Ver';
-        play.setAttribute('aria-label','Ver '+(v.short?'el clip de ':'')+v.title+' ('+v.label+')');
-        li.append(mini,info,play);ul.append(li);
-      }
-      rows.append(title,ul);
-    }
-  }
-  function view(mode) {index.hidden=mode!=='index';list.hidden=mode!=='list';home.hidden=mode!=='home';if(mode==='list')buildList();}
+  function view(mode) {index.hidden=mode!=='index';home.hidden=mode!=='home';}
   function targetFromHash(){
     try{return doc.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return null;}
   }
   function reveal(){
     const target=targetFromHash();
-    if(target===list){view('list');return;}
     if(!target||!index.contains(target)){view('home');return;}
     view('index');
     for(let node=target;node&&node!==index;node=node.parentElement){if(node.tagName==='DETAILS')node.open=true;}
     if(target!==index)requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
   }
-  open.hidden=back.hidden=openList.hidden=false;
-  openList.addEventListener('click',()=>{
-    history.pushState(history.state,'','#lista-videos');view('list');
-    listHeading.focus({preventScroll:true});listHeading.scrollIntoView({block:'nearest'});
-  });
-  backList.addEventListener('click',()=>{
-    if(targetFromHash()===list)history.replaceState(history.state,'',location.pathname+location.search);
-    view('home');openList.focus();
-  });
+  open.hidden=back.hidden=false;
   field.addEventListener('input',filter);
   open.addEventListener('click',()=>{
     history.pushState(history.state,'','#indice-videos');view('index');

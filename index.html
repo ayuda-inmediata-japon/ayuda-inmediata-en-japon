@@ -834,7 +834,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio.hero:not(.aij-index-view) #aij-abrir-tarjetas{grid-column:2}
 #inicio.hero:not(.aij-index-view) #clima-en-japon>summary,#inicio.hero:not(.aij-index-view) #aij-abrir-tarjetas{width:100%;height:100%;padding:5px 8px!important;background:#102b27;color:#fff;border-color:#86b5a9;font-size:clamp(.8rem,3.65vw,1rem);line-height:1.12}
 #inicio.hero:not(.aij-index-view) .hero-content>.aij-dynamic-hero{height:clamp(144px,22svh,211px)!important}
-#inicio.hero .aij-dynamic-hero h1.aij-titulo-con-logo{position:absolute;z-index:2;top:8px;left:50%;transform:translateX(-50%);margin:0!important;padding:4px 8px;border-radius:99px;background:#102a2be8!important;color:#fff!important;font-size:clamp(.65rem,2.65vw,.82rem)!important;line-height:1.15!important;white-space:nowrap;box-sizing:border-box}
 #inicio.hero:not(.aij-index-view) .aij-brand-fixed strong{font-size:clamp(20px,5.55vw,33px)!important;line-height:1.05}
 #inicio.hero:not(.aij-index-view) .aij-brand-fixed{padding:20px 8px 7px!important}
 #inicio.hero:not(.aij-index-view) .aij-brand-fixed small{font-size:clamp(12px,3.15vw,16px)!important}
@@ -868,6 +867,13 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio.hero:not(.aij-index-view) .aij-music-control small:empty,#inicio.hero:not(.aij-index-view) .aij-music-control span:empty{display:none}
 </style>
 <style id="aij-guias-dentro-del-indice">#inicio #aij-panel-guias:not(.aij-active-curtain){display:none!important}</style>
+<style id="aij-imagen-amplia-portada">
+#inicio.hero:not(.aij-index-view) .hero-content>.aij-dynamic-hero{height:clamp(170px,24svh,236px)!important}
+#inicio.hero .hero-content>h1.aij-titulo-con-logo{font-size:clamp(.875rem,3.7vw,1.05rem)!important;font-weight:680!important;line-height:1.18!important;margin:0!important;padding:0!important;color:#23453c!important;background:none!important;text-align:center}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view) .hero-content>.aij-dynamic-hero{height:clamp(149px,23svh,187px)!important}
+}
+</style>
 </head>
 
 <body>
@@ -880,10 +886,11 @@ details.subtema-card, #resultado, #resultadoContent > section,
 
     <div class="hero-content">
       <div id="aij-japan-clock" aria-label="Fecha y hora de Japón">🇯🇵 Japón (JST) · <time id="aij-clock-time">—</time></div>
-      <div class="aij-banner-2026 aij-dynamic-hero"><div class="aij-scenes" aria-hidden="true"><div class="aij-scene aij-scene-current"></div><div class="aij-scene"></div></div><img class="aij-hero-corner-logo" src="Img/logo.jpg.PNG" alt="" width="48" height="48"><div class="aij-brand-fixed"><div><strong>AYUDA <span>INMEDIATA</span><br>EN JAPÓN</strong><small>Tu guía. Tu idioma. Tu Japón.</small></div></div><h1 class="aij-titulo-con-logo"><span>Guía gratuita en español</span></h1><button type="button" id="aij-hero-pause" aria-label="Pausar imágenes" aria-pressed="false">Ⅱ</button></div>
+      <div class="aij-banner-2026 aij-dynamic-hero"><div class="aij-scenes" aria-hidden="true"><div class="aij-scene aij-scene-current"></div><div class="aij-scene"></div></div><img class="aij-hero-corner-logo" src="Img/logo.jpg.PNG" alt="" width="48" height="48"><div class="aij-brand-fixed"><div><strong>AYUDA <span>INMEDIATA</span><br>EN JAPÓN</strong><small>Tu guía. Tu idioma. Tu Japón.</small></div></div><button type="button" id="aij-hero-pause" aria-label="Pausar imágenes" aria-pressed="false">Ⅱ</button></div>
 
       
 
+      <h1 class="aij-titulo-con-logo"><span>Guía gratuita en español</span></h1>
       <p class="hero-sub aij-course-note">Aprende japonés con frases, videos y ejercicios.</p>
 
 

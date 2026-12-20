@@ -112,7 +112,8 @@
     if(externalHash && location.hash===externalHash) {
       history.replaceState(history.state,'',location.pathname+location.search);
       externalHash='';
-      if (!parent && page === 'planifica.html') doc.body.classList.remove('modo-subtema');
+      if (!parent && /^(planifica|turismo)\.html$/.test(page)) doc.body.classList.remove('modo-subtema');
+      if (!parent && page === 'descubre-japon.html') window.dispatchEvent(new Event('hashchange'));
     }
     if(parent)show(parent,null,false);else reset();
     if(trigger && trigger.getClientRects().length){
@@ -187,6 +188,11 @@
     show(panel,null,false);
     requestAnimationFrame(()=>{if(active===panel)target.scrollIntoView({block:'start',behavior:'instant'});});
   }
+  doc.addEventListener('aij:reservas-tema',e=>{
+    if(page!=='reservas.html')return;
+    const panel=e.detail?.target?.closest('details');
+    if(panel?.open)show(panel,e.detail.opener);
+  });
   window.addEventListener('hashchange',()=>requestAnimationFrame(fromHash));
   if (location.hash) requestAnimationFrame(fromHash);
 })();

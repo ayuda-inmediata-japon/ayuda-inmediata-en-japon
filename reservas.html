@@ -73,7 +73,7 @@ details.category[open]{margin:16px 0 22px}
   <meta name="description" content="Encuentra actividades, excursiones y tours en Japón, opciones para viajar con niños o personas mayores, planes bajo techo, alojamiento y transporte.">
   <link rel="canonical" href="https://ayuda-inmediata-japon.github.io/ayuda-inmediata-en-japon/reservas.html">
 <link rel="stylesheet" href="cortinas-aij.css?v=1">
-<script src="cortinas-aij.js?v=1" defer></script>
+<script src="cortinas-aij.js?v=2" defer></script>
 </head>
 <body>
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
@@ -973,7 +973,7 @@ document.querySelectorAll('details.provider').forEach(p=>{
  });
  document.addEventListener('click',event=>{const a=event.target.closest('a[href^="#"]');if(!a||a.getAttribute('href')==='#')return;const target=document.getElementById(a.getAttribute('href').slice(1));if(!target)return;event.preventDefault();
  const category=target.closest('details.category');if(category)category.open=true;
- setTimeout(()=>{const ancestors=[];for(let el=target;el;el=el.parentElement)if(el.tagName==='DETAILS')ancestors.unshift(el);ancestors.forEach(el=>el.open=true);target.scrollIntoView({behavior:'smooth',block:'start'});},40);
+ setTimeout(()=>{const ancestors=[];for(let el=target;el;el=el.parentElement)if(el.tagName==='DETAILS')ancestors.unshift(el);ancestors.forEach(el=>el.open=true);target.scrollIntoView({behavior:'smooth',block:'start'});document.dispatchEvent(new CustomEvent('aij:reservas-tema',{detail:{target,opener:a}}));},40);
  });
  document.querySelectorAll('.res-region,.res-pref').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)Array.from(d.parentElement.children).filter(el=>el.tagName==='DETAILS'&&el!==d).forEach(el=>el.open=false);}));
 })();

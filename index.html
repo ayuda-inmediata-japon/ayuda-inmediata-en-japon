@@ -671,7 +671,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </style>
 <style id="aij-portada-compacta-20261220">
 #inicio #aij-accesos-portada{display:grid;width:100%;max-width:520px;box-sizing:border-box;gap:5px}
-#inicio #aij-accesos-portada{grid-template-columns:repeat(3,minmax(0,1fr))}
+#inicio #aij-accesos-portada{grid-template-columns:repeat(2,minmax(0,1fr))}
 #inicio #aij-accesos-portada a{display:flex;align-items:center;justify-content:center;gap:3px;min-height:44px;padding:4px 3px;box-sizing:border-box;border:1px solid #86b5a9;border-radius:10px;background:#102b27;color:#fff;font-size:clamp(12px,3.5vw,16px);font-weight:750;line-height:1.2;text-decoration:none;text-align:center;overflow-wrap:anywhere}
 #inicio #aij-accesos-portada a:focus-visible{outline:3px solid #ffe7a0;outline-offset:2px}
 @media(max-width:600px){
@@ -735,6 +735,14 @@ details.subtema-card, #resultado, #resultadoContent > section,
 @media(max-width:350px){#inicio .aij-index-columns{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style id="aij-tarjetas-ayuda">
+#inicio #aij-llegada-destacada{display:flex;justify-content:space-between;align-items:center;gap:.7rem;width:100%;max-width:520px;box-sizing:border-box;min-height:56px;margin:0 auto;padding:.55rem .8rem;border:1px solid #315e50;border-radius:12px;background:#164e3f;color:#fff;text-decoration:none;line-height:1.25;text-align:left}
+#inicio #aij-llegada-destacada strong{display:block;font-size:1.12rem}
+#inicio #aij-llegada-destacada small{display:block;margin-top:.22rem;color:#eef9f3;font-size:.9rem}
+#inicio #aij-llegada-destacada:focus-visible{outline:3px solid #e3a92f;outline-offset:3px}
+#buscador.aij-llegada-portada>.panel>:not(style):not(#resultado){display:none!important}
+#buscador.aij-llegada-portada #resultado:not(.oculto){display:flex;flex-direction:column;margin-top:0}
+#buscador.aij-llegada-portada #resultado .resultado-head{order:1;border:0;padding:.25rem 1rem 1rem}
+#buscador.aij-llegada-portada #resultado .volver-btn{min-height:48px}
 #inicio #aij-abrir-tarjetas{display:flex;justify-content:space-between;align-items:center;gap:.6rem;width:100%;max-width:520px;box-sizing:border-box;min-height:48px;margin:0 auto;padding:.55em .85em;border:1px solid #79a99c;border-radius:12px;background:#123e34;color:#fff;font-weight:760;font-size:1.05rem;line-height:1.25;text-align:left;text-decoration:none}
 #inicio #aij-abrir-tarjetas:focus-visible,#buscador #aij-tarjetas-volver:focus-visible{outline:3px solid #e3a92f;outline-offset:3px}
 #buscador #aij-tarjetas-titulo,#buscador #aij-tarjetas-volver{display:none}
@@ -807,6 +815,9 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <form id="aij-global-form" role="search"><input id="aij-global-input" type="search" autocomplete="off" placeholder="Ej.: robo, policía, hotel, visa…" aria-label="Buscar información en toda la página" required><button type="submit">Buscar</button></form>
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
 </section>
+<a id="aij-llegada-destacada" href="#ayuda-llegada">
+  <span><strong><span aria-hidden="true">✈️ </span>Llegada a Japón</strong><small>Del aeropuerto a tu alojamiento: equipaje, internet y transporte.</small></span><span aria-hidden="true">›</span>
+</a>
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>
   <div id="aij-clima-portada"><button id="aij-clima-volver" type="button">← Volver a la portada</button><section id="aij-weather" aria-label="Clima de Japón">
@@ -819,7 +830,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </section></div>
 </details>
 <nav id="aij-accesos-portada" aria-label="Accesos rápidos">
-<a href="noticias.html">📰 Noticias</a><a href="#ayuda-emergencias">🚨 Emergencias</a><a href="turismo.html">🗾 Turismo</a><a href="#ayuda-tramites">📋 Trámites</a><a href="japones.html">📚 Japonés</a><a href="videoteca.html">🎬 Videoteca</a>
+<a href="#ayuda-emergencias">🚨 Emergencias</a><a href="turismo.html">🗾 Turismo</a><a href="japones.html">📚 Japonés</a><a href="videoteca.html">🎬 Videoteca</a>
 </nav>
 <a id="aij-abrir-tarjetas" href="#tarjetas-de-ayuda"><span><span aria-hidden="true">🗂️ </span>Tarjetas de ayuda</span><span aria-hidden="true">›</span></a>
 <nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
@@ -1090,13 +1101,10 @@ details.subtema-card, #resultado, #resultadoContent > section,
         </button>
 
         
-<button class="chip" type="button" data-key="servicios">
+<button class="chip" type="button" data-key="servicios"
+        style="grid-column:1 / -1;justify-self:center;width:50%;box-sizing:border-box;">
   🧰 Servicios
 </button>
-<a id="aij-tarjeta-reservas" href="reservas.html" class="chip"
-   style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;">
-  <span aria-hidden="true">🎟️&nbsp;</span>Reservas
-</a>
 
       </div>
 
@@ -1483,6 +1491,11 @@ document.addEventListener('DOMContentLoaded', function () {
   let ultimaTarjeta = null;
 
   ayuda.addEventListener('click', event => {
+    if (ayuda.classList.contains('aij-llegada-portada') && event.target.closest('#volverBtn')) {
+      mostrar('inicio');
+      document.getElementById('aij-llegada-destacada').focus();
+      return;
+    }
     if (!ayuda.classList.contains('aij-tarjetas-vista')) return;
     if (event.target.closest('#volverBtn')) {
       (ultimaTarjeta || tarjetasTitulo).focus({preventScroll:true});
@@ -1501,6 +1514,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!ids.includes(id)) return;
     const esTarjetas = id === 'buscador' && !registrar && location.hash === '#tarjetas-de-ayuda';
     ayuda.classList.toggle('aij-tarjetas-vista', esTarjetas);
+    ayuda.classList.toggle('aij-llegada-portada', id === 'buscador' && location.hash === '#ayuda-llegada');
     if (esTarjetas || (id === 'buscador' && (registrar || location.hash === '#buscador'))) window.aijCerrarFichaTramites?.();
     if (esTarjetas) {
       resultado.classList.add('oculto');
@@ -1640,6 +1654,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const button=Array.from(document.querySelectorAll('.chip[data-key]')).find(b=>b.dataset.key===route[0]);
   if(!button)return;
   showHelp();button.click();result.classList.remove('oculto');
+  if(location.hash==='#ayuda-llegada') document.getElementById('volverBtn').textContent='← Volver a la portada';
   const footer=document.getElementById('aijLegalFooter');if(footer)footer.style.display='none';
   const details=Array.from(content.querySelectorAll('details'));
   const selected=route[1]?details.find(d=>{const s=d.querySelector('summary');return s&&normalize(s.textContent).includes(normalize(route[1]));}):null;

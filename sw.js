@@ -71,6 +71,9 @@ self.addEventListener("fetch", (event) => {
 
   if (url.origin !== self.location.origin) return;
 
+  // La reproducción de MP3 requiere que los rangos HTTP lleguen al servidor.
+  if (url.pathname.endsWith('/audio/paseo-tranquilo.mp3')) return;
+
   // Para páginas HTML: primero intenta obtener la versión más reciente.
   if (request.mode === "navigate") {
     event.respondWith(

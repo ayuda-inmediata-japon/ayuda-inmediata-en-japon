@@ -761,6 +761,15 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </style>
 <link rel="stylesheet" href="cortinas-aij.css?v=2">
 <script src="cortinas-aij.js?v=4" defer></script>
+<style id="aij-tramites-enfocado">
+#buscador.aij-tramites-activo>.panel>:not(#resultado):not(style){display:none!important}
+#buscador.aij-tramites-activo #resultado{margin-top:0}
+#buscador.aij-tramites-activo #resultado .resultado-head{border:0;padding:.25rem 1rem 1rem}
+#buscador.aij-tramites-activo #resultado .volver-btn{min-height:48px;font:inherit;font-weight:750}
+#buscador.aij-tramites-activo #aij-temas-relacionados{display:none}
+#buscador.aij-tramites-activo .subtema-content a{color:#b8eeff;text-decoration:underline;text-underline-offset:.14em}
+#buscador.aij-tramites-activo #tramites-frases,#buscador.aij-tramites-activo #tramites-consejos{margin:.65rem 0}
+</style>
 </head>
 
 <body>
@@ -1351,7 +1360,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261217-enlaces"></script>
+  <script src="app.js?v=20261220-tramites"></script>
 
   <!-- Service Worker -->
   <script>
@@ -1454,6 +1463,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function mostrar(id, registrar = true) {
     if (id === 'pantallaFinal') id = 'pantallaApoyo';
     if (!ids.includes(id)) return;
+    if (id === 'buscador' && (registrar || location.hash === '#buscador')) window.aijCerrarFichaTramites?.();
     if (registrar && location.hash !== "#" + id) {
       history.pushState(null, "", "#" + id);
     }

@@ -3501,6 +3501,9 @@ alt=" licencia en japon">
 
 </div>
 
+<details class="subtema-card" id="tramites-frases">
+  <summary>🗣️ Frases en japonés para hacer trámites</summary>
+  <div class="subtema-content">
 <h3>🌐 Si tienes dificultad con el idioma</h3>
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
@@ -3583,6 +3586,13 @@ Yakusho wa doko desu ka?<br><br>
 
 </ul>
 
+
+  </div>
+</details>
+
+<details class="subtema-card" id="tramites-consejos">
+  <summary>💡 Consejos y opciones de la guía</summary>
+  <div class="subtema-content">
 <div style="
 border:3px solid #f5c542;
 border-radius:10px;
@@ -3646,33 +3656,9 @@ También puedes colaborar con tarjeta o débito.
 
 </div>
 
-<div style="margin-top:30px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
 
-<button onclick="document.getElementById('buscador').scrollIntoView({behavior:'smooth'})"
-style="
-background:#2ecc71;
-color:white;
-padding:12px 16px;
-border:none;
-border-radius:10px;
-font-weight:bold;
-">
-⬅️ Volver al buscador
-</button>
-
-<button onclick="document.getElementById('tramites').scrollIntoView({behavior:'smooth'})"
-style="
-background:#3498db;
-color:white;
-padding:12px 16px;
-border:none;
-border-radius:10px;
-font-weight:bold;
-">
-⬆️ Volver al tema Trámites
-</button>
-
-</div>
+  </div>
+</details>
 `,
 servicios: `
 <h2 id="servicios">💼 Prueba y ayuda personalizada</h2>
@@ -4350,11 +4336,37 @@ airbnb: "alojamiento",
   laboral: "servicios"
 };
 
+  const buscadorTramites = document.getElementById("buscador");
+  const controlesResultado = resultado?.querySelector(".resultado-head");
+  function vistaTramites(activa) {
+    buscadorTramites?.classList.toggle("aij-tramites-activo", activa);
+    if (controlesResultado) {
+      if (activa) resultado.append(controlesResultado);
+      else resultado.prepend(controlesResultado);
+    }
+    if (volverBtn) volverBtn.textContent = activa
+      ? (/^#(?:ayuda-)?tramites$/.test(location.hash) ? "← Volver a la portada" : "← Volver al buscador")
+      : "⬅️ Volver";
+  }
+  window.aijCerrarFichaTramites = () => {
+    if (!buscadorTramites?.classList.contains("aij-tramites-activo")) return;
+    vistaTramites(false);
+    resultado?.classList.add("oculto");
+    resultadoContent?.replaceChildren();
+    if (searchInput) searchInput.value = "";
+  };
+
   const mostrar = (html) => {
     if (!resultado || !resultadoContent) return;
     resultadoContent.innerHTML = html;
+    const tituloTramites = resultadoContent.querySelector("#tr");
+    vistaTramites(Boolean(tituloTramites));
     resultado.classList.remove("oculto");
-    resultado.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (tituloTramites) {
+      tituloTramites.setAttribute("tabindex", "-1");
+      tituloTramites.focus({preventScroll:true});
+      resultado.scrollIntoView({behavior:"instant",block:"start"});
+    } else resultado.scrollIntoView({behavior:"smooth",block:"start"});
   };
 
 const mostrarNoEncontrado = () => {
@@ -4467,12 +4479,16 @@ target="_blank">
   // Volver
   if (volverBtn) {
     volverBtn.addEventListener("click", () => {
+      const volverPortada=buscadorTramites?.classList.contains("aij-tramites-activo") && /^#(?:ayuda-)?tramites$/.test(location.hash);
+      vistaTramites(false);
       if (resultado) resultado.classList.add("oculto");
-      if (resultadoContent) resultadoContent.innerHTML = "";
+      if (resultadoContent) resultadoContent.replaceChildren();
       if (searchInput) searchInput.value = "";
-
-      const buscador = document.getElementById("buscador");
-      if (buscador) buscador.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (volverPortada && typeof window.aijMostrarPantalla==="function") {
+        window.aijMostrarPantalla("inicio");
+      } else if (buscadorTramites) {
+        buscadorTramites.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     });
   }
 

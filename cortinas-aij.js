@@ -159,6 +159,13 @@
   function fromHash() {
     let id;
     try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+    // Atrás/Adelante desde un tema abierto manualmente también vuelve a una vista limpia.
+    if(page==='videoteca.html' && (!id || id==='indice-videos')){
+      reset();
+      externalHash='';
+      all('#indice-videos details[open]').forEach(panel=>{if(isDetails(panel))panel.open=false;});
+      return;
+    }
     const target=id&&doc.getElementById(id);
     if(!target){if(active&&externalHash){reset();externalHash='';}return;}
     if(!rootFor(target)||target.closest(excluded))return;

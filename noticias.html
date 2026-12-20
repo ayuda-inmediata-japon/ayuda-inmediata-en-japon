@@ -335,6 +335,13 @@
 #noticias-navegacion a{display:inline-flex;align-items:center;min-height:44px;width:auto;max-width:100%;padding:.35rem .65rem;margin:.16rem;color:#c5f4e5;text-decoration:underline;text-underline-offset:.14em;background:transparent;border:0;font:inherit;box-shadow:none;position:static}
 :is(#avisos-destacados,#noticias-por-tema,#noticias-enlaces,#noticias-navegacion) :focus-visible{outline:3px solid #f6d789;outline-offset:2px}
 #noticias-musica:empty{display:none}
+#noticias-por-tema{padding:0;border:0;background:transparent;margin:.7rem 0 1rem}
+#noticias-por-tema>h2{margin:.25rem 0 .55rem;font-size:1.15rem;text-align:left}
+#noticias-por-tema>div{padding:0}
+#avisos-viaje-seguridad{margin:.45rem 0;padding:0;background:#162523;border:1px solid #82aa9c;border-radius:14px}
+#avisos-viaje-seguridad>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;text-align:left;gap:.6rem;padding:.65rem .82rem;font-size:1rem;color:#ecfaf5;background:#203835;border-radius:13px}
+#avisos-viaje-seguridad>summary::after{position:static;transform:none;flex:none;color:#a1e9b0}
+#avisos-viaje-seguridad:has(> #avisos-destacados) #avisos-destacados{padding:0 .65rem}
 </style>
 </head>
 
@@ -347,53 +354,10 @@
 
   <header id="noticias-entrada">
     <h1>📰 Noticias útiles en Japón</h1>
-    <p class="intro">En español, para quienes viven en Japón o vienen de visita.</p>
+    <p class="intro">En español, para vivir o viajar por Japón.</p>
   </header>
-  <section id="avisos-destacados" aria-labelledby="avisos-verificados-titulo">
-    <h2 id="avisos-verificados-titulo">Avisos destacados</h2>
-    <details class="aij-noticias-tema aij-aviso-destacado" data-aviso-hasta="2026-12-25T22:00:00+09:00" hidden>
-      <summary>Hokkaidō y Sanriku: aviso de preparación sísmica</summary>
-      <article id="aviso-sismico-hokkaido-sanriku" hidden class="noticia" data-aviso-hasta="2026-12-25T22:00:00+09:00">
-      <h3>Aviso de preparación sísmica para zonas de Hokkaidō y Sanriku</h3>
-      <p class="fecha"><time datetime="2026-12-19T00:15:00+09:00">19 de diciembre de 2026, 00:15</time> · Hora de Japón</p>
-      <p>Tras el terremoto del 18 de diciembre frente a Hokkaidō, la Agencia Meteorológica de Japón pidió reforzar temporalmente la preparación en municipios designados, principalmente en la costa del Pacífico entre Hokkaidō y Chiba. <strong>No es una predicción ni una orden de evacuación.</strong> El período especial está previsto hasta el <time datetime="2026-12-25T22:00:00+09:00">25 de diciembre a las 22:00</time> (hora de Japón).</p>
-      <p><strong>Qué hacer:</strong> comprueba si tu municipio está incluido, identifica tu ruta de evacuación y sigue las indicaciones locales. Si estás en una zona de riesgo de tsunami y sientes una sacudida fuerte o prolongada, o se emite una alerta de tsunami, evacúa de inmediato a un lugar elevado o a un refugio designado. Si viajas en tren por Hokkaidō, consulta el estado de tu línea antes de salir.</p>
-      <a class="fuente" href="https://www.jma.go.jp/jma/press/2612/19b/202612190045.html" target="_blank" rel="noopener noreferrer">Comunicado oficial de la Agencia Meteorológica de Japón</a>
-      <a class="fuente" href="https://www.bousai.go.jp/pdf/261219.pdf#page=17" target="_blank" rel="noopener noreferrer">Mapa oficial de zonas y período de preparación (PDF)</a>
-      <a class="fuente" href="https://www3.jrhokkaido.co.jp/webunkou/" target="_blank" rel="noopener noreferrer">Estado de trenes de JR Hokkaidō</a>
-      <p><a href="index.html#ayuda-terremoto">Consulta nuestra guía de terremotos en español</a>.</p>
-    </article>
-    </details>
-    <details class="aij-noticias-tema aij-aviso-destacado" data-aviso-hasta="2027-01-04T00:00:00+09:00" hidden>
-      <summary>Tokio en Nochevieja: últimos trenes</summary>
-      <article id="tokio-trenes-nochevieja" hidden class="noticia" data-aviso-hasta="2027-01-04T00:00:00+09:00">
-      <h3>Tokio en Nochevieja: comprueba el último tren de vuelta</h3>
-      <p class="fecha">Del 30 de diciembre de 2026 al 3 de enero de 2027, inclusive (hora de Japón).</p>
-      <p><strong>A quién afecta:</strong> a turistas y residentes que se muevan en metro o tren por Tokio y alrededores durante las fiestas.</p>
-      <p><strong>Tokyo Metro:</strong> todas sus líneas tendrán horario de sábado y festivo. No habrá servicio de madrugada entre el 31 de diciembre y el 1 de enero.</p>
-      <p><strong>JR East:</strong> habrá trenes adicionales después del último servicio habitual en seis líneas o tramos, incluida la Yamanote. Los horarios dependen del trayecto. JR East indica que los trenes extra aparecerán en su buscador de rutas y su app a partir del 7 de diciembre.</p>
-      <p><strong>Qué hacer:</strong> antes de salir, busca la ruta de regreso hasta tu alojamiento para la hora real a la que volverás. Si es pasada la medianoche, selecciona el 1 de enero y comprueba el último transbordo. Si vas al aeropuerto, revisa esa conexión por separado.</p>
-      <a class="fuente" href="https://www.tokyometro.jp/lang_en/news/225706.html" target="_blank" rel="noopener noreferrer">Aviso oficial de Tokyo Metro</a>
-      <p><a href="cuadernillo-japones-01.html#ficha-ultimo-tren">Practica cómo preguntar en japonés a qué hora sale el primer tren</a>.</p>
-      <a class="fuente" href="https://www.jreast.co.jp/press/2026/20261022_ho.pdf#page=8" target="_blank" rel="noopener noreferrer">Horarios de JR East (PDF, página 8)</a>
-    </article>
-    </details>
-    <details class="aij-noticias-tema aij-aviso-destacado" data-aviso-hasta="2027-01-12T00:00:00+09:00" hidden>
-      <summary>Nozomi: reservas durante las fiestas</summary>
-      <article id="nozomi-reservas" hidden class="noticia" data-aviso-hasta="2027-01-12T00:00:00+09:00">
-      <h3>Nozomi: todos los asientos serán con reserva en dos períodos</h3>
-      <p class="fecha">Del 25 de diciembre de 2026 al 5 de enero de 2027 y del 9 al 11 de enero de 2027, inclusive (hora de Japón).</p>
-      <p><strong>A quién afecta y dónde:</strong> a quienes quieran viajar sentados en un Nozomi del Tōkaidō o San’yō Shinkansen entre Tokio y Hakata. La medida especial no se aplica del 6 al 8 de enero.</p>
-      <p><strong>Qué hacer:</strong> elige el trayecto y la fecha en <a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer">Smart EX (inglés)</a>, selecciona un Nozomi con asiento disponible y confirma la reserva. También puedes comprar en una ventanilla JR o una máquina de billetes de asiento reservado. La venta ordinaria abre a las 10:00 (hora de Japón) un mes antes del viaje. Smart EX ofrece reserva anticipada para algunos productos. Hikari y Kodama mantienen asientos sin reserva.</p>
-      <a class="fuente" href="https://railway.jr-central.co.jp/nozomi/" target="_blank" rel="noopener noreferrer">Fechas y reservas oficiales de JR Central (japonés)</a>
-      <a class="fuente" href="https://global.jr-central.co.jp/en/nozomi/" target="_blank" rel="noopener noreferrer">Cómo viajar en el Nozomi (inglés)</a>
-    </article>
-    </details>
-
-    <p class="aij-sin-avisos">Ahora no hay avisos destacados. Consulta las noticias por tema.</p>
-  </section>
-  <details class="aij-noticias-tema" id="noticias-por-tema">
-    <summary>Noticias por tema</summary>
+  <section id="noticias-por-tema" aria-labelledby="noticias-por-tema-titulo">
+    <h2 id="noticias-por-tema-titulo">Noticias por tema</h2>
   <div class="aij-noticias-tarjetas">
     <details class="aij-noticias-tema" id="noticias-residencia">
       <summary>🛂 Visados y residencia</summary>
@@ -829,9 +793,55 @@
     </details>
   </div>
 
+  </section>
+  <details class="aij-noticias-tema" id="avisos-viaje-seguridad">
+    <summary>Avisos de viaje y seguridad</summary>
+  <section id="avisos-destacados" aria-labelledby="avisos-verificados-titulo">
+    <h2 id="avisos-verificados-titulo">Avisos actuales</h2>
+    <details class="aij-noticias-tema aij-aviso-destacado" data-aviso-hasta="2026-12-25T22:00:00+09:00" hidden>
+      <summary>Hokkaidō y Sanriku: aviso de preparación sísmica</summary>
+      <article id="aviso-sismico-hokkaido-sanriku" hidden class="noticia" data-aviso-hasta="2026-12-25T22:00:00+09:00">
+      <h3>Aviso de preparación sísmica para zonas de Hokkaidō y Sanriku</h3>
+      <p class="fecha"><time datetime="2026-12-19T00:15:00+09:00">19 de diciembre de 2026, 00:15</time> · Hora de Japón</p>
+      <p>Tras el terremoto del 18 de diciembre frente a Hokkaidō, la Agencia Meteorológica de Japón pidió reforzar temporalmente la preparación en municipios designados, principalmente en la costa del Pacífico entre Hokkaidō y Chiba. <strong>No es una predicción ni una orden de evacuación.</strong> El período especial está previsto hasta el <time datetime="2026-12-25T22:00:00+09:00">25 de diciembre a las 22:00</time> (hora de Japón).</p>
+      <p><strong>Qué hacer:</strong> comprueba si tu municipio está incluido, identifica tu ruta de evacuación y sigue las indicaciones locales. Si estás en una zona de riesgo de tsunami y sientes una sacudida fuerte o prolongada, o se emite una alerta de tsunami, evacúa de inmediato a un lugar elevado o a un refugio designado. Si viajas en tren por Hokkaidō, consulta el estado de tu línea antes de salir.</p>
+      <a class="fuente" href="https://www.jma.go.jp/jma/press/2612/19b/202612190045.html" target="_blank" rel="noopener noreferrer">Comunicado oficial de la Agencia Meteorológica de Japón</a>
+      <a class="fuente" href="https://www.bousai.go.jp/pdf/261219.pdf#page=17" target="_blank" rel="noopener noreferrer">Mapa oficial de zonas y período de preparación (PDF)</a>
+      <a class="fuente" href="https://www3.jrhokkaido.co.jp/webunkou/" target="_blank" rel="noopener noreferrer">Estado de trenes de JR Hokkaidō</a>
+      <p><a href="index.html#ayuda-terremoto">Consulta nuestra guía de terremotos en español</a>.</p>
+    </article>
+    </details>
+    <details class="aij-noticias-tema aij-aviso-destacado" data-aviso-hasta="2027-01-04T00:00:00+09:00" hidden>
+      <summary>Tokio en Nochevieja: últimos trenes</summary>
+      <article id="tokio-trenes-nochevieja" hidden class="noticia" data-aviso-hasta="2027-01-04T00:00:00+09:00">
+      <h3>Tokio en Nochevieja: comprueba el último tren de vuelta</h3>
+      <p class="fecha">Del 30 de diciembre de 2026 al 3 de enero de 2027, inclusive (hora de Japón).</p>
+      <p><strong>A quién afecta:</strong> a turistas y residentes que se muevan en metro o tren por Tokio y alrededores durante las fiestas.</p>
+      <p><strong>Tokyo Metro:</strong> todas sus líneas tendrán horario de sábado y festivo. No habrá servicio de madrugada entre el 31 de diciembre y el 1 de enero.</p>
+      <p><strong>JR East:</strong> habrá trenes adicionales después del último servicio habitual en seis líneas o tramos, incluida la Yamanote. Los horarios dependen del trayecto. JR East indica que los trenes extra aparecerán en su buscador de rutas y su app a partir del 7 de diciembre.</p>
+      <p><strong>Qué hacer:</strong> antes de salir, busca la ruta de regreso hasta tu alojamiento para la hora real a la que volverás. Si es pasada la medianoche, selecciona el 1 de enero y comprueba el último transbordo. Si vas al aeropuerto, revisa esa conexión por separado.</p>
+      <a class="fuente" href="https://www.tokyometro.jp/lang_en/news/225706.html" target="_blank" rel="noopener noreferrer">Aviso oficial de Tokyo Metro</a>
+      <p><a href="cuadernillo-japones-01.html#ficha-ultimo-tren">Practica cómo preguntar en japonés a qué hora sale el primer tren</a>.</p>
+      <a class="fuente" href="https://www.jreast.co.jp/press/2026/20261022_ho.pdf#page=8" target="_blank" rel="noopener noreferrer">Horarios de JR East (PDF, página 8)</a>
+    </article>
+    </details>
+    <details class="aij-noticias-tema aij-aviso-destacado" data-aviso-hasta="2027-01-12T00:00:00+09:00" hidden>
+      <summary>Nozomi: reservas durante las fiestas</summary>
+      <article id="nozomi-reservas" hidden class="noticia" data-aviso-hasta="2027-01-12T00:00:00+09:00">
+      <h3>Nozomi: todos los asientos serán con reserva en dos períodos</h3>
+      <p class="fecha">Del 25 de diciembre de 2026 al 5 de enero de 2027 y del 9 al 11 de enero de 2027, inclusive (hora de Japón).</p>
+      <p><strong>A quién afecta y dónde:</strong> a quienes quieran viajar sentados en un Nozomi del Tōkaidō o San’yō Shinkansen entre Tokio y Hakata. La medida especial no se aplica del 6 al 8 de enero.</p>
+      <p><strong>Qué hacer:</strong> elige el trayecto y la fecha en <a href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer">Smart EX (inglés)</a>, selecciona un Nozomi con asiento disponible y confirma la reserva. También puedes comprar en una ventanilla JR o una máquina de billetes de asiento reservado. La venta ordinaria abre a las 10:00 (hora de Japón) un mes antes del viaje. Smart EX ofrece reserva anticipada para algunos productos. Hikari y Kodama mantienen asientos sin reserva.</p>
+      <a class="fuente" href="https://railway.jr-central.co.jp/nozomi/" target="_blank" rel="noopener noreferrer">Fechas y reservas oficiales de JR Central (japonés)</a>
+      <a class="fuente" href="https://global.jr-central.co.jp/en/nozomi/" target="_blank" rel="noopener noreferrer">Cómo viajar en el Nozomi (inglés)</a>
+    </article>
+    </details>
+
+    <p class="aij-sin-avisos">Ahora no hay avisos destacados. Consulta las noticias por tema.</p>
+  </section>
   </details>
   <details class="aij-noticias-tema" id="noticias-enlaces">
-    <summary>Fuentes y avisos anteriores</summary>
+    <summary>Más noticias en español y fuentes</summary>
     <div class="aij-noticias-lista">
   <details id="noticias-archivo-editorial">
     <summary>📁 Avisos anteriores</summary>

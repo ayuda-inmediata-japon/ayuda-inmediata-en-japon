@@ -1,4 +1,4 @@
-const CACHE_NAME = "ayuda-japon-v74";
+const CACHE_NAME = "ayuda-japon-v75";
 
 const CORE_FILES = [
   "./",
@@ -7,8 +7,8 @@ const CORE_FILES = [
   "./estudiar-japon-gogo-nihon.html",
   "./styles.css",
   "./app.js?v=20261220-titulos-portada",
-  "./smart-search.js?v=20261219-gabu",
-  "./search-index.json?v=20261219-gabu",
+  "./smart-search.js?v=20261221-hokkaido",
+  "./search-index.json?v=20261221-hokkaido",
   "./vida-tramites.html",
   "./manifest.json",
   "./turismo.html",

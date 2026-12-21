@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-21T15:10:35.129265+00:00",
+  "updated_at": "2026-12-21T22:37:25.772844+00:00",
   "items": [
+    {
+      "id": "6b6ae7733671890084a3",
+      "title": "北海道・三陸沖後発地震注意情報 北日本など冷え込む",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95436",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-21T21:38:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "ccf02b1723344123a715",
       "title": "福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-04T15:41:12+00:00",
       "language": "ja",
       "category_es": "Trabajo y salarios"
-    },
-    {
-      "id": "0630b59cb40d0d2e6fac",
-      "title": "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84812",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-02T08:23:29+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [

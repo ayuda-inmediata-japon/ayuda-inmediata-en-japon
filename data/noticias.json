@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T23:30:54.997782+00:00",
+  "updated_at": "2026-12-21T05:34:40.183259+00:00",
   "items": [
+    {
+      "id": "0833db95cee5cfd40d31",
+      "title": "「北海道・三陸沖後発地震注意情報」厳しい冷え込み 備えを",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261221de94791",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-21T04:08:56+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
+    {
+      "id": "ccf02b1723344123a715",
+      "title": "福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261221de94898",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-21T03:54:35+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "1ab33298baf909170542",
       "title": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
@@ -16,15 +34,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261220de94743",
       "source": "NHK Noticias",
       "published_at": "2026-12-20T21:21:45+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "0833db95cee5cfd40d31",
-      "title": "「北海道・三陸沖後発地震注意情報」冬の避難 想定した備えを",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261221de94791",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-20T19:49:12+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
     },
@@ -261,15 +270,6 @@
       "published_at": "2026-12-02T08:23:29+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "65f9b5e9b54a03b0db73",
-      "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84134",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-01T02:37:00+00:00",
-      "language": "ja",
-      "category_es": "Inmigración y residencia"
     }
   ],
   "archive": [

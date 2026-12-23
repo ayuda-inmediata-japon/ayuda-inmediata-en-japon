@@ -880,6 +880,22 @@ details.subtema-card, #resultado, #resultadoContent > section,
 }
 </style>
 <style>
+#inicio .aij-home-intro {
+  margin: 0;
+  color: #23453c;
+  font-size: .875rem;
+  line-height: 1.25;
+  text-align: center;
+}
+#inicio .aij-home-news {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #16362d;
+  font-weight: 700;
+  text-decoration: underline;
+}
+#inicio .aij-home-news:focus-visible { outline: 3px solid #145643; outline-offset: 2px; }
 #inicio .aij-japanese-app {
   display: inline-flex;
   align-items: center;
@@ -934,6 +950,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
       
 
       <h1 class="aij-titulo-con-logo"><span>Guía gratuita en español</span></h1>
+      <p class="aij-home-intro">Para viajar, vivir y aprender japonés en Japón.</p>
       <a class="aij-course-note aij-japanese-app" href="https://japones-para-todos-escritura.creamygrebe16384.chatgpt.site">
         <span aria-hidden="true" lang="ja">あ</span>
         <span><strong>Japonés para Todos</strong><small>Practica escritura y frases en japonés gratis</small></span>
@@ -945,6 +962,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <h2 id="aij-titulo-buscador" tabindex="-1">🔎 ¿Qué necesitas saber sobre Japón?</h2>
 <form id="aij-global-form" role="search"><input id="aij-global-input" type="search" autocomplete="off" placeholder="Ej.: robo, policía, hotel, visa…" aria-label="Buscar información en toda la página" required><button type="submit">Buscar</button></form>
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
+<a class="aij-home-news" href="noticias.html"><span aria-hidden="true">📰&nbsp;</span>Noticias útiles</a>
 </section>
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>
@@ -1546,7 +1564,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261220-titulos-portada"></script>
+  <script src="app.js?v=20261223-emergencias"></script>
 
   <!-- Service Worker -->
   <script>

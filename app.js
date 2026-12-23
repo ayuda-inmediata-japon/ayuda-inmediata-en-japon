@@ -533,7 +533,7 @@ alt="salud general">
 
 <p><strong>Si necesitas ayuda médica urgente:</strong></p>
 
-<p><strong>Ambulancia / Bomberos: 119</strong></p>
+<p><strong>Ambulancia / Bomberos: <a href="tel:119" aria-label="Llamar al 119 para ambulancia o bomberos">119</a></strong></p>
 <p><strong>🟢 Presiona una situación para ver qué hacer:</strong></p>
 
 <div class="subtemas-box">
@@ -1369,8 +1369,8 @@ Saber a quién llamar puede ayudarte a actuar rápido y correctamente.
 
 <p><strong>☎️ Números importantes:</strong></p>
 
-<p><strong>🚑 Ambulancia / 🔥 Bomberos: 119</strong></p>
-<p><strong>🚓 Policía: 110</strong></p>
+<p><strong>🚑 Ambulancia / 🔥 Bomberos: <a href="tel:119" aria-label="Llamar al 119 para ambulancia o bomberos">119</a></strong></p>
+<p><strong>🚓 Policía: <a href="tel:110" aria-label="Llamar al 110 para emergencias policiales">110</a></strong></p>
 
 <p><strong>🟢 Presiona una situación para ver qué hacer:</strong></p>
 
@@ -1579,7 +1579,7 @@ alt="Policia en Japón">
 
 <p><strong>Si necesitas ayuda de la policía, busca un Koban.</strong> Puedes pedir orientación o ayuda.</p>
 
-<p><strong>Policía: 110</strong></p>
+<p><strong>Policía: <a href="tel:110" aria-label="Llamar al 110 para emergencias policiales">110</a></strong></p>
 <p><strong>🟢 Presiona una situación para ver qué hacer:</strong></p>
 <details class="subtema-card">
 <summary>🚗 Accidente de tráfico: qué hacer y cómo reclamar al seguro</summary>

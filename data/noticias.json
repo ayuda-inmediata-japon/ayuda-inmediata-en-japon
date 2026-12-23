@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-23T07:12:50.679057+00:00",
+  "updated_at": "2026-12-23T14:52:24.154771+00:00",
   "items": [
+    {
+      "id": "fc17c305840d05bcc75d",
+      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-23T14:20:11+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "aaea892810eddbe4eb75",
       "title": "介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省",
@@ -261,18 +270,18 @@
       "published_at": "2026-12-06T03:50:31+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "99abdf795730a82d8b34",
-      "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-04T20:01:00+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
     }
   ],
   "archive": [
+    {
+      "id": "fc17c305840d05bcc75d",
+      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-23T14:20:11+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "aaea892810eddbe4eb75",
       "title": "介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省",

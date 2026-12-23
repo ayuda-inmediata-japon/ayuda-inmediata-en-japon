@@ -879,6 +879,28 @@ details.subtema-card, #resultado, #resultadoContent > section,
  #inicio.hero:not(.aij-index-view) .hero-content>.aij-dynamic-hero{height:clamp(157px,24svh,199px)!important}
 }
 </style>
+<style>
+#inicio .aij-japanese-app {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 4px 12px;
+  border: 1px solid #86b5a9;
+  border-radius: 12px;
+  background: #102b27;
+  color: #fff;
+  text-align: left;
+  text-decoration: none;
+  line-height: 1.2;
+}
+#inicio .aij-japanese-app:hover { background: #164e3f; }
+#inicio .aij-japanese-app:focus-visible { outline: 3px solid #145643; outline-offset: 2px; }
+#inicio .aij-japanese-app > [lang] { color: #b8e4cf; font-size: 1.3rem; }
+#inicio .aij-japanese-app strong, #inicio .aij-japanese-app small { display: block; }
+#inicio .aij-japanese-app strong { font-size: .95rem; }
+#inicio .aij-japanese-app small { color: #d7eee6; font-size: .78rem; }
+</style>
 </head>
 
 <body>
@@ -896,7 +918,10 @@ details.subtema-card, #resultado, #resultadoContent > section,
       
 
       <h1 class="aij-titulo-con-logo"><span>Guía gratuita en español</span></h1>
-      <p class="hero-sub aij-course-note">Aprende japonés con frases, videos y ejercicios.</p>
+      <a class="aij-course-note aij-japanese-app" href="https://japones-para-todos-escritura.creamygrebe16384.chatgpt.site">
+        <span aria-hidden="true" lang="ja">あ</span>
+        <span><strong>Japonés para Todos</strong><small>Practica escritura y frases en japonés gratis</small></span>
+      </a>
 
 
 

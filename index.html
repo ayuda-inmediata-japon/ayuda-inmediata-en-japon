@@ -933,6 +933,50 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio .aij-japanese-app strong { font-size: .95rem; }
 #inicio .aij-japanese-app small { color: #d7eee6; font-size: .78rem; }
 </style>
+
+<style id="aij-portada-equilibrada-20261224">
+/* Diseño aprobado: buscador, vida diaria, aprendizaje destacado, nueve tarjetas y utilidades. */
+#inicio.hero:not(.aij-index-view) .hero-content{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px!important}
+#inicio.hero:not(.aij-index-view) #aij-search-home{padding:5px 8px!important;margin:0!important}
+#inicio #aij-global-status:empty,#inicio #aij-global-results:empty{display:none!important;margin:0!important;padding:0!important}
+#inicio.hero:not(.aij-index-view) #aij-search-home h2{font-size:clamp(.875rem,3.7vw,1.12rem)!important;line-height:1.17!important;margin-bottom:3px!important}
+#inicio.hero:not(.aij-index-view) #aij-global-form :is(input,button){box-sizing:border-box;min-height:40px!important;font-size:16px!important;padding-block:4px!important}
+#inicio.hero:not(.aij-index-view) #aij-global-form button{min-width:72px}
+#inicio.hero:not(.aij-index-view) #aij-abrir-tarjetas{grid-column:1/-1;box-sizing:border-box;width:fit-content;min-width:min(220px,100%);min-height:40px!important;font-size:clamp(.82rem,3.6vw,1rem);line-height:1.15}
+#inicio.hero:not(.aij-index-view) .aij-japanese-app{box-sizing:border-box;width:100%;max-width:calc(100% - 14px);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px;min-height:44px;padding:4px 8px;border:2px solid #ddbc70;border-radius:11px;color:#fff!important}
+#inicio.hero:not(.aij-index-view) .aij-japanese-app > [lang]{color:#ffe7a0;font-size:1.4rem;grid-row:1/3;align-self:center}
+#inicio.hero:not(.aij-index-view) .aij-app-copy{display:contents}
+#inicio.hero:not(.aij-index-view) .aij-app-copy strong{grid-column:2;grid-row:1;color:#ffe7a0;font-size:clamp(.86rem,3.55vw,1rem);line-height:1.14}
+#inicio.hero:not(.aij-index-view) .aij-app-copy small{grid-column:2/-1;grid-row:2;color:#d7eee6;font-size:clamp(.70rem,2.95vw,.82rem);line-height:1.13}
+#inicio.hero:not(.aij-index-view) .aij-app-badge{grid-column:3;grid-row:1;align-self:start;white-space:nowrap;padding:2px 5px;border-radius:5px;background:#ddbc70;color:#102b27;font-size:.65rem;font-weight:800;line-height:1.1}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada{gap:4px}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada a>span:not([aria-hidden]){overflow-wrap:normal!important;word-break:normal}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada a{font-size:clamp(.73rem,3.25vw,.94rem);gap:3px;padding:4px 2px!important;min-height:42px}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada a[href="#ayuda-emergencias"]{gap:2px}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada a[href="#ayuda-emergencias"] .aij-emergency-icon{font-size:.9em;padding:0}
+#inicio.hero:not(.aij-index-view) #clima-en-japon,#inicio.hero:not(.aij-index-view) .aij-music-control{width:100%;max-width:none;align-self:stretch}
+#inicio.hero:not(.aij-index-view) #clima-en-japon{grid-column:1}
+#inicio.hero:not(.aij-index-view) .aij-music-control{grid-column:2}
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon>summary,.aij-music-control button){font-size:clamp(.8rem,3.45vw,.95rem)!important;box-sizing:border-box;min-height:42px!important;padding:4px 6px!important;justify-content:center;gap:5px}
+#inicio.hero:not(.aij-index-view) #aij-grupos-portada{width:100%;gap:0 10px}
+#inicio.hero:not(.aij-index-view) #aij-grupos-portada a{min-height:38px;font-size:.8rem}
+#inicio.hero:not(.aij-index-view) #aij-redes-portada a{min-height:44px!important}
+#inicio.hero:not(.aij-index-view) #aij-redes-portada a span{font-size:.75rem}
+#inicio.hero:not(.aij-index-view) .aij-home-intro{font-size:clamp(.78rem,3.35vw,.875rem);line-height:1.15}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view){padding:5px 9px 8px!important;height:auto!important;min-height:0!important;overflow:visible!important}
+ #inicio.hero:not(.aij-index-view) .hero-content{gap:4px!important}
+ #inicio.hero:not(.aij-index-view) #aij-japan-clock{font-size:11px!important;line-height:1.2!important;padding:2px 7px!important;margin:0!important}
+ #inicio.hero:not(.aij-index-view) #aij-redes-portada a svg{width:20px;height:20px}
+ #inicio.hero:not(.aij-index-view) #aij-indice-portada>summary{font-size:.95rem;min-height:44px!important}
+}
+/* Pantallas estrechas: etiquetas completas y desplazamiento natural. El carrusel conserva su tamaño anterior. */
+@media(max-width:365px){
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada a{flex-direction:column!important;min-height:44px;gap:2px}
+ #inicio.hero:not(.aij-index-view) .aij-japanese-app{max-width:100%;padding-inline:6px}
+}
+</style>
+
 </head>
 
 <body>
@@ -950,11 +994,8 @@ details.subtema-card, #resultado, #resultadoContent > section,
       
 
       <h1 class="aij-titulo-con-logo"><span>Guía gratuita en español</span></h1>
-      <p class="aij-home-intro">Para viajar, vivir y aprender japonés en Japón.</p>
-      <a class="aij-course-note aij-japanese-app" href="https://japones-para-todos-escritura.creamygrebe16384.chatgpt.site">
-        <span aria-hidden="true" lang="ja">あ</span>
-        <span><strong>Japonés para Todos</strong><small>Practica escritura y frases en japonés gratis</small></span>
-      </a>
+      <p class="aij-home-intro">Para viajar, vivir y aprender japonés.</p>
+
 
 
 
@@ -962,8 +1003,27 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <h2 id="aij-titulo-buscador" tabindex="-1">🔎 ¿Qué necesitas saber sobre Japón?</h2>
 <form id="aij-global-form" role="search"><input id="aij-global-input" type="search" autocomplete="off" placeholder="Ej.: robo, policía, hotel, visa…" aria-label="Buscar información en toda la página" required><button type="submit">Buscar</button></form>
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
-<a class="aij-home-news" href="noticias.html"><span aria-hidden="true">📰&nbsp;</span>Noticias útiles</a>
 </section>
+<a id="aij-abrir-tarjetas" href="#vida-diaria-en-japon"><span><span aria-hidden="true">🏠 </span>Vida diaria en Japón</span><span aria-hidden="true">›</span></a>
+<a class="aij-course-note aij-japanese-app" href="japones.html#practica-interactiva">
+  <span aria-hidden="true" lang="ja">あ</span>
+  <span class="aij-app-copy"><strong>Aprende japonés</strong><small>Japonés para Todos · Escritura y pronunciación</small></span>
+  <span class="aij-app-badge">GRATIS</span>
+</a>
+
+
+<nav id="aij-accesos-portada" aria-label="Accesos rápidos">
+<a id="aij-llegada-destacada" href="#ayuda-llegada"><span aria-hidden="true">✈️</span><span>Llegada a Japón</span></a>
+<a href="#ayuda-transporte"><span aria-hidden="true">🚆</span><span class="aij-access-label">Transporte</span></a>
+<a href="#ayuda-alojamiento"><span aria-hidden="true">🏨</span><span class="aij-access-label">Alojamiento</span></a>
+<a href="#ayuda-emergencias"><span class="aij-emergency-icon" aria-hidden="true">🚨</span><span class="aij-access-label">Emergencias</span></a>
+<a href="#ayuda-dinero"><span aria-hidden="true">💴</span><span class="aij-access-label">Dinero</span></a>
+<a href="turismo.html" class="aij-turismo-destacado"><span aria-hidden="true">🗾</span><span class="aij-access-label">Turismo</span></a>
+<a href="#ayuda-tramites"><span aria-hidden="true">🗂️</span><span class="aij-access-label">Trámites</span></a>
+<a href="noticias.html"><span aria-hidden="true">📰</span><span class="aij-access-label">Noticias útiles</span></a>
+<a href="videoteca.html"><span aria-hidden="true">🎬</span><span class="aij-access-label">Videoteca</span></a>
+</nav>
+
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>
   <div id="aij-clima-portada"><button id="aij-clima-volver" type="button">← Volver a la portada</button><section id="aij-weather" aria-label="Clima de Japón">
@@ -975,18 +1035,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <small>Fuente: <a href="https://www.data.jma.go.jp/multi/yoho/index.html?lang=es" target="_blank" rel="noopener noreferrer">Agencia Meteorológica de Japón (JMA)</a>. Predicción resumida en español; zona representativa, no toda la prefectura.</small>
 </section></div>
 </details>
-<nav id="aij-accesos-portada" aria-label="Accesos rápidos">
-<a id="aij-llegada-destacada" href="#ayuda-llegada"><span aria-hidden="true">✈️</span><span>Llegada a Japón</span></a>
-<a href="#ayuda-transporte"><span aria-hidden="true">🚆</span><span class="aij-access-label">Transporte</span></a>
-<a href="#ayuda-alojamiento"><span aria-hidden="true">🏨</span><span class="aij-access-label">Alojamiento</span></a>
-<a href="#ayuda-emergencias"><span class="aij-emergency-icon" aria-hidden="true">🚨</span><span class="aij-access-label">Emergencias</span></a>
-<a href="#ayuda-dinero"><span aria-hidden="true">💴</span><span class="aij-access-label">Dinero</span></a>
-<a href="turismo.html" class="aij-turismo-destacado"><span aria-hidden="true">🗾</span><span class="aij-access-label">Turismo</span></a>
-<a href="#ayuda-tramites"><span aria-hidden="true">🗂️</span><span class="aij-access-label">Trámites</span></a>
-<a href="japones.html"><span aria-hidden="true">📚</span><span class="aij-access-label">Aprende japonés</span></a>
-<a href="videoteca.html"><span aria-hidden="true">🎬</span><span class="aij-access-label">Videoteca</span></a>
-</nav>
-<a id="aij-abrir-tarjetas" href="#vida-diaria-en-japon"><span><span aria-hidden="true">🏠 </span>Vida diaria en Japón</span><span aria-hidden="true">›</span></a>
 <nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
   <a href="https://www.youtube.com/@AyudaInmediataJapon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0033"/><path d="M10 8l6 4-6 4z" fill="white"/></svg><span>YouTube</span></a>
   <a href="https://www.facebook.com/104010165228800" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="#0866FF"/><path fill="white" d="M13.7 22V13h3l.5-3h-3.5V8c0-1 .4-1.5 1.6-1.5H17V3.8c-.6-.1-1.5-.3-2.6-.3-2.8 0-4.6 1.7-4.6 4.7V10H7v3h2.8v9z"/></svg><span>Facebook</span></a>

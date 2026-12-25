@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-25T02:32:12.784893+00:00",
+  "updated_at": "2026-12-25T10:26:15.792500+00:00",
   "items": [
+    {
+      "id": "fc4e6322ce1e562a8005",
+      "title": "後発地震注意情報 期間終了前に防災庁と気象庁が会見 【詳細】",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97241",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-25T09:25:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "e49b455db3eff7dbb48f",
       "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-06T20:02:00+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "674deeecef364ba5c4d7",
-      "title": "熊本市北区に避難指示 危険な場所から全員避難を",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261206de87368",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-06T12:31:09+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [

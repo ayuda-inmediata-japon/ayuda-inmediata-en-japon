@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-24T21:58:07.724002+00:00",
+  "updated_at": "2026-12-25T02:32:12.784893+00:00",
   "items": [
+    {
+      "id": "e49b455db3eff7dbb48f",
+      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-25T02:23:23+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "fc17c305840d05bcc75d",
       "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
@@ -261,18 +270,18 @@
       "published_at": "2026-12-06T12:31:09+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "7c310fa3204c9edf953f",
-      "title": "消費税減税法案めぐり与野党意見交わす NHK日曜討論",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261206de87001",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-06T03:50:31+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
     }
   ],
   "archive": [
+    {
+      "id": "e49b455db3eff7dbb48f",
+      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-25T02:23:23+00:00",
+      "language": "ja",
+      "category_es": "Impuestos y obligaciones"
+    },
     {
       "id": "fc17c305840d05bcc75d",
       "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",

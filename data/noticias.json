@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T16:21:21.652278+00:00",
+  "updated_at": "2026-12-26T20:51:21.935182+00:00",
   "items": [
+    {
+      "id": "747bf2437f8b409abe0f",
+      "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-26T20:14:25+00:00",
+      "language": "ja",
+      "category_es": "Transporte y aeropuertos"
+    },
     {
       "id": "9d2cfa4756a52662176a",
       "title": "【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-09T11:09:29+00:00",
       "language": "ja",
       "category_es": "Seguros y pensiones"
-    },
-    {
-      "id": "9dfe14cb872a11ff370f",
-      "title": "東北沖 過去の大地震震源域周辺でスロースリップ増加か",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88373",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-08T08:24:00+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [

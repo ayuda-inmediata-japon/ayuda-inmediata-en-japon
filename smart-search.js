@@ -444,7 +444,7 @@ const nozomiJapanese = norm('のぞみ');
 const currentNozomiRoute = () => Date.now() < nozomiNoticeEnd
  ? [['🚄 Nozomi: fechas y reservas de Año Nuevo','noticias.html#nozomi-reservas']]
  : [['🚄 Nozomi: fechas y reservas oficiales de JR Central','https://global.jr-central.co.jp/en/nozomi/']];
-const cityTravelQuery=q=>/^(?:otaru|sapporo|hakodate|furano|biei|furano y biei|小樽|札幌|函館|富良野|美瑛)(?: japon| hokkaido)?$/.test(q)||/\b(?:turismo|visitar|viaj\w*|gastronomia|comida|comer|festiv\w*|mapa|cultura|danza\w*|musica|hotel\w*|alojamiento|reservas?|crucero|canal|ramen|parque|torre|taller|mercado|itinerario|ruta|sushi|museo|lavanda|estanque|flores|calamar|que ver)\b/.test(q)&&!/\b(?:urgencia\w*|enferm\w*|hospital\w*|clinica\w*|rob\w*|estaf\w*|accident\w*|perd\w*|cancel\w*|emergencia\w*)\b/.test(q);
+const cityTravelQuery=q=>/^(?:otaru|sapporo|hakodate|furano|biei|furano y biei|aomori|hirosaki|towada|oirase|青森|弘前|十和田|奥入瀬|小樽|札幌|函館|富良野|美瑛)(?: japon| hokkaido| tohoku| ciudad)?$/.test(q)||/\b(?:turismo|visitar|viaj\w*|gastronomia|comida|comer|festiv\w*|mapa|cultura|danza\w*|musica|hotel\w*|alojamiento|reservas?|crucero|canal|ramen|parque|torre|taller|mercado|itinerario|ruta|sushi|museo|lavanda|estanque|flores|calamar|castillo|lago|bus|autobus|neputa|nebuta|que ver)\b/.test(q)&&!/\b(?:urgencia\w*|enferm\w*|hospital\w*|clinica\w*|rob\w*|estaf\w*|accident\w*|perd\w*|cancel\w*|emergencia\w*)\b/.test(q);
 const intentRules=[
  {match:q=>/(?:\b(?:clinica(?:s)?|hospital(?:es)?|medic[oa]s?|enferm\w*|urgencias?|consulta(?:s)?)\b.*\b(?:ano nuevo|fin de ano|festiv\w*|feriad\w*|cerrad\w*|abiert\w*)\b|\b(?:ano nuevo|fin de ano|festiv\w*|feriad\w*)\b.*\b(?:clinica(?:s)?|hospital(?:es)?|enferm\w*|medic[oa]s?|urgencias?)\b|休日診療)/.test(q),items:[['🏥 Clínica cerrada: qué hacer en festivos','seguros.html#clinicas-ano-nuevo'],['🎬 Vídeo: Clínica cerrada en Año Nuevo','videoteca.html#video-clinicas-ano-nuevo']]},
  {match:q=>/\b(?:estaf\w*|cobros? abusiv\w*|cuenta abusiv\w*|copa gratis|captadores?|botta?kuri)\b.*\b(?:tokio|tokyo|shinjuku|kabukicho|bar(?:es)?|local(?:es)?|copas?|noche|japon)\b|\b(?:tokio|tokyo|shinjuku|kabukicho|bar(?:es)?)\b.*\b(?:estaf\w*|cobros? abusiv\w*)\b|^cobros? abusiv\w*$|ぼったくり/.test(q),items:[['🚨 Evita cobros abusivos en Tokio','turismo.html#cobros-abusivos-tokio'],['🎬 Japón sin filtros: Una copa gratis','videoteca.html#video-cobros-abusivos-tokio']]},
@@ -483,6 +483,10 @@ const intentRules=[
 
  {match:q=>cityTravelQuery(q)&&(/\bhakodate\b/.test(q)||q.includes('函館'))&&!(/\b(?:sapporo|otaru|furano|biei)\b/.test(q)),items:[['📍 Hakodate: guía de viaje, cultura, comida y reservas','turismo.html#ciudad-hakodate'],['🎬 Hokkaidō: documental','videoteca.html#video-hokkaido-47']]},
  {match:q=>cityTravelQuery(q)&&(/\b(?:furano|biei)\b/.test(q)||q.includes('富良野')||q.includes('美瑛'))&&!(/\b(?:sapporo|otaru|hakodate)\b/.test(q)),items:[['📍 Furano y Biei: guía de viaje, cultura, comida y reservas','turismo.html#ciudad-furano-biei'],['🎬 Hokkaidō: documental','videoteca.html#video-hokkaido-47']]},
+
+ {match:q=>cityTravelQuery(q)&&(/\b(?:towada|oirase)\b/.test(q)||q.includes('十和田')||q.includes('奥入瀬'))&&!(/\bhirosaki\b/.test(q)),items:[['📍 Towada y Oirase: guía de viaje','turismo.html#ciudad-towada'],['🎬 Tōhoku: nuestro documental','descubre-japon.html#ep1-tohoku']]},
+ {match:q=>cityTravelQuery(q)&&(/\bhirosaki\b/.test(q)||q.includes('弘前'))&&!(/\b(?:towada|oirase)\b/.test(q)),items:[['📍 Hirosaki: guía turística','turismo.html#ciudad-hirosaki'],['🎬 Tōhoku: nuestro documental','descubre-japon.html#ep1-tohoku']]},
+ {match:q=>cityTravelQuery(q)&&(/\baomori\b/.test(q)||q.includes('青森'))&&!(/\b(?:hirosaki|towada|oirase)\b/.test(q)),items:[['🗾 Prefectura de Aomori','turismo.html#pref-aomori'],['📍 Ciudad de Aomori: guía turística','turismo.html#ciudad-aomori'],['🎬 Tōhoku: nuestro documental','descubre-japon.html#ep1-tohoku']]},
 ];
 function openPassport(ev){
  ev.preventDefault();showScreen('pantallaApoyo');
@@ -524,6 +528,6 @@ results.addEventListener('click',ev=>{
 input.value=history.state?.aijSearchQuery||input.value;
 input.addEventListener('input',update);
 form.addEventListener('submit',ev=>{ev.preventDefault();const first=results.querySelector('a');if(first&&first.parentElement===results)first.click();else update();});
-fetch('search-index.json?v=20261227-hokkaido-completo',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('index');return r.json();}).then(data=>{if(Array.isArray(data)){entries=data;update();}}).catch(()=>{status.textContent='Puedes buscar las secciones principales. Algunas búsquedas detalladas podrían no estar disponibles temporalmente.';});
+fetch('search-index.json?v=20261228-aomori',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('index');return r.json();}).then(data=>{if(Array.isArray(data)){entries=data;update();}}).catch(()=>{status.textContent='Puedes buscar las secciones principales. Algunas búsquedas detalladas podrían no estar disponibles temporalmente.';});
 if(new URLSearchParams(location.search).has('buscar')){setTimeout(()=>{input.focus({preventScroll:true});form.scrollIntoView({block:'center'});},180);}
 })();

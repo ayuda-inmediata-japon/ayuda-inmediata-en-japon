@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-26T20:51:21.935182+00:00",
+  "updated_at": "2026-12-27T00:43:39.602978+00:00",
   "items": [
+    {
+      "id": "b6301949e69927dd50bc",
+      "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-26T23:13:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
+    {
+      "id": "54a482ae9ddd7fb6e280",
+      "title": "【交通影響】北海道や関西の鉄道 運休や遅れ続く",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98377",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-26T22:37:29+00:00",
+      "language": "ja",
+      "category_es": "Transporte y aeropuertos"
+    },
     {
       "id": "747bf2437f8b409abe0f",
       "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
@@ -252,24 +270,6 @@
       "published_at": "2026-12-10T22:15:05+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "165fe34b478780cc8c28",
-      "title": "食料品の消費税減税法案 あす高市首相に質疑で合意 自民・立民",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-10T06:40:00+00:00",
-      "language": "ja",
-      "category_es": "Costo de vida"
-    },
-    {
-      "id": "f6f2eda554439c1311aa",
-      "title": "被用者保険 扶養家族数に応じて保険料上乗せする仕組みを検討",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261209de89214",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-09T11:09:29+00:00",
-      "language": "ja",
-      "category_es": "Seguros y pensiones"
     }
   ],
   "archive": [

@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-27T19:43:28.590622+00:00",
+  "updated_at": "2026-12-27T23:49:32.534469+00:00",
   "items": [
+    {
+      "id": "3b83a61ddfec9a183863",
+      "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-27T20:05:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "12274cca9be4dc6548bb",
       "title": "【地震速報】熊本県で震度3 津波の心配なし",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-13T08:53:34+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "b30efb57e5f426f9f993",
-      "title": "【地震速報】北海道と青森県で震度４ 津波の心配なし",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90458",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-11T13:23:18+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
     }
   ],
   "archive": [

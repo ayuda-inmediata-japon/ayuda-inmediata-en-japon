@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-27T07:10:38.069178+00:00",
+  "updated_at": "2026-12-27T14:31:11.990858+00:00",
   "items": [
+    {
+      "id": "12274cca9be4dc6548bb",
+      "title": "【地震速報】熊本県で震度3 津波の心配なし",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98675",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-27T13:28:31+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "54a482ae9ddd7fb6e280",
       "title": "【大雪】交通影響 北海道や関西の鉄道 運休や遅れ続く",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-11T13:23:18+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "f1982da50bd158b567e5",
-      "title": "消費税減税法案の採決でぎりぎりの調整 与党は会期延長検討も",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-10T22:15:05+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
     }
   ],
   "archive": [

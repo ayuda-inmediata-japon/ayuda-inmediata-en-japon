@@ -114,35 +114,69 @@
   #jpn-indice .jpn-fichas-abrir{display:none}
 }
 </style>
-<style id="jpn-frases-compactas">
-#frases-por-situacion .accordion-list{gap:.65rem;margin-top:.65rem}
-#frases-por-situacion .accordion-list .phrase-box{
+<style id="jpn-diseno-compacto">
+.jpn-page{
+  box-sizing:border-box;width:min(100%,60rem);
+  padding:.8rem clamp(.7rem,2.8vw,1.25rem) 2.2rem
+}
+.jpn-page #jpn-entrada,.jpn-page #jpn-indice,.jpn-page #jpn-pie{max-width:54rem}
+.jpn-page #jpn-entrada{margin-bottom:.55rem}
+.jpn-page #jpn-entrada h1{font-size:clamp(1.4rem,3.1vw,1.75rem)}
+.jpn-page #jpn-indice .jpn-indice-panel{border-radius:.7rem;margin:.42rem 0}
+.jpn-page #jpn-indice .jpn-indice-panel>summary{
+  min-height:44px;box-sizing:border-box;padding:.5rem .72rem
+}
+.jpn-page #jpn-indice .jpn-indice-contenido{padding:.3rem .62rem .55rem}
+.jpn-page #jpn-indice .jpn-practica-interactiva{
+  grid-template-columns:clamp(2.55rem,9vw,3.1rem) minmax(0,1fr) auto;
+  min-height:3.6rem;padding:.48rem .66rem;margin:.42rem 0
+}
+.jpn-page #jpn-indice .jpn-practica-titulo{font-size:clamp(1rem,2.5vw,1.12rem)}
+.jpn-page #jpn-indice .jpn-practica-subtitulo{font-size:clamp(.86rem,2.2vw,.97rem);line-height:1.35}
+.jpn-page .jpn-ruta-card{padding:.75rem .85rem;margin:.5rem 0 .65rem}
+.jpn-page #jpn-indice :is(h2,h3){line-height:1.3}
+.jpn-page #jpn-indice h2{font-size:clamp(1.2rem,2.6vw,1.5rem)}
+.jpn-page #jpn-indice h3{font-size:clamp(1.08rem,2.3vw,1.25rem)}
+.jpn-page .accordion-list{gap:.5rem;margin-top:.55rem}
+.jpn-page .accordion-card{border-radius:.72rem;min-width:0}
+.jpn-page .accordion-card>summary{
+  display:flex;align-items:center;box-sizing:border-box;min-height:44px;
+  padding:.53rem 2.35rem .53rem .72rem;font-size:clamp(1.075rem,2.45vw,1.2rem);
+  line-height:1.28
+}
+.jpn-page .accordion-card>summary::after{right:.72rem;font-size:.95rem}
+.jpn-page .accordion-content{padding:.6rem .75rem .75rem;font-size:1rem;line-height:1.5}
+.jpn-page .accordion-content>:is(p,ul,ol),.jpn-page .jpn-ruta-card>p{margin:.5rem 0}
+.jpn-page .resource-card,.jpn-page .study-item{padding:.62rem .76rem;margin:.5rem 0}
+.jpn-page .lesson-actions{gap:.45rem;margin-top:.55rem}
+.jpn-page .resource-btn{box-sizing:border-box;min-height:44px;padding:.6rem .75rem;line-height:1.35}
+.jpn-page .phrase-box{
   gap:.16rem;margin:.45rem 0;padding:.58rem .75rem;
   border-inline-start:3px solid #ffb300;border-radius:.65rem
 }
-#frases-por-situacion .accordion-list .phrase-box>p{
+.jpn-page .phrase-box>p{
   padding:0;margin:0;border:0;border-radius:0;background:transparent;
   font-size:1rem;line-height:1.4
 }
-#frases-por-situacion .accordion-list .phrase-box>.jp-big{
-  font-size:clamp(1.3rem,5vw,1.55rem);line-height:1.35
+.jpn-page .phrase-box>.jp-big{
+  font-size:clamp(1.3rem,4.5vw,1.55rem);line-height:1.35;overflow-wrap:anywhere
 }
-#frases-por-situacion .accordion-list .phrase-box>.jpn-romaji{color:#b5edd8}
-#frases-por-situacion .accordion-list .phrase-box>.phrase-show{
+.jpn-page .phrase-box>.jpn-romaji{color:#b5edd8}
+.jpn-page .phrase-box>.phrase-show{
   min-height:44px;margin-top:.22rem;padding:.38rem .55rem;
-  font-size:clamp(1.14rem,4.8vw,1.45rem);line-height:1.34
+  font-size:clamp(1.14rem,4.1vw,1.45rem);line-height:1.34
 }
-#frases-por-situacion #art-sumimasen{margin:.15rem 0 .5rem;padding:.5rem .65rem}
-#frases-por-situacion #art-sumimasen>summary{font-size:1rem;line-height:1.35}
-@media(max-width:600px){
-  #frases-por-situacion .accordion-list>.accordion-card>summary{
-    min-height:44px;padding:.65rem 2.4rem .65rem .75rem;
-    font-size:1.1rem;line-height:1.3
-  }
-  #frases-por-situacion .accordion-list>.accordion-card>summary::after{right:.75rem;font-size:1rem}
-  #frases-por-situacion .accordion-list>.accordion-card>.accordion-content{
-    padding:.65rem .68rem .75rem;font-size:1rem;line-height:1.5
-  }
+.jpn-page .jpn-mini-table :is(th,td){padding:.36rem .38rem;overflow-wrap:anywhere}
+.jpn-page #art-sumimasen{margin:.15rem 0 .5rem;padding:.5rem .65rem}
+.jpn-page #art-sumimasen>summary{font-size:1rem;line-height:1.35}
+.jpn-page .aij-cortina-retorno{min-height:44px;margin-top:.65rem;padding:.4rem .67rem}
+@media(min-width:740px){
+  #frases-por-situacion .accordion-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #frases-por-situacion .accordion-list>.accordion-card[open]{grid-column:1/-1}
+}
+@media(max-width:420px){
+  .jpn-page #jpn-indice .jpn-fichas-estudio{grid-template-columns:2.55rem minmax(0,1fr)}
+  .jpn-page .jpn-mini-table{table-layout:fixed}
 }
 </style>
 </head>
@@ -163,7 +197,7 @@
 </a>
 <p><a href="https://www.facebook.com/groups/japonesparatodos.consejosjapon/">Únete al grupo Japonés para Todos en Facebook</a></p>
 <details id="empezar-curso" class="jpn-indice-panel"><summary>Empieza el curso</summary><div class="jpn-indice-contenido">
-<section aria-labelledby="ruta-curso-titulo" style="background:#121e20;border:1px solid #3f8771;border-radius:18px;padding:18px;margin:10px 0 14px">
+<section aria-labelledby="ruta-curso-titulo" class="jpn-ruta-card" style="background:#121e20;border:1px solid #3f8771;border-radius:14px">
 <h2 id="ruta-curso-titulo" style="color:#a7efb6;margin-top:0">Curso gratuito de japonés desde cero</h2>
 <p>Lee las lecciones en orden. Empieza con los sonidos, el hiragana y el katakana. Continúa con kanji, vocabulario, gramática y lectura. Después usa las tarjetas para escuchar y practicar las frases.</p>
 <p><b>Ruta de estudio:</b> Desde cero · N5 · N4 · N3 · N2 · N1</p>
@@ -228,7 +262,7 @@
 </div></details>
 </div></details>
 <details id="frases-por-situacion" class="jpn-indice-panel"><summary>Frases por situación</summary><div class="jpn-indice-contenido">
-<section aria-label="Práctica escrita de japonés para la vida diaria" style="background:#121e20;border:1px solid #3f8771;border-radius:18px;padding:18px;margin-bottom:20px">
+<section aria-label="Práctica escrita de japonés para la vida diaria" class="jpn-ruta-card" style="background:#121e20;border:1px solid #3f8771;border-radius:14px">
 <h2 style="color:#a7efb6;margin-top:0">Japonés para la vida diaria</h2>
 <p>Repasa lo aprendido con 12 prácticas por situación. Cada una incluye expresiones japonesas, traducción, ejemplos y práctica.</p>
 <div class="lesson-actions"><a class="resource-btn" href="curso-japones-principiantes.html">🪭 Practicar por situaciones</a></div>
@@ -291,7 +325,7 @@
 <div class="phrase-box"><p class="jp-big" lang="ja">何時からですか？</p><p class="jpn-romaji">Nanji kara desu ka?</p><p>¿A qué hora empieza?</p></div>
 <div class="phrase-box"><p class="jp-big" lang="ja">明日10時に予約があります。</p><p class="jpn-romaji">Ashita jūji ni yoyaku ga arimasu.</p><p>Tengo una cita mañana a las diez.</p></div>
 <p class="hint">Ejemplo: 15:30 se dice «gogo sanji han» (午後3時半). «Gozen» (午前) significa antes del mediodía y «gogo» (午後), después.</p></div></details>
-<details class="accordion-card"><summary>🚆 Transporte y estaciones</summary><div class="accordion-content"><p>En estaciones busca las palabras <strong>改札 (kaisatsu, torniquetes)</strong>, <strong>乗り場 (noriba, lugar de embarque)</strong> y <strong>出口 (deguchi, salida)</strong>.</p>
+<details id="transporte-estaciones-jpn" class="accordion-card"><summary>🚆 Transporte y estaciones</summary><div class="accordion-content"><p>En estaciones busca las palabras <strong>改札 (kaisatsu, torniquetes)</strong>, <strong>乗り場 (noriba, lugar de embarque)</strong> y <strong>出口 (deguchi, salida)</strong>.</p>
 <div class="phrase-box"><p class="jp-big" lang="ja">2番乗り場はどこですか？</p><p class="jpn-romaji">Ni-ban noriba wa doko desu ka?</p><p>¿Dónde está el andén número dos?</p></div>
 <div class="phrase-box"><p class="jp-big" lang="ja">この電車は京都に行きますか？</p><p class="jpn-romaji">Kono densha wa Kyōto ni ikimasu ka?</p><p>¿Este tren va a Kioto?</p></div>
 <div class="phrase-box"><p class="jp-big" lang="ja">どこで乗り換えますか？</p><p class="jpn-romaji">Doko de norikaemasu ka?</p><p>¿Dónde hago transbordo?</p></div>
@@ -580,6 +614,6 @@
   };
 })();
 </script>
-<style id="aij-video-art-style">.aij-video-art{margin:12px 0;border:1px solid #648f83;border-radius:12px;background:#162b2b;padding:10px;color:#fff}.aij-video-art>summary{color:#b8e4cf;font-weight:800;cursor:pointer}.aij-video-art a,.aij-video-info a{color:#8ed2ff!important;text-decoration:underline}.aij-video-art p,.aij-video-info p{line-height:1.55}</style><script>(function(){function revealVideo(){let a=document.getElementById(location.hash.slice(1));if(!a||!(/^(art-|leccion-01-konbini|videos-de-apoyo|saludos-frases-basicas|traductores-japones-espanol|comparativa-recursos-japones|herramienta-yukigo)/).test(a.id))return;for(let n=a;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;requestAnimationFrame(()=>a.scrollIntoView({block:'start'}));}window.addEventListener('hashchange',revealVideo);revealVideo();})();</script><script src="musica-lectura.js?v=20261220-paseo" defer></script>
+<style id="aij-video-art-style">.aij-video-art{margin:12px 0;border:1px solid #648f83;border-radius:12px;background:#162b2b;padding:10px;color:#fff}.aij-video-art>summary{color:#b8e4cf;font-weight:800;cursor:pointer}.aij-video-art a,.aij-video-info a{color:#8ed2ff!important;text-decoration:underline}.aij-video-art p,.aij-video-info p{line-height:1.55}</style><script>(function(){function revealVideo(){let a=document.getElementById(location.hash.slice(1));if(!a||!(/^(art-|leccion-01-konbini|videos-de-apoyo|frases-por-situacion|saludos-frases-basicas|transporte-estaciones-jpn|traductores-japones-espanol|comparativa-recursos-japones|herramienta-yukigo)/).test(a.id))return;for(let n=a;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;requestAnimationFrame(()=>a.scrollIntoView({block:'start'}));}window.addEventListener('hashchange',revealVideo);revealVideo();})();</script><script src="musica-lectura.js?v=20261220-paseo" defer></script>
 </body>
 </html>

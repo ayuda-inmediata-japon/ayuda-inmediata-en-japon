@@ -114,6 +114,37 @@
   #jpn-indice .jpn-fichas-abrir{display:none}
 }
 </style>
+<style id="jpn-frases-compactas">
+#frases-por-situacion .accordion-list{gap:.65rem;margin-top:.65rem}
+#frases-por-situacion .accordion-list .phrase-box{
+  gap:.16rem;margin:.45rem 0;padding:.58rem .75rem;
+  border-inline-start:3px solid #ffb300;border-radius:.65rem
+}
+#frases-por-situacion .accordion-list .phrase-box>p{
+  padding:0;margin:0;border:0;border-radius:0;background:transparent;
+  font-size:1rem;line-height:1.4
+}
+#frases-por-situacion .accordion-list .phrase-box>.jp-big{
+  font-size:clamp(1.3rem,5vw,1.55rem);line-height:1.35
+}
+#frases-por-situacion .accordion-list .phrase-box>.jpn-romaji{color:#b5edd8}
+#frases-por-situacion .accordion-list .phrase-box>.phrase-show{
+  min-height:44px;margin-top:.22rem;padding:.38rem .55rem;
+  font-size:clamp(1.14rem,4.8vw,1.45rem);line-height:1.34
+}
+#frases-por-situacion #art-sumimasen{margin:.15rem 0 .5rem;padding:.5rem .65rem}
+#frases-por-situacion #art-sumimasen>summary{font-size:1rem;line-height:1.35}
+@media(max-width:600px){
+  #frases-por-situacion .accordion-list>.accordion-card>summary{
+    min-height:44px;padding:.65rem 2.4rem .65rem .75rem;
+    font-size:1.1rem;line-height:1.3
+  }
+  #frases-por-situacion .accordion-list>.accordion-card>summary::after{right:.75rem;font-size:1rem}
+  #frases-por-situacion .accordion-list>.accordion-card>.accordion-content{
+    padding:.65rem .68rem .75rem;font-size:1rem;line-height:1.5
+  }
+}
+</style>
 </head>
 <body id="top">
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
@@ -213,14 +244,14 @@
 </div></details>
 </section>
 
-<div class="accordion-list"><details class="accordion-card">
+<div class="accordion-list"><details id="saludos-frases-basicas" class="accordion-card">
 <summary>🗣️ Saludos y frases básicas</summary>
 <div class="accordion-content"><details id="art-sumimasen" class="aij-video-art"><summary>Sumimasen: una palabra muy útil</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Sumimasen: una palabra muy útil</h3><p><strong lang='ja'>すみません</strong> (Sumimasen) significa «disculpe» o «perdón». Sirve para pedir atención, pasar entre otras personas o disculparte por una pequeña molestia.</p><p>Para preguntar por una estación: すみません、駅はどこですか？ (Sumimasen, eki wa doko desu ka?).</p><p><b>En un restaurante.</b> Si necesitas llamar al personal, di <span lang="ja">すみません</span> con voz tranquila. Cuando se acerque, puedes continuar con <span lang="ja">お会計お願いします</span> (<em>Okaikei onegai shimasu</em>, «La cuenta, por favor»). <a href="#art-cuenta">Practicar cómo pedir la cuenta</a>.</p><p><a style="color:#8ed2ff" href="https://www.youtube.com/shorts/tbRyuLI8OlQ" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-sumimasen">← Videoteca</a></p></div></details>
-<div class="phrase-box"><p><strong>Español:</strong> Buenos días.</p><p><strong>Rōmaji:</strong> Ohayō gozaimasu.</p><p class="jp-big">おはようございます。</p></div>
-<div class="phrase-box"><p><strong>Español:</strong> Hola / Buenas tardes.</p><p><strong>Rōmaji:</strong> Konnichiwa.</p><p class="jp-big">こんにちは。</p></div>
-<div class="phrase-box"><p><strong>Español:</strong> Buenas noches.</p><p><strong>Rōmaji:</strong> Konbanwa.</p><p class="jp-big">こんばんは。</p></div>
-<div class="phrase-box"><p><strong>Español:</strong> Gracias.</p><p><strong>Rōmaji:</strong> Arigatō gozaimasu.</p><p class="jp-big">ありがとうございます。</p></div>
-<div class="phrase-box"><p><strong>Español:</strong> Disculpe / Perdón.</p><p><strong>Rōmaji:</strong> Sumimasen.</p><p class="jp-big">すみません。</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">おはようございます。</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Ohayō gozaimasu.</p><p><strong>Español:</strong> Buenos días.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">こんにちは。</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Konnichiwa.</p><p><strong>Español:</strong> Hola / Buenas tardes.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">こんばんは。</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Konbanwa.</p><p><strong>Español:</strong> Buenas noches.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">ありがとうございます。</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Arigatō gozaimasu.</p><p><strong>Español:</strong> Gracias.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">すみません。</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Sumimasen.</p><p><strong>Español:</strong> Disculpe / Perdón.</p></div>
 </div>
 </details>
 <details class="accordion-card">
@@ -239,52 +270,52 @@
 <details class="accordion-card">
 <summary>🧳 Frases útiles para turistas</summary>
 <div class="accordion-content">
-<div class="phrase-box"><p><strong>Español:</strong> No hablo japonés.</p><p><strong>Rōmaji:</strong> Nihongo ga hanasemasen.</p><p class="jp-big">日本語が話せません。</p></div>
-<div class="phrase-box"><p><strong>Español:</strong> ¿Dónde está la estación?</p><p><strong>Rōmaji:</strong> Eki wa doko desu ka?</p><p class="jp-big">駅はどこですか？</p></div>
-<div class="phrase-box"><p><strong>Español:</strong> Ayúdeme, por favor.</p><p><strong>Rōmaji:</strong> Tasukete kudasai.</p><p class="jp-big">助けてください。</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">日本語が話せません。</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Nihongo ga hanasemasen.</p><p><strong>Español:</strong> No hablo japonés.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">駅はどこですか？</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Eki wa doko desu ka?</p><p><strong>Español:</strong> ¿Dónde está la estación?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">助けてください。</p><p class="jpn-romaji"><strong>Rōmaji:</strong> Tasukete kudasai.</p><p><strong>Español:</strong> Ayúdeme, por favor.</p></div>
 </div>
 </details>
 <details class="accordion-card">
 <summary>🔢 Números, dinero y precios</summary>
 <div class="accordion-content"><p>Para comprar o pagar en Japón, primero aprende los números y la palabra <strong>円 (en)</strong>, que significa yen.</p>
 <table class="jpn-mini-table"><tr><th>Número</th><th>Japonés</th><th>Pronunciación</th></tr><tr><td>1 / 2 / 3</td><td>一 / 二 / 三</td><td>Ichi / ni / san</td></tr><tr><td>4 / 5 / 6</td><td>四 / 五 / 六</td><td>Yon / go / roku</td></tr><tr><td>7 / 8 / 9 / 10</td><td>七 / 八 / 九 / 十</td><td>Nana / hachi / kyū / jū</td></tr><tr><td>100 / 1.000 / 10.000</td><td>百 / 千 / 一万</td><td>Hyaku / sen / ichiman</td></tr></table>
-<div class="phrase-box"><p>¿Cuánto cuesta?</p><p>Ikura desu ka?</p><p class="jp-big">いくらですか？</p></div>
-<div class="phrase-box"><p>¿Puedo pagar con tarjeta?</p><p>Kādo de haraemasu ka?</p><p class="jp-big">カードで払えますか？</p></div>
-<div class="phrase-box"><p>¿Aceptan efectivo?</p><p>Genkin wa tsukaemasu ka?</p><p class="jp-big">現金は使えますか？</p></div>
-<div class="phrase-box"><p>No necesito bolsa.</p><p>Fukuro wa irimasen.</p><p class="jp-big">袋はいりません。</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">いくらですか？</p><p class="jpn-romaji">Ikura desu ka?</p><p>¿Cuánto cuesta?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">カードで払えますか？</p><p class="jpn-romaji">Kādo de haraemasu ka?</p><p>¿Puedo pagar con tarjeta?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">現金は使えますか？</p><p class="jpn-romaji">Genkin wa tsukaemasu ka?</p><p>¿Aceptan efectivo?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">袋はいりません。</p><p class="jpn-romaji">Fukuro wa irimasen.</p><p>No necesito bolsa.</p></div>
 <p class="hint">Consejo: en Japón los precios suelen mostrar «税込» (impuestos incluidos) o «税抜» (sin impuestos).</p></div>
 </details>
 <details class="accordion-card"><summary>📅 Días, fechas y horas</summary><div class="accordion-content"><p>Para citas médicas, trabajo y transporte conviene reconocer los días y preguntar por la hora.</p>
 <table class="jpn-mini-table"><tr><th>Español</th><th>Japonés</th><th>Rōmaji</th></tr><tr><td>Lunes / martes</td><td>月曜日 / 火曜日</td><td>Getsuyōbi / kayōbi</td></tr><tr><td>Miércoles / jueves</td><td>水曜日 / 木曜日</td><td>Suiyōbi / mokuyōbi</td></tr><tr><td>Viernes / sábado / domingo</td><td>金曜日 / 土曜日 / 日曜日</td><td>Kinyōbi / doyōbi / nichiyōbi</td></tr><tr><td>Hoy / mañana / ayer</td><td>今日 / 明日 / 昨日</td><td>Kyō / ashita / kinō</td></tr></table>
-<div class="phrase-box"><p>¿Qué hora es?</p><p>Ima nanji desu ka?</p><p class="jp-big">今何時ですか？</p></div>
-<div class="phrase-box"><p>¿A qué hora empieza?</p><p>Nanji kara desu ka?</p><p class="jp-big">何時からですか？</p></div>
-<div class="phrase-box"><p>Tengo una cita mañana a las diez.</p><p>Ashita jūji ni yoyaku ga arimasu.</p><p class="jp-big">明日10時に予約があります。</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">今何時ですか？</p><p class="jpn-romaji">Ima nanji desu ka?</p><p>¿Qué hora es?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">何時からですか？</p><p class="jpn-romaji">Nanji kara desu ka?</p><p>¿A qué hora empieza?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">明日10時に予約があります。</p><p class="jpn-romaji">Ashita jūji ni yoyaku ga arimasu.</p><p>Tengo una cita mañana a las diez.</p></div>
 <p class="hint">Ejemplo: 15:30 se dice «gogo sanji han» (午後3時半). «Gozen» (午前) significa antes del mediodía y «gogo» (午後), después.</p></div></details>
 <details class="accordion-card"><summary>🚆 Transporte y estaciones</summary><div class="accordion-content"><p>En estaciones busca las palabras <strong>改札 (kaisatsu, torniquetes)</strong>, <strong>乗り場 (noriba, lugar de embarque)</strong> y <strong>出口 (deguchi, salida)</strong>.</p>
-<div class="phrase-box"><p>¿Dónde está el andén número dos?</p><p>Ni-ban noriba wa doko desu ka?</p><p class="jp-big">2番乗り場はどこですか？</p></div>
-<div class="phrase-box"><p>¿Este tren va a Kioto?</p><p>Kono densha wa Kyōto ni ikimasu ka?</p><p class="jp-big">この電車は京都に行きますか？</p></div>
-<div class="phrase-box"><p>¿Dónde hago transbordo?</p><p>Doko de norikaemasu ka?</p><p class="jp-big">どこで乗り換えますか？</p></div>
-<div class="phrase-box"><p>¿Dónde está la parada del autobús?</p><p>Basu-tei wa doko desu ka?</p><p class="jp-big">バス停はどこですか？</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">2番乗り場はどこですか？</p><p class="jpn-romaji">Ni-ban noriba wa doko desu ka?</p><p>¿Dónde está el andén número dos?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">この電車は京都に行きますか？</p><p class="jpn-romaji">Kono densha wa Kyōto ni ikimasu ka?</p><p>¿Este tren va a Kioto?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">どこで乗り換えますか？</p><p class="jpn-romaji">Doko de norikaemasu ka?</p><p>¿Dónde hago transbordo?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">バス停はどこですか？</p><p class="jpn-romaji">Basu-tei wa doko desu ka?</p><p>¿Dónde está la parada del autobús?</p></div>
 <p class="hint">Comprueba el destino, la línea y si el tren es local (普通), rápido (快速) o expreso. No todos paran en las mismas estaciones.</p></div></details>
 <details class="accordion-card"><summary>🍱 Restaurantes, compras y tiendas</summary><div class="accordion-content"><details id="art-cuenta" class="aij-video-art"><summary>Cómo pedir la cuenta</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Cómo pedir la cuenta</h3><p>Para pedir la cuenta: <strong lang='ja'>お会計お願いします。</strong> (Okaikei onegai shimasu): «La cuenta, por favor».</p><p>En algunos restaurantes se paga en la caja de la entrada. Si tienes un comprobante, llévalo contigo. Para preguntar si puedes pagar con tarjeta: カードで払えますか？ (Kādo de haraemasu ka?).</p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=sRAxX6Nrv0E" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-cuenta">Ver la ficha y el Short de cómo pedir la cuenta</a></p></div></details><p>En muchos restaurantes puedes señalar una fotografía del menú. También es útil aprender a pedir sin picante o preguntar por ingredientes.</p>
-<div class="phrase-box"><p>Esto, por favor.</p><p>Kore o onegaishimasu.</p><p class="jp-big">これをお願いします。</p></div>
-<div class="phrase-box"><p>¿Tienen menú en inglés?</p><p>Eigo no menyū wa arimasu ka?</p><p class="jp-big">英語のメニューはありますか？</p></div>
-<div class="phrase-box"><p>Sin picante, por favor.</p><p>Karaku shinaide kudasai.</p><p class="jp-big">辛くしないでください。</p></div>
-<div class="phrase-box"><p>La cuenta, por favor.</p><p>Okaikei o onegaishimasu.</p><p class="jp-big">お会計をお願いします。</p></div>
-<div class="phrase-box"><p>¿Puedo probarme esto?</p><p>Shichaku shite mo ii desu ka?</p><p class="jp-big">試着してもいいですか？</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">これをお願いします。</p><p class="jpn-romaji">Kore o onegaishimasu.</p><p>Esto, por favor.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">英語のメニューはありますか？</p><p class="jpn-romaji">Eigo no menyū wa arimasu ka?</p><p>¿Tienen menú en inglés?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">辛くしないでください。</p><p class="jpn-romaji">Karaku shinaide kudasai.</p><p>Sin picante, por favor.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">お会計をお願いします。</p><p class="jpn-romaji">Okaikei o onegaishimasu.</p><p>La cuenta, por favor.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">試着してもいいですか？</p><p class="jpn-romaji">Shichaku shite mo ii desu ka?</p><p>¿Puedo probarme esto?</p></div>
 <p class="hint">Si tienes alergias alimentarias, lleva una explicación escrita con los ingredientes exactos; una traducción automática puede ser insuficiente.</p></div></details>
 <details class="accordion-card"><summary>🏥 Hospital, farmacia y emergencias</summary><div class="accordion-content"><p>Para recibir atención, describe el síntoma, desde cuándo empezó y si necesitas un intérprete. En una emergencia grave, llama al <strong>119</strong> para ambulancia o bomberos; para policía, al <strong>110</strong>.</p>
-<div class="phrase-box"><p>Me duele aquí.</p><p>Koko ga itai desu.</p><p class="jp-big">ここが痛いです。</p></div>
-<div class="phrase-box"><p>Tengo fiebre.</p><p>Netsu ga arimasu.</p><p class="jp-big">熱があります。</p></div>
-<div class="phrase-box"><p>Necesito una ambulancia.</p><p>Kyūkyūsha o onegaishimasu.</p><p class="jp-big">救急車をお願いします。</p></div>
-<div class="phrase-box"><p>¿Hay alguien que hable español?</p><p>Supeingo o hanaseru hito wa imasu ka?</p><p class="jp-big">スペイン語を話せる人はいますか？</p></div>
-<div class="phrase-box"><p>Soy alérgico/a a este medicamento.</p><p>Kono kusuri ni arerugī ga arimasu.</p><p class="jp-big">この薬にアレルギーがあります。</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">ここが痛いです。</p><p class="jpn-romaji">Koko ga itai desu.</p><p>Me duele aquí.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">熱があります。</p><p class="jpn-romaji">Netsu ga arimasu.</p><p>Tengo fiebre.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">救急車をお願いします。</p><p class="jpn-romaji">Kyūkyūsha o onegaishimasu.</p><p>Necesito una ambulancia.</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">スペイン語を話せる人はいますか？</p><p class="jpn-romaji">Supeingo o hanaseru hito wa imasu ka?</p><p>¿Hay alguien que hable español?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">この薬にアレルギーがあります。</p><p class="jpn-romaji">Kono kusuri ni arerugī ga arimasu.</p><p>Soy alérgico/a a este medicamento.</p></div>
 <p class="hint">Si es una urgencia real, no esperes a poder pronunciar todo correctamente: muestra la frase escrita o pide ayuda a alguien cercano.</p></div></details>
 <details class="accordion-card"><summary>📍 Direcciones y ubicación</summary><div class="accordion-content"><p>Reconoce las indicaciones que verás en estaciones, edificios y calles.</p>
 <table class="jpn-mini-table"><tr><th>Español</th><th>Japonés</th><th>Rōmaji</th></tr><tr><td>Derecha / izquierda</td><td>右 / 左</td><td>Migi / hidari</td></tr><tr><td>Recto</td><td>まっすぐ</td><td>Massugu</td></tr><tr><td>Entrada / salida</td><td>入口 / 出口</td><td>Iriguchi / deguchi</td></tr><tr><td>Cerca / lejos</td><td>近い / 遠い</td><td>Chikai / tōi</td></tr></table>
-<div class="phrase-box"><p>¿Dónde está el baño?</p><p>Toire wa doko desu ka?</p><p class="jp-big">トイレはどこですか？</p></div>
-<div class="phrase-box"><p>¿Puede mostrarme en el mapa?</p><p>Chizu de oshiete moraemasu ka?</p><p class="jp-big">地図で教えてもらえますか？</p></div>
-<div class="phrase-box"><p>¿Está lejos de aquí?</p><p>Koko kara tōi desu ka?</p><p class="jp-big">ここから遠いですか？</p></div></div></details>
+<div class="phrase-box"><p class="jp-big" lang="ja">トイレはどこですか？</p><p class="jpn-romaji">Toire wa doko desu ka?</p><p>¿Dónde está el baño?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">地図で教えてもらえますか？</p><p class="jpn-romaji">Chizu de oshiete moraemasu ka?</p><p>¿Puede mostrarme en el mapa?</p></div>
+<div class="phrase-box"><p class="jp-big" lang="ja">ここから遠いですか？</p><p class="jpn-romaji">Koko kara tōi desu ka?</p><p>¿Está lejos de aquí?</p></div></div></details>
 <details class="accordion-card"><summary>📱 Frases para mostrar en pantalla</summary><div class="accordion-content"><p>Si no puedes pronunciar la frase, pulsa «Mostrar en grande» y enseña la pantalla. Estas frases son de uso cotidiano.</p>
 <div class="phrase-box"><p>Disculpe, no entiendo japonés.</p><p>Sumimasen, nihongo ga wakarimasen.</p><button class="phrase-show" data-phrase="すみません、日本語がわかりません。" type="button">すみません、日本語がわかりません。</button></div>
 <div class="phrase-box"><p>Por favor, hable más despacio.</p><p>Motto yukkuri hanashite kudasai.</p><button class="phrase-show" data-phrase="もっとゆっくり話してください。" type="button">もっとゆっくり話してください。</button></div>
@@ -549,6 +580,6 @@
   };
 })();
 </script>
-<style id="aij-video-art-style">.aij-video-art{margin:12px 0;border:1px solid #648f83;border-radius:12px;background:#162b2b;padding:10px;color:#fff}.aij-video-art>summary{color:#b8e4cf;font-weight:800;cursor:pointer}.aij-video-art a,.aij-video-info a{color:#8ed2ff!important;text-decoration:underline}.aij-video-art p,.aij-video-info p{line-height:1.55}</style><script>(function(){function revealVideo(){let a=document.getElementById(location.hash.slice(1));if(!a||!(/^(art-|leccion-01-konbini|videos-de-apoyo|traductores-japones-espanol|comparativa-recursos-japones|herramienta-yukigo)/).test(a.id))return;for(let n=a;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;requestAnimationFrame(()=>a.scrollIntoView({block:'start'}));}window.addEventListener('hashchange',revealVideo);revealVideo();})();</script><script src="musica-lectura.js?v=20261220-paseo" defer></script>
+<style id="aij-video-art-style">.aij-video-art{margin:12px 0;border:1px solid #648f83;border-radius:12px;background:#162b2b;padding:10px;color:#fff}.aij-video-art>summary{color:#b8e4cf;font-weight:800;cursor:pointer}.aij-video-art a,.aij-video-info a{color:#8ed2ff!important;text-decoration:underline}.aij-video-art p,.aij-video-info p{line-height:1.55}</style><script>(function(){function revealVideo(){let a=document.getElementById(location.hash.slice(1));if(!a||!(/^(art-|leccion-01-konbini|videos-de-apoyo|saludos-frases-basicas|traductores-japones-espanol|comparativa-recursos-japones|herramienta-yukigo)/).test(a.id))return;for(let n=a;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;requestAnimationFrame(()=>a.scrollIntoView({block:'start'}));}window.addEventListener('hashchange',revealVideo);revealVideo();})();</script><script src="musica-lectura.js?v=20261220-paseo" defer></script>
 </body>
 </html>

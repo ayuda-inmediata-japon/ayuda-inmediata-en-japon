@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-27T23:49:32.534469+00:00",
+  "updated_at": "2026-12-28T06:21:59.636960+00:00",
   "items": [
+    {
+      "id": "2de04ed3ab96243a29a8",
+      "title": "“数千年～数万年の地形変化が短期間で発生” 能登半島地震3年",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98438",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-28T03:56:35+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "3b83a61ddfec9a183863",
       "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-14T04:29:52+00:00",
       "language": "ja",
       "category_es": "Costo de vida"
-    },
-    {
-      "id": "caae5e2b7548b7690f0c",
-      "title": "自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90870",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-13T08:53:34+00:00",
-      "language": "ja",
-      "category_es": "Impuestos y obligaciones"
     }
   ],
   "archive": [

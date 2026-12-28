@@ -1,5 +1,83 @@
 [
   {
+    "title": "Akita · guía turística, cultura y reservas",
+    "url": "turismo.html#ciudad-akita",
+    "category": "Turismo",
+    "terms": [
+      "Akita",
+      "秋田",
+      "Senshu",
+      "Senshū",
+      "Kanto",
+      "Kantō matsuri",
+      "Kubota",
+      "kiritanpo",
+      "Inaniwa udon",
+      "festival de faroles"
+    ],
+    "text": "Akita: Capital de Akita, con el parque Senshū, patrimonio del antiguo clan Satake, festivales de faroles y platos de arroz del norte. Acceso, sitios turísticos, festivales, comida, ruta, precios y reservas."
+  },
+  {
+    "title": "Semboku · guía turística, cultura y reservas",
+    "url": "turismo.html#ciudad-semboku",
+    "category": "Turismo",
+    "terms": [
+      "Semboku",
+      "Senboku",
+      "仙北",
+      "Kakunodate",
+      "角館",
+      "lago Tazawa",
+      "Tazawako",
+      "田沢湖",
+      "Nyuto Onsen",
+      "乳頭温泉",
+      "Tsurunoyu",
+      "kabazaiku"
+    ],
+    "text": "Semboku: Tres experiencias distintas en una misma ciudad: residencias samurái de Kakunodate, el profundo lago Tazawa y los baños termales de Nyūtō. Acceso, sitios turísticos, festivales, comida, ruta, precios y reservas."
+  },
+  {
+    "title": "Yamagata · guía turística, cultura y reservas",
+    "url": "turismo.html#ciudad-yamagata",
+    "category": "Turismo",
+    "terms": [
+      "Yamagata",
+      "山形",
+      "Yamadera",
+      "山寺",
+      "Risshakuji",
+      "Risshaku-ji",
+      "Zao",
+      "Zaō",
+      "蔵王",
+      "樹氷",
+      "juhyo",
+      "Hanagasa",
+      "imoni"
+    ],
+    "text": "Yamagata: Capital prefectural entre montañas: el templo de Yamadera, la cultura Hanagasa y el paisaje invernal y termal de Zaō Onsen. Acceso, sitios turísticos, festivales, comida, ruta, precios y reservas."
+  },
+  {
+    "title": "Obanazawa · guía turística, cultura y reservas",
+    "url": "turismo.html#ciudad-obanazawa",
+    "category": "Turismo",
+    "terms": [
+      "Obanazawa",
+      "尾花沢",
+      "Ginzan Onsen",
+      "銀山温泉",
+      "Ginzan",
+      "Oishida",
+      "大石田",
+      "Taisho Romankan",
+      "Hanagasa",
+      "lago Tokura",
+      "soba Obanazawa"
+    ],
+    "text": "Obanazawa: Ginzan Onsen, casas termales de madera junto al río, tradición de la danza Hanagasa y productos de una región de mucha nieve. Acceso, sitios turísticos, festivales, comida, ruta, precios y reservas."
+  },
+  {
     "title": "Morioka · guía turística, cultura y reservas",
     "url": "turismo.html#ciudad-morioka",
     "category": "Turismo",

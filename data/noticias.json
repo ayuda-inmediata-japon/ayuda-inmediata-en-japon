@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-29T09:30:11.437885+00:00",
+  "updated_at": "2026-12-29T17:57:49.848139+00:00",
   "items": [
+    {
+      "id": "8477a13b39f57cb3c90e",
+      "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-29T10:37:00+00:00",
+      "language": "ja",
+      "category_es": "Costo de vida"
+    },
     {
       "id": "2de04ed3ab96243a29a8",
       "title": "“数千年～数万年の地形変化が短期間で発生” 能登半島地震3年",
@@ -259,15 +268,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
       "source": "NHK Noticias",
       "published_at": "2026-12-14T19:57:25+00:00",
-      "language": "ja",
-      "category_es": "Costo de vida"
-    },
-    {
-      "id": "d2b89dd47fba2441b62b",
-      "title": "食料品の消費税減税法案 まもなく採決へ 審議はヤマ場に",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-14T04:29:52+00:00",
       "language": "ja",
       "category_es": "Costo de vida"
     }

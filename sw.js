@@ -1,12 +1,12 @@
-const CACHE_NAME = "ayuda-japon-v105";
+const CACHE_NAME = "ayuda-japon-v106";
 
 const CORE_FILES = [
   "./",
   "./index.html",
   "./consultar-pension-japon.html",
   "./estudiar-japon-gogo-nihon.html",
-  "./styles.css?v=20261231-lectura",
-  "./app.js?v=20261231-lectura",
+  "./styles.css?v=20261231-emergencia",
+  "./app.js?v=20261231-emergencia",
   "./smart-search.js?v=20261231-toyama",
   "./search-index.json?v=20261231-toyama",
   "./vida-tramites.html",

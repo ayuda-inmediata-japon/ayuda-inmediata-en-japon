@@ -1300,18 +1300,11 @@ Agencia Meteorológica de Japón / Alertas
 </a></p>
 
 <h3>🗣️ Frases útiles en una emergencia</h3>
-
-<p><strong>Español:</strong><br>Ayuda por favor.</p>
-<p><strong>Romaji:</strong><br>Tasukete kudasai.</p>
-<p><strong>日本語:</strong><br><span style="color:red;font-size:22px;"><strong>助けてください。</strong></span></p>
-
-<p><strong>Español:</strong><br>No hablo japonés.</p>
-<p><strong>Romaji:</strong><br>Nihongo ga hanasemasen.</p>
-<p><strong>日本語:</strong><br><span style="color:red;font-size:22px;"><strong>日本語が話せません。</strong></span></p>
-
-<p><strong>Español:</strong><br>Por favor, llame al 119.</p>
-<p><strong>Romaji:</strong><br>Hyaku jū kyū ban ni denwa shite kudasai.</p>
-<p><strong>日本語:</strong><br><span style="color:red;font-size:22px;"><strong>119番に電話してください。</strong></span></p>
+<ul class="aij-idioma-lista aij-emergencia-frases">
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Ayuda por favor.</span></div><div><small>Romaji</small><span>Tasukete kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp">助けてください。</span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp">日本語が話せません。</span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Por favor, llame al 119.</span></div><div><small>Romaji</small><span>Hyaku jū kyū ban ni denwa shite kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp">119番に電話してください。</span></div></div></li>
+</ul>
 
 <div style="
 border:3px solid #f5c542;
@@ -1385,7 +1378,7 @@ Presiona Ctrl + D o usa ⭐</p>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
-<button onclick="document.getElementById('buscador').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverAlBuscadorEmergencia()"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
 ⬅️ Volver al buscador
 </button>
@@ -3753,6 +3746,16 @@ airbnb: "alojamiento",
     resultado?.classList.add("oculto");
     resultadoContent?.replaceChildren();
     if (searchInput) searchInput.value = "";
+  };
+
+  window.aijVolverAlBuscadorEmergencia = () => {
+    if (typeof window.aijMostrarPantalla !== "function") return;
+    vistaTramites(false);
+    resultado?.classList.add("oculto");
+    resultadoContent?.replaceChildren();
+    if (searchInput) searchInput.value = "";
+    document.getElementById("sugerencias")?.replaceChildren();
+    window.aijMostrarPantalla("buscador");
   };
 
   const mostrar = (html) => {

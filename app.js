@@ -2623,14 +2623,14 @@ Presiona Ctrl + D o usa ⭐</p>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
-<button onclick="document.getElementById('buscador').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('buscador')"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
 ⬅ Volver al buscador
 </button>
 
-<button onclick="document.getElementById('dinero').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('inicio')"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
-⬆ Volver al tema
+⬆️ Volver al inicio
 </button>
 
 </div>

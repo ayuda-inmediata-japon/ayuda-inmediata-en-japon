@@ -1176,14 +1176,14 @@ Presiona Ctrl + D o usa ⭐</p>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
-<button onclick="document.getElementById('buscador').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('buscador')"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
 ⬅ Volver al buscador
 </button>
 
-<button onclick="document.getElementById('salud').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('inicio')"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
-⬆ Volver al tema
+⬆️ Volver al inicio
 </button>
 
 </div>
@@ -1720,14 +1720,14 @@ También es posible colaborar utilizando tarjeta de crédito o débito a través
 
 <div style="margin-top:30px;display:flex;gap:10px;flex-wrap:wrap">
 
-<button onclick="document.getElementById('buscador').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('buscador')"
 style="padding:10px 14px;border-radius:8px;border:none;background:#2ecc71;color:white;font-weight:bold;">
 ⬅ Volver al buscador
 </button>
 
-<button onclick="document.getElementById('policia').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('inicio')"
 style="padding:10px 14px;border-radius:8px;border:none;background:#3498db;color:white;font-weight:bold;">
-⬆ Volver al tema Policía
+⬆️ Volver al inicio
 </button>
 
 </div>
@@ -3379,7 +3379,7 @@ También puedes colaborar con tarjeta o débito.
 
 <div style="margin-top:30px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
 
-<button onclick="document.getElementById('buscador').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('buscador')"
 style="
 background:#2ecc71;
 color:white;
@@ -3391,7 +3391,7 @@ font-weight:bold;
 ⬅️ Volver al buscador
 </button>
 
-<button onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('inicio')"
 style="
 background:#3498db;
 color:white;
@@ -3400,7 +3400,7 @@ border:none;
 border-radius:10px;
 font-weight:bold;
 ">
-⬆️ Volver al tema Servicios
+⬆️ Volver al inicio
 </button>
 
 </div>

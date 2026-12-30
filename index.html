@@ -735,7 +735,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </style>
 <style id="aij-tarjetas-ayuda">
 #buscador:is(.aij-guia-portada,.aij-vida-vista){padding-top:clamp(20px,4vw,32px)!important}
-#buscador.aij-guia-portada>.panel>:not(style):not(#resultado){display:none!important}
+#buscador.aij-guia-portada:has(#resultado:not(.oculto))>.panel>:not(style):not(#resultado){display:none!important}
 #buscador.aij-guia-portada #resultado:not(.oculto){display:flex;flex-direction:column;margin-top:0}
 #buscador.aij-guia-portada #resultado .resultado-head{order:1;border:0;padding:.25rem 1rem 1rem}
 #buscador.aij-guia-portada #resultado .volver-btn{min-height:48px}
@@ -1790,7 +1790,7 @@ document.addEventListener('DOMContentLoaded', function () {
     ayuda.classList.toggle('aij-vida-vista', esVida);
     tarjetasTitulo.textContent = esVida ? 'Vida diaria en Japón' : 'Tarjetas de ayuda';
     ayuda.classList.toggle('aij-tarjetas-vista', esTarjetas);
-    ayuda.classList.toggle('aij-guia-portada', id === 'buscador' && accesosGuias.has(location.hash));
+    ayuda.classList.toggle('aij-guia-portada', id === 'buscador' && !registrar && accesosGuias.has(location.hash));
     if (esTarjetas || (id === 'buscador' && (registrar || location.hash === '#buscador'))) window.aijCerrarFichaTramites?.();
     if (esTarjetas) {
       resultado.classList.add('oculto');

@@ -1015,12 +1015,22 @@ details.subtema-card, #resultado, #resultadoContent > section,
 .aij-emergencia-frases .aij-frase-jp{color:#ff8585;font-weight:700}
 .aij-emergencia-frases .aij-frase-campos{line-height:1.4}
 </style>
-<style id="aij-buscador-destino-directo">
-/* Un enlace directo al buscador debe mostrarlo aun al restaurar una pestaña. */
-#buscador:target{display:block!important}
-html:has(#buscador:target) :is(#inicio,#pantallaTurismo,#pantallaOrientacion,#pantallaApoyo,#pantallaFinal){display:none!important}
-#buscador:target .search-row{display:flex!important}
-#buscador:target .chips-wrap{visibility:visible!important}
+
+<style id="aij-vida-unificada">
+/* Las fichas conservan su contenido; el antiguo buscador no se presenta. */
+#buscador > .panel > :not(style):not(#resultado){display:none!important}
+#buscador #resultado:not(.oculto){display:flex;flex-direction:column}
+#pantallaVidaDiaria{padding:clamp(8px,2.5vw,24px)}
+#pantallaVidaDiaria .panel{max-width:850px;margin:0 auto;padding:clamp(12px,3vw,24px)}
+#pantallaVidaDiaria h1{font-size:clamp(1.45rem,5vw,2rem);line-height:1.2;margin:0 0 .4em}
+#pantallaVidaDiaria p{font-size:1rem;line-height:1.45;margin:.4em 0 1em}
+.aij-vida-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.aij-vida-grid a,.aij-vida-nav a{display:flex;align-items:center;gap:7px;box-sizing:border-box;min-height:48px;padding:9px 10px;border:1px solid #86b5a9;border-radius:12px;background:#102b27;color:#fff;text-decoration:none;font-size:clamp(.95rem,3.5vw,1.1rem);font-weight:700;line-height:1.25}
+.aij-vida-grid a span:last-child{margin-left:auto}
+.aij-vida-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.aij-vida-nav a{background:#16463b}
+.aij-vida-grid a:focus-visible,.aij-vida-nav a:focus-visible{outline:3px solid #e3a92f;outline-offset:2px}
+@media(max-width:600px){.aij-vida-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 
@@ -1123,6 +1133,28 @@ html:has(#buscador:target) :is(#inicio,#pantallaTurismo,#pantallaOrientacion,#pa
 
 
   </header>
+<main class="main aij-vida-panel" id="pantallaVidaDiaria" style="display:none">
+  <section class="panel">
+    <h1 tabindex="-1">🏠 Vida diaria en Japón</h1>
+    <p>Elige un tema para abrir solo la información que necesitas.</p>
+    <nav class="aij-vida-grid" aria-label="Temas de vida diaria">
+      <a data-vida-tema href="#ayuda-llegada"><span aria-hidden="true">✈️</span> Llegada a Japón <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-transporte"><span aria-hidden="true">🚆</span> Transporte <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-alojamiento"><span aria-hidden="true">🏨</span> Alojamiento <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-emergencias"><span aria-hidden="true">🚨</span> Emergencias <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-dinero"><span aria-hidden="true">💴</span> Dinero <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-policia"><span aria-hidden="true">🚓</span> Policía <span aria-hidden="true">›</span></a>
+      <a href="trabajo.html"><span aria-hidden="true">💼</span> Trabajo en Japón <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-salud"><span aria-hidden="true">🏥</span> Salud <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-vida-diaria"><span aria-hidden="true">🏠</span> Vida cotidiana <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-tramites"><span aria-hidden="true">📄</span> Trámites <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-servicios"><span aria-hidden="true">🧰</span> Servicios <span aria-hidden="true">›</span></a>
+      <a href="noticias.html"><span aria-hidden="true">📰</span> Noticias útiles <span aria-hidden="true">›</span></a>
+    </nav>
+    <nav class="aij-vida-nav"><a href="#buscador">🔎 Ir al buscador principal</a><a href="#inicio">← Volver a la portada</a></nav>
+  </section>
+</main>
+
   <script>
   {
     const home = document.getElementById('inicio');
@@ -1755,7 +1787,7 @@ html:has(#buscador:target) :is(#inicio,#pantallaTurismo,#pantallaOrientacion,#pa
 /* Navegación de las pantallas, sin sustituir el buscador de app.js.
    Captura únicamente estos controles para evitar ejecutar dos navegaciones. */
 document.addEventListener('DOMContentLoaded', function () {
-  const ids = ['inicio', 'pantallaTurismo', 'buscador', 'pantallaOrientacion', 'pantallaApoyo', 'pantallaFinal'];
+  const ids = ['inicio', 'pantallaVidaDiaria', 'pantallaTurismo', 'buscador', 'pantallaOrientacion', 'pantallaApoyo', 'pantallaFinal'];
   const pantallas = ids.map(id => document.getElementById(id));
   const ayuda = document.getElementById('buscador');
   const resultado = document.getElementById('resultado');
@@ -1767,6 +1799,15 @@ document.addEventListener('DOMContentLoaded', function () {
       .map(enlace => [enlace.hash, enlace])
   );
   ayuda.addEventListener('click', event => {
+    if (event.target.closest('#volverBtn') && history.state?.aijDesdeVida) {
+      const key = location.hash;
+      queueMicrotask(() => {
+        history.replaceState(null, '', '#vida-diaria-en-japon');
+        mostrar('pantallaVidaDiaria', false);
+        document.querySelector('#pantallaVidaDiaria a[href="' + key + '"]')?.focus({preventScroll:true});
+      });
+      return;
+    }
     const enlace = accesosGuias.get(location.hash);
     if (!enlace || !ayuda.classList.contains('aij-guia-portada') || !event.target.closest('#volverBtn')) return;
     queueMicrotask(() => {
@@ -1790,6 +1831,17 @@ document.addEventListener('DOMContentLoaded', function () {
     titulo.focus({preventScroll:true});
   });
   function mostrar(id, registrar = true) {
+    // El buscador único está en la portada. El panel antiguo solo aloja fichas.
+    if (id === 'buscador' && (registrar || location.hash === '#buscador')) {
+      if (!registrar) history.replaceState(history.state, '', '#inicio');
+      mostrar('inicio', registrar);
+      requestAnimationFrame(() => {
+        const input = document.getElementById('aij-global-input');
+        document.getElementById('aij-search-home')?.scrollIntoView({block:'center'});
+        input?.focus({preventScroll:true});
+      });
+      return;
+    }
     if (id === 'pantallaFinal') id = 'pantallaApoyo';
     if (!ids.includes(id)) return;
     const esVida = id === 'buscador' && !registrar && location.hash === '#vida-diaria-en-japon';
@@ -1797,7 +1849,7 @@ document.addEventListener('DOMContentLoaded', function () {
     ayuda.classList.toggle('aij-vida-vista', esVida);
     tarjetasTitulo.textContent = esVida ? 'Vida diaria en Japón' : 'Tarjetas de ayuda';
     ayuda.classList.toggle('aij-tarjetas-vista', esTarjetas);
-    ayuda.classList.toggle('aij-guia-portada', id === 'buscador' && !registrar && accesosGuias.has(location.hash));
+    ayuda.classList.toggle('aij-guia-portada', id === 'buscador' && !registrar && (location.hash.startsWith('#ayuda-') || accesosGuias.has(location.hash)));
     if (esTarjetas || (id === 'buscador' && (registrar || location.hash === '#buscador'))) window.aijCerrarFichaTramites?.();
     if (esTarjetas || (id === 'buscador' && location.hash === '#buscador')) {
       resultado.classList.add('oculto');
@@ -1822,11 +1874,21 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     window.scrollTo({top:0, behavior:'instant'});
   }
+  document.querySelectorAll('#pantallaVidaDiaria a[data-vida-tema]').forEach(enlace => {
+    enlace.addEventListener('click', event => {
+      if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.pushState({aijDesdeVida:true}, '', enlace.getAttribute('href'));
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    });
+  });
   window.aijMostrarPantalla = mostrar;
   function restaurarPantalla() {
     const id = location.hash.slice(1) || 'inicio';
-    if (id === 'tarjetas-de-ayuda' || id === 'vida-diaria-en-japon') mostrar('buscador', false);
-    else if (ids.includes(id)) mostrar(id, false);
+    if (id === 'tarjetas-de-ayuda' || id === 'vida-diaria-en-japon') {
+      if (id === 'tarjetas-de-ayuda') history.replaceState(history.state, '', '#vida-diaria-en-japon');
+      mostrar('pantallaVidaDiaria', false);
+    } else if (ids.includes(id)) mostrar(id, false);
   }
   window.addEventListener('hashchange', restaurarPantalla);
   restaurarPantalla();
@@ -1955,6 +2017,12 @@ document.addEventListener('DOMContentLoaded',()=>{
  content.addEventListener('click',event=>{
   const a=event.target.closest('a');if(!a)return;
   const url=new URL(a.href,location.href);
+  if(history.state?.aijDesdeVida && url.origin===location.origin && url.pathname===location.pathname && url.hash.startsWith('#ayuda-') && url.hash!==location.hash) {
+   event.preventDefault();
+   history.pushState({aijDesdeVida:true}, '', url.hash);
+   window.dispatchEvent(new HashChangeEvent('hashchange'));
+   return;
+  }
   if(url.origin===location.origin&&url.pathname===location.pathname&&url.hash===location.hash&&url.hash.startsWith('#ayuda-')){event.preventDefault();openRoute();}
  });
  new MutationObserver(decorate).observe(content,{childList:true});

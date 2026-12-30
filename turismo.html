@@ -721,6 +721,15 @@ body:has(.aij-city[open]) .turismo-page>.back-btn,body:has(.aij-city[open]) .tur
 </style>
 <style id="turismo-reservas-posicion">.turismo-reservas-acceso{text-align:center;margin:0 auto 18px}body.modo-subtema .turismo-reservas-acceso{display:none!important}</style>
 <style id="aij-turismo-reservas-destacadas">
+/* Misma tipografía que los apartados vecinos; el color distingue las reservas. */
+.aij-city .aij-city-section[id$="-reservas"] > summary {
+  font-size:17px; font-weight:750; line-height:1.35;
+}
+@media(max-width:420px) {
+  .aij-city .aij-city-section[id$="-reservas"] > summary {font-size:16px;}
+}
+.turismo-reservas-acceso > a {font-size:inherit; font-weight:700; line-height:1.4;}
+
 /* Destacar solo las reservas de las fichas de ciudades. */
 .aij-city .aij-city-section[id$="-reservas"] > summary {
   background:linear-gradient(110deg,#992b16,#b94312)!important;

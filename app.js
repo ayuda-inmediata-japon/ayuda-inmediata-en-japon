@@ -435,12 +435,12 @@ Presiona Ctrl + D o usa ⭐</p>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
-<button onclick="document.getElementById('buscador').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('buscador')"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
 ⬅ Volver al buscador
 </button>
 
-<button onclick="document.getElementById('llegada-japon').scrollIntoView({behavior:'smooth'})"
+<button onclick="window.aijVolverDesdeFicha('inicio')"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
 ⬆ Volver al tema
 </button>
@@ -1378,7 +1378,7 @@ Presiona Ctrl + D o usa ⭐</p>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
-<button onclick="window.aijVolverAlBuscadorEmergencia()"
+<button onclick="window.aijVolverDesdeFicha()"
 style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
 ⬅️ Volver al buscador
 </button>
@@ -3748,14 +3748,15 @@ airbnb: "alojamiento",
     if (searchInput) searchInput.value = "";
   };
 
-  window.aijVolverAlBuscadorEmergencia = () => {
+  window.aijVolverDesdeFicha = (destino = 'buscador') => {
+    if (!['buscador', 'inicio'].includes(destino)) return;
     if (typeof window.aijMostrarPantalla !== "function") return;
     vistaTramites(false);
     resultado?.classList.add("oculto");
     resultadoContent?.replaceChildren();
     if (searchInput) searchInput.value = "";
     document.getElementById("sugerencias")?.replaceChildren();
-    window.aijMostrarPantalla("buscador");
+    window.aijMostrarPantalla(destino);
   };
 
   const mostrar = (html) => {

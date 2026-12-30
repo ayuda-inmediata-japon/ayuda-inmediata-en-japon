@@ -435,11 +435,11 @@ Presiona Ctrl + D o usa ⭐</p>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
-<a href="index.html?vista=buscador#buscador" style="flex:1;display:inline-flex;align-items:center;justify-content:center;background:#25D366;color:#10271b;padding:10px;border-radius:8px;text-decoration:none;font-weight:700;">⬅️ Volver al buscador</a>
+<a href="index.html?vista=buscador&amp;rev=114#buscador" style="flex:1;display:inline-flex;align-items:center;justify-content:center;background:#25D366;color:#10271b;padding:10px;border-radius:8px;text-decoration:none;font-weight:700;">⬅️ Volver al buscador</a>
 
-<button onclick="window.aijVolverDesdeFicha('inicio')"
-style="flex:1;background:#25D366;color:white;padding:10px;border:none;border-radius:8px;">
-⬆ Volver al tema
+<button type="button" onclick="document.getElementById('llegada-japon')?.scrollIntoView({behavior:'smooth',block:'start'})"
+style="flex:1;background:#25D366;color:#10271b;padding:10px;border:none;border-radius:8px;font-weight:700;">
+⬆️ Volver al tema
 </button>
 </div>
 `,

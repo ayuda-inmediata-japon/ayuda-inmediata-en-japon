@@ -1015,6 +1015,13 @@ details.subtema-card, #resultado, #resultadoContent > section,
 .aij-emergencia-frases .aij-frase-jp{color:#ff8585;font-weight:700}
 .aij-emergencia-frases .aij-frase-campos{line-height:1.4}
 </style>
+<style id="aij-buscador-destino-directo">
+/* Un enlace directo al buscador debe mostrarlo aun al restaurar una pestaña. */
+#buscador:target{display:block!important}
+html:has(#buscador:target) :is(#inicio,#pantallaTurismo,#pantallaOrientacion,#pantallaApoyo,#pantallaFinal){display:none!important}
+#buscador:target .search-row{display:flex!important}
+#buscador:target .chips-wrap{visibility:visible!important}
+</style>
 </head>
 
 <body>
@@ -1650,7 +1657,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261231-retorno-directo"></script>
+  <script src="app.js?v=20261231-llegada-114"></script>
 
   <!-- Service Worker -->
   <script>

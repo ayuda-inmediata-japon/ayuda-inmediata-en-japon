@@ -359,59 +359,15 @@ alt="Normas Hotel">
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Acabo de llegar a Japón y necesito ayuda para orientarme.</span></div><div><small>Romaji</small><span>Nihon ni tsuita bakari de, michi annai no tasuke ga hitsuyou desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">日本に着いたばかりで、案内の助けが必要です。</span></span></div></div></li>
 
-<strong>Español</strong><br>
-Acabo de llegar a Japón y necesito ayuda para orientarme.<br><br>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está migración?</span></div><div><small>Romaji</small><span>Nyuukoku shinsa wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">入国審査はどこですか？</span></span></div></div></li>
 
-<strong>Romaji</strong><br>
-Nihon ni tsuita bakari de, michi annai no tasuke ga hitsuyou desu.<br><br>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la cinta de equipaje de este vuelo?</span></div><div><small>Romaji</small><span>Kono bin no nimotsu uketori reen wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">この便の荷物受取レーンはどこですか？</span></span></div></div></li>
 
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">日本に着いたばかりで、案内の助けが必要です。</span>
-
-</li>
-
-<li>
-
-<strong>Español</strong><br>
-¿Dónde está migración?<br><br>
-
-<strong>Romaji</strong><br>
-Nyuukoku shinsa wa doko desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">入国審査はどこですか？</span>
-
-</li>
-
-<li>
-
-<strong>Español</strong><br>
-¿Dónde está la cinta de equipaje de este vuelo?<br><br>
-
-<strong>Romaji</strong><br>
-Kono bin no nimotsu uketori reen wa doko desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">この便の荷物受取レーンはどこですか？</span>
-
-</li>
-
-<li>
-
-<strong>Español</strong><br>
-Me siento mal.<br><br>
-
-<strong>Romaji</strong><br>
-Taichou ga warui desu.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">体調が悪いです。</span>
-
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Me siento mal.</span></div><div><small>Romaji</small><span>Taichou ga warui desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">体調が悪いです。</span></span></div></div></li>
 
 </ul>
 
@@ -425,42 +381,14 @@ Taichou ga warui desu.<br><br>
 
 <h3>🗣️ Frases útiles</h3>
 
-<ul style="line-height:1.9">
-<li>
-<strong>Español</strong><br>
-Acabo de llegar a Japón<br><br>
-<strong>Romaji</strong><br>
-Nihon ni tsuita bakari desu<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">日本に着いたばかりです</span>
-</li>
+<ul class="aij-idioma-lista">
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Acabo de llegar a Japón</span></div><div><small>Romaji</small><span>Nihon ni tsuita bakari desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">日本に着いたばかりです</span></span></div></div></li>
 
-<li>
-<strong>Español</strong><br>
-¿Dónde está la estación?<br><br>
-<strong>Romaji</strong><br>
-Eki wa doko desu ka?<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">駅はどこですか？</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la estación?</span></div><div><small>Romaji</small><span>Eki wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">駅はどこですか？</span></span></div></div></li>
 
-<li>
-<strong>Español</strong><br>
-Quiero ir a este hotel<br><br>
-<strong>Romaji</strong><br>
-Kono hoteru ni ikitai desu<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">このホテルに行きたいです</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero ir a este hotel</span></div><div><small>Romaji</small><span>Kono hoteru ni ikitai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">このホテルに行きたいです</span></span></div></div></li>
 
-<li>
-<strong>Español</strong><br>
-Quiero enviar esta maleta al hotel<br><br>
-<strong>Romaji</strong><br>
-Kono nimotsu o hoteru ni okuritai desu<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">この荷物をホテルに送りたいです</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero enviar esta maleta al hotel</span></div><div><small>Romaji</small><span>Kono nimotsu o hoteru ni okuritai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">この荷物をホテルに送りたいです</span></span></div></div></li>
 </ul>
 
 <div style="background:#2a2112;border:2px solid #f0c24b;border-radius:18px;padding:16px 18px;margin-top:18px;box-shadow:0 0 16px rgba(240,194,75,.18);">
@@ -1146,32 +1074,9 @@ alt="no hablo bien japones s">
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
 
-<ul style="line-height:1.9">
-<li>
-
-<strong>Español</strong><br>
-Disculpe, no hablo mucho japonés.<br>
-
-<strong>Romaji</strong><br>
-Sumimasen, nihongo ga amari hanasemasen.<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">すみません、日本語があまり話せません。</span>
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Puedo usar un traductor para explicarme?<br>
-
-<strong>Romaji</strong><br>
-Honyaku apuri o tsukatte setsumei shite mo ii desu ka?<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span>
-</li>
+<ul class="aij-idioma-lista">
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Disculpe, no hablo mucho japonés.</span></div><div><small>Romaji</small><span>Sumimasen, nihongo ga amari hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">すみません、日本語があまり話せません。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span></span></div></div></li>
 
 </ul>
 
@@ -1196,80 +1101,13 @@ ChatGPT (explicar o traducir una situación médica)
 
 <h3>🗣️ Frases útiles para hablar con personal médico</h3>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-
-<strong>Español</strong><br>
-Ayuda por favor<br>
-
-<strong>Romaji</strong><br>
-Tasukete kudasai<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">助けてください</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-Me siento mal<br>
-
-<strong>Romaji</strong><br>
-Guai ga warui desu<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">具合が悪いです</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-Tengo fiebre<br>
-
-<strong>Romaji</strong><br>
-Netsu ga arimasu<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">熱があります</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-Me duele aquí<br>
-
-<strong>Romaji</strong><br>
-Koko ga itai desu<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">ここが痛いです</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-Necesito un doctor<br>
-
-<strong>Romaji</strong><br>
-Isha ga hitsuyou desu<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">医者が必要です</span>
-
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Ayuda por favor</span></div><div><small>Romaji</small><span>Tasukete kudasai</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">助けてください</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Me siento mal</span></div><div><small>Romaji</small><span>Guai ga warui desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">具合が悪いです</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Tengo fiebre</span></div><div><small>Romaji</small><span>Netsu ga arimasu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">熱があります</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Me duele aquí</span></div><div><small>Romaji</small><span>Koko ga itai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ここが痛いです</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito un doctor</span></div><div><small>Romaji</small><span>Isha ga hitsuyou desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">医者が必要です</span></span></div></div></li>
 
 </ul>
 
@@ -1760,35 +1598,14 @@ alt="Policia en Japón">
 
 <p><strong>📱 Puedes mostrar este mensaje al policía:</strong></p>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-<strong>Español</strong><br>
-Disculpe, no hablo mucho japonés.<br>
-
-<strong>Romaji</strong><br>
-Sumimasen, nihongo ga amari hanasemasen.<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Disculpe, no hablo mucho japonés.</span></div><div><small>Romaji</small><span>Sumimasen, nihongo ga amari hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
 すみません、日本語があまり話せません。
-</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Puedo usar un traductor para explicarme?<br>
-
-<strong>Romaji</strong><br>
-Honyaku apuri o tsukatte setsumei shite mo ii desu ka?<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">
+</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
 翻訳アプリを使って説明してもいいですか？
-</span>
-</li>
+</span></span></div></div></li>
 
 </ul>
 
@@ -1816,56 +1633,17 @@ ChatGPT (explicar o traducir una situación)
 
 <h3>🗣️ Frases útiles para hablar con la policía</h3>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-
-<strong>Español</strong><br>
-Ayuda por favor<br>
-
-<strong>Romaji</strong><br>
-Tasukete kudasai<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;color:#ff4d4d;">
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Ayuda por favor</span></div><div><small>Romaji</small><span>Tasukete kudasai</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;color:#ff4d4d;">
 助けてください
-</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Dónde está la policía?<br>
-
-<strong>Romaji</strong><br>
-Keisatsu wa doko desu ka?<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">
+</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la policía?</span></div><div><small>Romaji</small><span>Keisatsu wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
 警察はどこですか？
-</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Dónde está el Koban?<br>
-
-<strong>Romaji</strong><br>
-Koban wa doko desu ka?<br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">
+</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está el Koban?</span></div><div><small>Romaji</small><span>Koban wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
 交番はどこですか？
-</span>
-
-</li>
+</span></span></div></div></li>
 
 </ul>
 
@@ -2244,48 +2022,11 @@ alt="bicicleta y monopatines en Japón">
 
 <h3>🗣️ Frases útiles para transporte</h3>
 
-<ul style="line-height:1.9;">
-<li>
-<strong>Español</strong><br>
-¿Dónde está esta estación?<br>
-<strong>Romaji</strong><br>
-Kono eki wa doko desu ka?<br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">この駅はどこですか？</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-Quiero comprar un ticket<br>
-<strong>Romaji</strong><br>
-Kippu o kaitai desu<br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">切符を買いたいです</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Este tren va a 〇〇?<br>
-<strong>Romaji</strong><br>
-Kono densha wa 〇〇 ni ikimasu ka?<br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">この電車は〇〇に行きますか？</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-Lléveme a este lugar<br>
-<strong>Romaji</strong><br>
-Koko ni itte kudasai<br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">ここに行ってください</span>
-</li>
+<ul class="aij-idioma-lista">
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está esta estación?</span></div><div><small>Romaji</small><span>Kono eki wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">この駅はどこですか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero comprar un ticket</span></div><div><small>Romaji</small><span>Kippu o kaitai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">切符を買いたいです</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Este tren va a 〇〇?</span></div><div><small>Romaji</small><span>Kono densha wa 〇〇 ni ikimasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">この電車は〇〇に行きますか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Lléveme a este lugar</span></div><div><small>Romaji</small><span>Koko ni itte kudasai</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ここに行ってください</span></span></div></div></li>
 </ul>
 
 <div style="
@@ -2550,44 +2291,11 @@ alt="como llegar hotel s">
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-<strong>Español</strong><br>
-Tengo una reserva<br><br>
-
-<strong>Romaji</strong><br>
-Yoyaku ga arimasu<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">予約があります</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Dónde está mi habitación?<br><br>
-
-<strong>Romaji</strong><br>
-Heya wa doko desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">部屋はどこですか？</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Puedo usar un traductor para explicarme?<br><br>
-
-<strong>Romaji</strong><br>
-Honyaku apuri o tsukatte setsumei shite mo ii desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Tengo una reserva</span></div><div><small>Romaji</small><span>Yoyaku ga arimasu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">予約があります</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está mi habitación?</span></div><div><small>Romaji</small><span>Heya wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">部屋はどこですか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span></span></div></div></li>
 
 </ul>
 
@@ -2599,44 +2307,11 @@ Honyaku apuri o tsukatte setsumei shite mo ii desu ka?<br><br>
 
 <h3>🗣️ Frases útiles</h3>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-<strong>Español</strong><br>
-Quiero hacer check-in<br><br>
-
-<strong>Romaji</strong><br>
-Check-in onegaishimasu<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">チェックインお願いします</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿A qué hora es el check-out?<br><br>
-
-<strong>Romaji</strong><br>
-Check-out wa nanji desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">チェックアウトは何時ですか？</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Pueden guardar mi equipaje?<br><br>
-
-<strong>Romaji</strong><br>
-Nimotsu o azukatte moraemasu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:26px;font-weight:bold;">荷物を預かってもらえますか？</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero hacer check-in</span></div><div><small>Romaji</small><span>Check-in onegaishimasu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">チェックインお願いします</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿A qué hora es el check-out?</span></div><div><small>Romaji</small><span>Check-out wa nanji desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">チェックアウトは何時ですか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Pueden guardar mi equipaje?</span></div><div><small>Romaji</small><span>Nimotsu o azukatte moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">荷物を預かってもらえますか？</span></span></div></div></li>
 
 </ul>
 
@@ -2867,50 +2542,11 @@ alt="tatjeta no funciona en japon">
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-
-<strong>Español</strong><br>
-Quiero sacar dinero.<br><br>
-
-<strong>Romaji</strong><br>
-Okane o oroshitai desu.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">お金を下ろしたいです。</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-Quiero cambiar dinero.<br><br>
-
-<strong>Romaji</strong><br>
-Ryougae shitai desu.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">両替したいです。</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Puedo usar un traductor para explicarme?<br><br>
-
-<strong>Romaji</strong><br>
-Honyaku apuri o tsukatte setsumei shite mo ii desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span>
-
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero sacar dinero.</span></div><div><small>Romaji</small><span>Okane o oroshitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">お金を下ろしたいです。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero cambiar dinero.</span></div><div><small>Romaji</small><span>Ryougae shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">両替したいです。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span></span></div></div></li>
 
 </ul>
 
@@ -2929,50 +2565,11 @@ No es necesario instalar una aplicación. Puedes abrir un traductor directamente
 
 <h3>🗣️ Frases útiles</h3>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-
-<strong>Español</strong><br>
-¿Dónde está el ATM?<br><br>
-
-<strong>Romaji</strong><br>
-ATM wa doko desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">ATMはどこですか？</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Aceptan tarjeta?<br><br>
-
-<strong>Romaji</strong><br>
-Kaado wa tsukaemasu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">カードは使えますか？</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-Quiero depositar dinero.<br><br>
-
-<strong>Romaji</strong><br>
-Okane o nyuukin shitai desu.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">お金を入金したいです。</span>
-
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está el ATM?</span></div><div><small>Romaji</small><span>ATM wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ATMはどこですか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Aceptan tarjeta?</span></div><div><small>Romaji</small><span>Kaado wa tsukaemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">カードは使えますか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero depositar dinero.</span></div><div><small>Romaji</small><span>Okane o nyuukin shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">お金を入金したいです。</span></span></div></div></li>
 
 </ul>
 
@@ -3182,50 +2779,11 @@ alt="lavanderia en japon">
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-
-<strong>Español</strong><br>
-No hablo japonés.<br><br>
-
-<strong>Romaji</strong><br>
-Nihongo ga hanasemasen.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">日本語が話せません。</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Dónde está el baño?<br><br>
-
-<strong>Romaji</strong><br>
-Toire wa doko desu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">トイレはどこですか？</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Me puede ayudar?<br><br>
-
-<strong>Romaji</strong><br>
-Tetsudatte moraemasu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">手伝ってもらえますか？</span>
-
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">日本語が話せません。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está el baño?</span></div><div><small>Romaji</small><span>Toire wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">トイレはどこですか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Me puede ayudar?</span></div><div><small>Romaji</small><span>Tetsudatte moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">手伝ってもらえますか？</span></span></div></div></li>
 
 </ul>
 
@@ -3239,50 +2797,11 @@ Tetsudatte moraemasu ka?<br><br>
 
 <h3>🗣️ Frases útiles</h3>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-
-<strong>Español</strong><br>
-Quiero comprar esto.<br><br>
-
-<strong>Romaji</strong><br>
-Kore o kaitai desu.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">これを買いたいです。</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-¿Aceptan tarjeta?<br><br>
-
-<strong>Romaji</strong><br>
-Kaado wa tsukaemasu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">カードは使えますか？</span>
-
-</li>
-
-<br>
-
-<li>
-
-<strong>Español</strong><br>
-Gracias.<br><br>
-
-<strong>Romaji</strong><br>
-Arigatou gozaimasu.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">ありがとうございます。</span>
-
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero comprar esto.</span></div><div><small>Romaji</small><span>Kore o kaitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">これを買いたいです。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Aceptan tarjeta?</span></div><div><small>Romaji</small><span>Kaado wa tsukaemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">カードは使えますか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Gracias.</span></div><div><small>Romaji</small><span>Arigatou gozaimasu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ありがとうございます。</span></span></div></div></li>
 
 </ul>
 
@@ -3508,38 +3027,11 @@ alt=" licencia en japon">
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-<strong>Español</strong><br>
-Necesito hacer un trámite.<br><br>
-<strong>Romaji</strong><br>
-Tetsuzuki o shitai desu.<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">手続きをしたいです。</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-No hablo japonés.<br><br>
-<strong>Romaji</strong><br>
-Nihongo ga hanasemasen.<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">日本語が話せません。</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Dónde debo ir?<br><br>
-<strong>Romaji</strong><br>
-Doko ni ikeba ii desu ka?<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">どこに行けばいいですか？</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito hacer un trámite.</span></div><div><small>Romaji</small><span>Tetsuzuki o shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">手続きをしたいです。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">日本語が話せません。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde debo ir?</span></div><div><small>Romaji</small><span>Doko ni ikeba ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">どこに行けばいいですか？</span></span></div></div></li>
 
 </ul>
 
@@ -3551,38 +3043,11 @@ Doko ni ikeba ii desu ka?<br><br>
 
 <h3>🗣️ Frases útiles</h3>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-<strong>Español</strong><br>
-Quiero registrar mi dirección.<br><br>
-<strong>Romaji</strong><br>
-Jusho o touroku shitai desu.<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">住所を登録したいです。</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-Necesito este documento.<br><br>
-<strong>Romaji</strong><br>
-Kono shorui ga hitsuyou desu.<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">この書類が必要です。</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Dónde está la municipalidad?<br><br>
-<strong>Romaji</strong><br>
-Yakusho wa doko desu ka?<br><br>
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">役所はどこですか？</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero registrar mi dirección.</span></div><div><small>Romaji</small><span>Jusho o touroku shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">住所を登録したいです。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito este documento.</span></div><div><small>Romaji</small><span>Kono shorui ga hitsuyou desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">この書類が必要です。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la municipalidad?</span></div><div><small>Romaji</small><span>Yakusho wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">役所はどこですか？</span></span></div></div></li>
 
 </ul>
 
@@ -3830,44 +3295,11 @@ alt=" auuda personalizada en japon">
 
 <p><strong>📱 Puedes mostrar este mensaje:</strong></p>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-<strong>Español</strong><br>
-Necesito ayuda.<br><br>
-
-<strong>Romaji</strong><br>
-Tasukete kudasai.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">助けてください。</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-No hablo japonés.<br><br>
-
-<strong>Romaji</strong><br>
-Nihongo ga hanasemasen.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">日本語が話せません。</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Puede ayudarme?<br><br>
-
-<strong>Romaji</strong><br>
-Tetsudatte moraemasu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">手伝ってもらえますか？</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito ayuda.</span></div><div><small>Romaji</small><span>Tasukete kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">助けてください。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">日本語が話せません。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puede ayudarme?</span></div><div><small>Romaji</small><span>Tetsudatte moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">手伝ってもらえますか？</span></span></div></div></li>
 
 </ul>
 
@@ -3881,44 +3313,11 @@ Tetsudatte moraemasu ka?<br><br>
 
 <h3>🗣️ Frases útiles</h3>
 
-<ul style="line-height:1.9">
+<ul class="aij-idioma-lista">
 
-<li>
-<strong>Español</strong><br>
-Necesito ayuda con esto.<br><br>
-
-<strong>Romaji</strong><br>
-Kore ni tsuite tasukete kudasai.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">これについて助けてください。</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-¿Puede acompañarme?<br><br>
-
-<strong>Romaji</strong><br>
-Issho ni kite moraemasu ka?<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">一緒に来てもらえますか？</span>
-</li>
-
-<br>
-
-<li>
-<strong>Español</strong><br>
-Necesito explicación.<br><br>
-
-<strong>Romaji</strong><br>
-Setsumei ga hitsuyou desu.<br><br>
-
-<strong>日本語</strong><br>
-<span style="font-size:24px;font-weight:bold;">説明が必要です。</span>
-</li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito ayuda con esto.</span></div><div><small>Romaji</small><span>Kore ni tsuite tasukete kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">これについて助けてください。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puede acompañarme?</span></div><div><small>Romaji</small><span>Issho ni kite moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">一緒に来てもらえますか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito explicación.</span></div><div><small>Romaji</small><span>Setsumei ga hitsuyou desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">説明が必要です。</span></span></div></div></li>
 
 </ul>
 

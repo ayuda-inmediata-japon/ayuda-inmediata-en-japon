@@ -1833,3 +1833,49 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .aij-topic-links .chip,.aij-topic-link{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;padding:12px;border:1px solid rgba(255,255,255,.36);border-radius:12px;background:#245a39;color:white;font:inherit;font-weight:700;text-align:center;text-decoration:none;line-height:1.35;cursor:pointer}
 .aij-topic-links .chip:hover,.aij-topic-link:hover{background:#31734a}
 @media(max-width:560px){.aij-topic-directory{padding:14px}.aij-topic-links{grid-template-columns:1fr}}
+
+
+/* Frases de apoyo: español, rōmaji y japonés sin sangrías ni saltos vacíos. */
+.aij-idioma-lista {
+  list-style:none!important;
+  margin:8px 0 14px!important;
+  padding:0!important;
+  width:100%;
+}
+.aij-idioma-lista > .aij-frase-compacta {
+  display:block;
+  list-style:none!important;
+  margin:0!important;
+  padding:8px 10px!important;
+  border-bottom:1px solid rgba(180,200,190,.22);
+  line-height:1.4!important;
+  min-width:0;
+}
+.aij-frase-campos {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:4px 12px;
+  align-items:baseline;
+  font-size:1rem;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.aij-frase-campos > div {min-width:0;margin:0!important;padding:0!important}
+.aij-frase-campos small {
+  display:block;
+  font-size:.78rem!important;
+  font-weight:600;
+  line-height:1.3;
+  opacity:.8;
+  margin:0 0 2px!important;
+}
+.aij-frase-campos > div > span {display:block;margin:0!important;line-height:1.4!important}
+.aij-frase-campos .aij-frase-jp,
+.aij-frase-campos .aij-frase-jp span {font-size:inherit!important;line-height:1.4!important}
+@media (max-width:640px) {
+  div:has(> .aij-idioma-lista) {padding-left:4px!important;padding-right:4px!important}
+  .aij-idioma-lista > .aij-frase-compacta {padding:7px 4px!important}
+  .aij-frase-campos {grid-template-columns:minmax(0,1fr);gap:2px;font-size:1rem}
+  .aij-frase-campos > div {display:grid;grid-template-columns:4.6rem minmax(0,1fr);gap:5px;align-items:baseline}
+  .aij-frase-campos small {margin:0!important}
+}

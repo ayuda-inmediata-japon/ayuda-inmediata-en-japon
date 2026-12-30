@@ -1650,7 +1650,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261231-salud-policia-servicios"></script>
+  <script src="app.js?v=20261231-retorno-directo"></script>
 
   <!-- Service Worker -->
   <script>
@@ -1792,7 +1792,7 @@ document.addEventListener('DOMContentLoaded', function () {
     ayuda.classList.toggle('aij-tarjetas-vista', esTarjetas);
     ayuda.classList.toggle('aij-guia-portada', id === 'buscador' && !registrar && accesosGuias.has(location.hash));
     if (esTarjetas || (id === 'buscador' && (registrar || location.hash === '#buscador'))) window.aijCerrarFichaTramites?.();
-    if (esTarjetas) {
+    if (esTarjetas || (id === 'buscador' && location.hash === '#buscador')) {
       resultado.classList.add('oculto');
       document.getElementById('resultadoContent').replaceChildren();
       document.getElementById('searchInput').value = '';

@@ -720,6 +720,21 @@ body:has(.aij-city[open]) .turismo-page>.back-btn,body:has(.aij-city[open]) .tur
 @media(max-width:420px){.aij-city-shell{padding:4px 1px}.aij-city-head img{width:36px;height:36px}.aij-city-head h2{font-size:29px}.aij-city-section>summary{font-size:16px;padding:9px 10px;min-height:43px}.aij-city-hero>img{aspect-ratio:16/7;max-height:220px}.aij-city-body{padding:11px}.aij-city-photo figcaption{font-size:12px}.aij-city-hero p{font-size:16px}}
 </style>
 <style id="turismo-reservas-posicion">.turismo-reservas-acceso{text-align:center;margin:0 auto 18px}body.modo-subtema .turismo-reservas-acceso{display:none!important}</style>
+<style id="aij-turismo-reservas-destacadas">
+/* Destacar solo las reservas de las fichas de ciudades. */
+.aij-city .aij-city-section[id$="-reservas"] > summary {
+  background:linear-gradient(110deg,#992b16,#b94312)!important;
+  color:#fff!important;
+  border:1px solid #ff8750!important;
+  border-radius:12px;
+  box-shadow:0 2px 9px #e451202b;
+}
+.aij-city .aij-city-section[id$="-reservas"] > summary::after {color:#fff3da!important}
+.aij-city .aij-city-section[id$="-reservas"] > summary:focus-visible,
+.turismo-reservas-acceso a:focus-visible {outline:3px solid #ffd3a4;outline-offset:2px}
+.turismo-reservas-acceso {width:100%;max-width:760px;box-sizing:border-box;margin:0 auto 18px!important}
+.turismo-reservas-acceso > a {display:flex!important;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-height:52px}
+</style>
 </head>
 <body id="top">
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->

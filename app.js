@@ -78,7 +78,6 @@ llegada: `
 
 </section>
 <div class="subtemas-box aij-pasos-llegada">
-<h3 class="aij-pasos-titulo">Pasos principales</h3>
 <details class="subtema-card">
 <summary><span class="aij-paso-num">1</span><span class="aij-paso-titulo">🛬 Arribo al aeropuerto</span></summary>
 
@@ -176,8 +175,6 @@ alt="Salida aeropuerto">
 
 </div>
 </details>
-<h3 class="aij-pasos-titulo aij-pasos-opcionales">Guías y servicios opcionales</h3>
-<p class="aij-pasos-nota">Desde aquí, consulta solo lo que necesites. El orden es orientativo.</p>
 <details class="subtema-card aij-paso-opcional">
 <summary><span class="aij-paso-num">6</span><span class="aij-paso-titulo">📌 Guía esencial para tu llegada a Japón</span></summary>
 <div class="subtema-content">

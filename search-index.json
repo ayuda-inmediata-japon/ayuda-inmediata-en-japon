@@ -1135,9 +1135,66 @@
     "text": "Kenrokuen, Kanazawa Kenrokuen, Kanazawa Fountain Kenrokuen Garden Kanazawa Japan.JPG · Jovandavid · CC BY-SA 3.0 · Fuente y foto ampliada . Sin recortes propios. Kenrokuen es un jardín histórico de Kanazawa. Recorre sus estanques, puentes y senderos; junto a él está el castillo de Kanazawa. Los paisajes cambian con las estaciones. Planifica una visita tranquila, consulta los horarios oficiales y respeta los caminos señalizados. Fuente oficial y más información ▶ Ver nuestro vídeo en YouTube · ← Videoteca Qué ver y cómo organizarte:"
   },
   {
-    "title": "Fukui",
+    "title": "Fukui: dinosaurios, Eihei-ji y costa de Tōjinbō",
     "url": "turismo.html#pref-fukui",
-    "text": "Fukui Antes de visitar: Atractiva por dinosaurios, costa y templos. Comprueba las conexiones entre estaciones y atracciones. Abre una ciudad o zona para ver sus lugares de interés. Katsuyama Qué ver y cómo organizarte: Empieza por museo de Dinosaurios de la Prefectura de Fukui. No hace falta recorrer todo en una sola jornada: selecciona los puntos cercanos y deja tiempo para disfrutar. Consejo práctico: Revisa el horario de entrada, días de cierre y normas de fotografía; algunos edificios tienen áreas donde no se permiten fotos. Museo de Dinosaurios de la Prefectura de Fukui 📍 Google Maps Guía oficial JNTO de Fukui Eiheiji Qué ver y cómo organizarte: Empieza por templo Eihei-ji y entorno forestal. No hace falta recorrer todo en una"
+    "category": "Turismo",
+    "terms": [
+      "Fukui",
+      "福井",
+      "福井県",
+      "Hokuriku"
+    ],
+    "text": "Guía de Katsuyama, Eiheiji y Sakai: transporte, visitas, gastronomía, precios y reservas."
+  },
+  {
+    "title": "Katsuyama: Museo de Dinosaurios y Sagichō",
+    "url": "turismo.html#ciudad-katsuyama",
+    "category": "Turismo",
+    "terms": [
+      "Katsuyama",
+      "福井",
+      "勝山",
+      "勝山市",
+      "Fukui Dinosaur Museum",
+      "恐竜博物館",
+      "Sagicho",
+      "恐竜",
+      "左義長"
+    ],
+    "text": "Acceso, entradas, festival y gastronomía de Katsuyama, Fukui."
+  },
+  {
+    "title": "Eiheiji: templo zen y cocina budista",
+    "url": "turismo.html#ciudad-eiheiji",
+    "category": "Turismo",
+    "terms": [
+      "Eiheiji",
+      "Eihei-ji",
+      "永平寺",
+      "永平寺町",
+      "zazen",
+      "禅",
+      "shojin ryori",
+      "Fukui"
+    ],
+    "text": "Templo, acceso, horarios, experiencias y tarifas de Eiheiji."
+  },
+  {
+    "title": "Sakai: Tōjinbō y castillo de Maruoka",
+    "url": "turismo.html#ciudad-sakai-fukui",
+    "category": "Turismo",
+    "terms": [
+      "Sakai",
+      "Sakai Fukui",
+      "坂井市",
+      "Tojinbo",
+      "東尋坊",
+      "Maruoka",
+      "丸岡城",
+      "Mikuni",
+      "三国"
+    ],
+    "text": "Acantilados, mariscos, transporte y avisos de obras en Maruoka."
   },
   {
     "title": "Nagano",
@@ -3041,240 +3098,240 @@
     "text": "Baños termales, artesanía, mariscos, transporte, tarifas y alojamiento."
   },
   {
-      "title": "🌐 Ayuda con el idioma",
-      "url": "ayuda-idioma.html",
-      "category": "Japonés práctico",
-      "terms": [
-        "traductor",
-        "traducción",
-        "no hablo japonés",
-        "frases para mostrar",
-        "español japonés",
-        "romaji"
-      ],
-      "text": "Frases en español, rōmaji y japonés por situación, con traductores y opción de mostrar el texto en grande."
-    },
-    {
-      "title": "🌐 Frases · Llegada a Japón",
-      "url": "ayuda-idioma.html#llegada",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Acabo de llegar a Japón y necesito ayuda para orientarme.",
-        "¿Dónde está migración?",
-        "¿Dónde está la cinta de equipaje de este vuelo?",
-        "Me siento mal.",
-        "Acabo de llegar a Japón",
-        "¿Dónde está la estación?",
-        "Quiero ir a este hotel",
-        "Quiero enviar esta maleta al hotel",
-        "日本に着いたばかりで、案内の助けが必要です。",
-        "入国審査はどこですか？",
-        "この便の荷物受取レーンはどこですか？",
-        "体調が悪いです。",
-        "日本に着いたばかりです",
-        "駅はどこですか？",
-        "このホテルに行きたいです",
-        "この荷物をホテルに送りたいです"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Salud en Japón",
-      "url": "ayuda-idioma.html#salud",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Disculpe, no hablo mucho japonés.",
-        "¿Puedo usar un traductor para explicarme?",
-        "Ayuda por favor",
-        "Me siento mal",
-        "Tengo fiebre",
-        "Me duele aquí",
-        "Necesito un doctor",
-        "すみません、日本語があまり話せません。",
-        "翻訳アプリを使って説明してもいいですか？",
-        "助けてください",
-        "具合が悪いです",
-        "熱があります",
-        "ここが痛いです",
-        "医者が必要です"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Emergencia en Japón",
-      "url": "ayuda-idioma.html#emergencia",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Ayuda por favor.",
-        "No hablo japonés.",
-        "Por favor, llame al 119.",
-        "助けてください。",
-        "日本語が話せません。",
-        "119番に電話してください。"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Policía en Japón",
-      "url": "ayuda-idioma.html#policia",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Disculpe, no hablo mucho japonés.",
-        "¿Puedo usar un traductor para explicarme?",
-        "Ayuda por favor",
-        "¿Dónde está la policía?",
-        "¿Dónde está el Koban?",
-        "すみません、日本語があまり話せません。",
-        "翻訳アプリを使って説明してもいいですか？",
-        "助けてください",
-        "警察はどこですか？",
-        "交番はどこですか？"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Transporte en Japón",
-      "url": "ayuda-idioma.html#transporte",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "¿Dónde está esta estación?",
-        "Quiero comprar un ticket",
-        "¿Este tren va a 〇〇?",
-        "Lléveme a este lugar",
-        "この駅はどこですか？",
-        "切符を買いたいです",
-        "この電車は〇〇に行きますか？",
-        "ここに行ってください"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Alojamiento en Japón",
-      "url": "ayuda-idioma.html#alojamiento",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Tengo una reserva",
-        "¿Dónde está mi habitación?",
-        "¿Puedo usar un traductor para explicarme?",
-        "Quiero hacer check-in",
-        "¿A qué hora es el check-out?",
-        "¿Pueden guardar mi equipaje?",
-        "予約があります",
-        "部屋はどこですか？",
-        "翻訳アプリを使って説明してもいいですか？",
-        "チェックインお願いします",
-        "チェックアウトは何時ですか？",
-        "荷物を預かってもらえますか？"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Dinero y pagos en Japón",
-      "url": "ayuda-idioma.html#dinero",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Quiero sacar dinero.",
-        "Quiero cambiar dinero.",
-        "¿Puedo usar un traductor para explicarme?",
-        "¿Dónde está el ATM?",
-        "¿Aceptan tarjeta?",
-        "Quiero depositar dinero.",
-        "お金を下ろしたいです。",
-        "両替したいです。",
-        "翻訳アプリを使って説明してもいいですか？",
-        "ATMはどこですか？",
-        "カードは使えますか？",
-        "お金を入金したいです。"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Vida diaria en Japón",
-      "url": "ayuda-idioma.html#vida-diaria",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "No hablo japonés.",
-        "¿Dónde está el baño?",
-        "¿Me puede ayudar?",
-        "Quiero comprar esto.",
-        "¿Aceptan tarjeta?",
-        "Gracias.",
-        "日本語が話せません。",
-        "トイレはどこですか？",
-        "手伝ってもらえますか？",
-        "これを買いたいです。",
-        "カードは使えますか？",
-        "ありがとうございます。"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Trámites y documentos en Japón",
-      "url": "ayuda-idioma.html#tramites",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Necesito hacer un trámite.",
-        "No hablo japonés.",
-        "¿Dónde debo ir?",
-        "Quiero registrar mi dirección.",
-        "Necesito este documento.",
-        "¿Dónde está la municipalidad?",
-        "手続きをしたいです。",
-        "日本語が話せません。",
-        "どこに行けばいいですか？",
-        "住所を登録したいです。",
-        "この書類が必要です。",
-        "役所はどこですか？"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Prueba y ayuda personalizada",
-      "url": "ayuda-idioma.html#ayuda-general",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "Necesito ayuda.",
-        "No hablo japonés.",
-        "¿Puede ayudarme?",
-        "Necesito ayuda con esto.",
-        "¿Puede acompañarme?",
-        "Necesito explicación.",
-        "助けてください。",
-        "日本語が話せません。",
-        "手伝ってもらえますか？",
-        "これについて助けてください。",
-        "一緒に来てもらえますか？",
-        "説明が必要です。"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    },
-    {
-      "title": "🌐 Frases · Farmacia",
-      "url": "ayuda-idioma.html#farmacia",
-      "category": "Ayuda con el idioma",
-      "terms": [
-        "frases japonés",
-        "¿Tienen medicina para el resfriado?",
-        "Quisiera consultar con un farmacéutico.",
-        "Tengo una receta médica.",
-        "Explíqueme cómo debo tomarlo.",
-        "También estoy tomando otros medicamentos.",
-        "風邪の薬はありますか。",
-        "薬剤師さんに相談したいです。",
-        "処方箋があります。",
-        "飲み方を教えてください。",
-        "ほかの薬も飲んでいます。"
-      ],
-      "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
-    }
+    "title": "🌐 Ayuda con el idioma",
+    "url": "ayuda-idioma.html",
+    "category": "Japonés práctico",
+    "terms": [
+      "traductor",
+      "traducción",
+      "no hablo japonés",
+      "frases para mostrar",
+      "español japonés",
+      "romaji"
+    ],
+    "text": "Frases en español, rōmaji y japonés por situación, con traductores y opción de mostrar el texto en grande."
+  },
+  {
+    "title": "🌐 Frases · Llegada a Japón",
+    "url": "ayuda-idioma.html#llegada",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Acabo de llegar a Japón y necesito ayuda para orientarme.",
+      "¿Dónde está migración?",
+      "¿Dónde está la cinta de equipaje de este vuelo?",
+      "Me siento mal.",
+      "Acabo de llegar a Japón",
+      "¿Dónde está la estación?",
+      "Quiero ir a este hotel",
+      "Quiero enviar esta maleta al hotel",
+      "日本に着いたばかりで、案内の助けが必要です。",
+      "入国審査はどこですか？",
+      "この便の荷物受取レーンはどこですか？",
+      "体調が悪いです。",
+      "日本に着いたばかりです",
+      "駅はどこですか？",
+      "このホテルに行きたいです",
+      "この荷物をホテルに送りたいです"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Salud en Japón",
+    "url": "ayuda-idioma.html#salud",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Disculpe, no hablo mucho japonés.",
+      "¿Puedo usar un traductor para explicarme?",
+      "Ayuda por favor",
+      "Me siento mal",
+      "Tengo fiebre",
+      "Me duele aquí",
+      "Necesito un doctor",
+      "すみません、日本語があまり話せません。",
+      "翻訳アプリを使って説明してもいいですか？",
+      "助けてください",
+      "具合が悪いです",
+      "熱があります",
+      "ここが痛いです",
+      "医者が必要です"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Emergencia en Japón",
+    "url": "ayuda-idioma.html#emergencia",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Ayuda por favor.",
+      "No hablo japonés.",
+      "Por favor, llame al 119.",
+      "助けてください。",
+      "日本語が話せません。",
+      "119番に電話してください。"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Policía en Japón",
+    "url": "ayuda-idioma.html#policia",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Disculpe, no hablo mucho japonés.",
+      "¿Puedo usar un traductor para explicarme?",
+      "Ayuda por favor",
+      "¿Dónde está la policía?",
+      "¿Dónde está el Koban?",
+      "すみません、日本語があまり話せません。",
+      "翻訳アプリを使って説明してもいいですか？",
+      "助けてください",
+      "警察はどこですか？",
+      "交番はどこですか？"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Transporte en Japón",
+    "url": "ayuda-idioma.html#transporte",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "¿Dónde está esta estación?",
+      "Quiero comprar un ticket",
+      "¿Este tren va a 〇〇?",
+      "Lléveme a este lugar",
+      "この駅はどこですか？",
+      "切符を買いたいです",
+      "この電車は〇〇に行きますか？",
+      "ここに行ってください"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Alojamiento en Japón",
+    "url": "ayuda-idioma.html#alojamiento",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Tengo una reserva",
+      "¿Dónde está mi habitación?",
+      "¿Puedo usar un traductor para explicarme?",
+      "Quiero hacer check-in",
+      "¿A qué hora es el check-out?",
+      "¿Pueden guardar mi equipaje?",
+      "予約があります",
+      "部屋はどこですか？",
+      "翻訳アプリを使って説明してもいいですか？",
+      "チェックインお願いします",
+      "チェックアウトは何時ですか？",
+      "荷物を預かってもらえますか？"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Dinero y pagos en Japón",
+    "url": "ayuda-idioma.html#dinero",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Quiero sacar dinero.",
+      "Quiero cambiar dinero.",
+      "¿Puedo usar un traductor para explicarme?",
+      "¿Dónde está el ATM?",
+      "¿Aceptan tarjeta?",
+      "Quiero depositar dinero.",
+      "お金を下ろしたいです。",
+      "両替したいです。",
+      "翻訳アプリを使って説明してもいいですか？",
+      "ATMはどこですか？",
+      "カードは使えますか？",
+      "お金を入金したいです。"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Vida diaria en Japón",
+    "url": "ayuda-idioma.html#vida-diaria",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "No hablo japonés.",
+      "¿Dónde está el baño?",
+      "¿Me puede ayudar?",
+      "Quiero comprar esto.",
+      "¿Aceptan tarjeta?",
+      "Gracias.",
+      "日本語が話せません。",
+      "トイレはどこですか？",
+      "手伝ってもらえますか？",
+      "これを買いたいです。",
+      "カードは使えますか？",
+      "ありがとうございます。"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Trámites y documentos en Japón",
+    "url": "ayuda-idioma.html#tramites",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Necesito hacer un trámite.",
+      "No hablo japonés.",
+      "¿Dónde debo ir?",
+      "Quiero registrar mi dirección.",
+      "Necesito este documento.",
+      "¿Dónde está la municipalidad?",
+      "手続きをしたいです。",
+      "日本語が話せません。",
+      "どこに行けばいいですか？",
+      "住所を登録したいです。",
+      "この書類が必要です。",
+      "役所はどこですか？"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Prueba y ayuda personalizada",
+    "url": "ayuda-idioma.html#ayuda-general",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "Necesito ayuda.",
+      "No hablo japonés.",
+      "¿Puede ayudarme?",
+      "Necesito ayuda con esto.",
+      "¿Puede acompañarme?",
+      "Necesito explicación.",
+      "助けてください。",
+      "日本語が話せません。",
+      "手伝ってもらえますか？",
+      "これについて助けてください。",
+      "一緒に来てもらえますか？",
+      "説明が必要です。"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  },
+  {
+    "title": "🌐 Frases · Farmacia",
+    "url": "ayuda-idioma.html#farmacia",
+    "category": "Ayuda con el idioma",
+    "terms": [
+      "frases japonés",
+      "¿Tienen medicina para el resfriado?",
+      "Quisiera consultar con un farmacéutico.",
+      "Tengo una receta médica.",
+      "Explíqueme cómo debo tomarlo.",
+      "También estoy tomando otros medicamentos.",
+      "風邪の薬はありますか。",
+      "薬剤師さんに相談したいです。",
+      "処方箋があります。",
+      "飲み方を教えてください。",
+      "ほかの薬も飲んでいます。"
+    ],
+    "text": "Frases para mostrar en japonés, con rōmaji y traducción al español."
+  }
 ]

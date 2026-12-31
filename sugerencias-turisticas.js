@@ -104,7 +104,7 @@
           results.append(place(p,s,true));count++;
         }
       }
-      status.textContent=count?count+' lugares encontrados.':'No hay coincidencias. Prueba otro nombre.';
+      status.textContent=count?(count===1?'1 lugar encontrado.':count+' lugares encontrados.'):'No hay coincidencias. Prueba otro nombre.';
     });
   }
   root.addEventListener('toggle',()=>{if(root.open)init();});

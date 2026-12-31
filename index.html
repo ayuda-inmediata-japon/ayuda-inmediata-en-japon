@@ -1212,7 +1212,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <a class="aij-tarjeta-principal" href="planifica.html"><span class="aij-tarjeta-icono" aria-hidden="true">🧳</span><span class="aij-tarjeta-texto"><strong>Planifica tu viaje</strong><small>Visa, presupuesto y requisitos</small></span></a>
   <a id="aij-llegada-destacada" class="aij-tarjeta-principal " href="#ayuda-llegada"><span class="aij-tarjeta-icono" aria-hidden="true">✈️</span><span class="aij-tarjeta-texto"><strong>Llegada a Japón</strong><small>Aeropuerto, aduana y dinero</small></span></a>
   <a class="aij-tarjeta-principal " href="#transporte-y-alojamiento"><span class="aij-tarjeta-icono" aria-hidden="true">🚆</span><span class="aij-tarjeta-texto"><strong>Transporte y alojamiento</strong><small>Bus, tren, taxi y hoteles</small></span></a>
-  <a class="aij-tarjeta-principal " href="#turismo-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🗾</span><span class="aij-tarjeta-texto"><strong>Turismo</strong><small>Destinos, reservas y rutas</small></span></a>
+  <a class="aij-tarjeta-principal " href="turismo.html"><span class="aij-tarjeta-icono" aria-hidden="true">🗾</span><span class="aij-tarjeta-texto"><strong>Turismo</strong><small>Destinos, reservas y rutas</small></span></a>
   <a id="aij-abrir-tarjetas" class="aij-tarjeta-principal " href="#vida-diaria-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🏠</span><span class="aij-tarjeta-texto"><strong>Vida diaria</strong><small>Trámites, vivienda y trabajo</small></span></a>
   <a class="aij-tarjeta-principal emergency" href="#ayuda-emergencias"><span class="aij-tarjeta-icono" aria-hidden="true">🚨</span><span class="aij-tarjeta-texto"><strong>Emergencias</strong><small>Hospital, ambulancia y policía</small></span></a>
 </nav>
@@ -1346,7 +1346,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
    <a href="turismo.html#tur-destinations"><strong>📍 Destinos por región</strong><small>Prefecturas, ciudades, cultura y comida</small></a>
    <a href="reservas.html"><strong>🎟️ Reservas y precios</strong><small>Entradas, excursiones y alojamientos</small></a>
    <a href="turismo.html"><strong>🗺️ Rutas e itinerarios</strong><small>Consulta las rutas de cada ciudad</small></a>
-   <a href="planifica.html"><strong>🧭 Planificar el viaje</strong><small>Antes de salir y durante el recorrido</small></a>
   </nav>
   <nav class="aij-guia-retornos"><a href="#inicio">← Portada</a></nav>
  </section>
@@ -2112,7 +2111,11 @@ document.addEventListener('DOMContentLoaded', function () {
       location.replace('japones.html#jpn-entrada');
       return;
     }
-    const agrupadas = {'transporte-y-alojamiento':'pantallaMovilidad','turismo-en-japon':'pantallaTurismoGuia'};
+    if (id === 'turismo-en-japon' || id === 'pantallaTurismoGuia') {
+      location.replace('turismo.html');
+      return;
+    }
+    const agrupadas = {'transporte-y-alojamiento':'pantallaMovilidad'};
     if (agrupadas[id]) { mostrar(agrupadas[id], false); return; }
     if (id === 'tarjetas-de-ayuda' || id === 'vida-diaria-en-japon') {
       if (id === 'tarjetas-de-ayuda') history.replaceState(history.state, '', '#vida-diaria-en-japon');

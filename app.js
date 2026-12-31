@@ -82,12 +82,9 @@ llegada: `
 <summary><span class="aij-paso-titulo">📌 Guía esencial para tu llegada a Japón</span></summary>
 <div class="subtema-content">
 <Img src="Img/llegada12.webp" alt="Llegada a Japón">
-</div>
-</details>
-<details class="subtema-card">
-<summary><span class="aij-paso-titulo">📌 Guía visual rápida del proceso de llegada</span></summary>
-<div class="subtema-content">
+
 <p><a href="#lamina-llegada">Ver la lámina general al inicio</a></p>
+
 </div>
 </details>
 <details class="subtema-card">
@@ -149,46 +146,8 @@ alt="Equipaje Japón">
 
 </div>
 </details>
-<details class="subtema-card">
-<summary><span class="aij-paso-num">4</span><span class="aij-paso-titulo">🧾 Aduana</span></summary>
-
-<div class="subtema-content">
-
-<Img src="Img/llegada5.webp"
-style="width:100%;display:block;margin:0 auto;border-radius:18px;"
-alt="Aduana Japón">
-
-<p><strong>Qué hacer:</strong></p>
-
-<ol>
-<li>Después de recoger tus maletas dirígete a aduana.</li>
-<li>Sigue la fila que corresponda.</li>
-<li>Entrega o muestra lo que te soliciten con calma.</li>
-</ol>
-
-<div class="aij-llegada-detalle"><p>Consulta la pantalla para localizar la cinta de tu vuelo. Si falta una maleta, acude al mostrador de equipajes de la aerolínea antes de salir. Después sigue la señal de Aduana / 税関 y declara lo que corresponda; la inspección puede ser necesaria aunque hayas usado el código digital.</p><p class="aij-guia-fuentes"><a href="https://www.customs.go.jp/english/summary/passenger.htm" target="_blank" rel="noopener noreferrer">Guía oficial de aduanas ↗</a> · <a href="#ayuda-enviar-maletas">Enviar equipaje al hotel</a></p></div>
-</div>
-</details>
-<details class="subtema-card">
-<summary><span class="aij-paso-num">5</span><span class="aij-paso-titulo">🚪 Salida del aeropuerto</span></summary>
-<div class="subtema-content">
-
-<Img src="Img/llegada7.webp"
-style="width:100%;display:block;margin:0 auto;border-radius:18px;"
-alt="Salida aeropuerto">
-
-<p><strong>Qué hacer:</strong></p>
-
-<ol>
-<li>Al salir encontrarás trenes, buses, taxis y servicios.</li>
-<li>Antes de moverte resuelve internet y algo de efectivo.</li>
-<li>Ten lista la dirección de tu hotel en japonés.</li>
-</ol>
-
-</div>
-</details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">6</span><span class="aij-paso-titulo">🛒 Cómo usar carritos para equipaje</span></summary>
+<summary><span class="aij-paso-num">4</span><span class="aij-paso-titulo">🛒 Cómo usar carritos para equipaje</span></summary>
 
 <div class="subtema-content">
 
@@ -206,10 +165,25 @@ alt="Carritos equipaje">
 
 </div>
 </details>
-<details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">7</span><span class="aij-paso-titulo">📋 Revisión y documentos de Aduana</span></summary>
+<details class="subtema-card">
+<summary><span class="aij-paso-num">5</span><span class="aij-paso-titulo">🧾 Aduana</span></summary>
 
 <div class="subtema-content">
+
+<Img src="Img/llegada5.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="Aduana Japón">
+
+<p><strong>Qué hacer:</strong></p>
+
+<ol>
+<li>Después de recoger tus maletas dirígete a aduana.</li>
+<li>Sigue la fila que corresponda.</li>
+<li>Entrega o muestra lo que te soliciten con calma.</li>
+</ol>
+
+<div class="aij-llegada-detalle"><p>Consulta la pantalla para localizar la cinta de tu vuelo. Si falta una maleta, acude al mostrador de equipajes de la aerolínea antes de salir. Después sigue la señal de Aduana / 税関 y declara lo que corresponda; la inspección puede ser necesaria aunque hayas usado el código digital.</p><p class="aij-guia-fuentes"><a href="https://www.customs.go.jp/english/summary/passenger.htm" target="_blank" rel="noopener noreferrer">Guía oficial de aduanas ↗</a> · <a href="#ayuda-enviar-maletas">Enviar equipaje al hotel</a></p></div>
+<details class="aij-llegada-documentos"><summary>Revisión y documentos de Aduana</summary>
 
 <Img src="Img/llegada6.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
@@ -224,10 +198,29 @@ alt="Documentos Aduana">
 <li>Utiliza un traductor si no entiendes japonés.</li>
 </ol>
 
+</details>
+</div>
+</details>
+<details class="subtema-card">
+<summary><span class="aij-paso-num">6</span><span class="aij-paso-titulo">🚪 Salida del aeropuerto</span></summary>
+<div class="subtema-content">
+
+<Img src="Img/llegada7.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="Salida aeropuerto">
+
+<p><strong>Qué hacer:</strong></p>
+
+<ol>
+<li>Al salir encontrarás trenes, buses, taxis y servicios.</li>
+<li>Antes de moverte resuelve internet y algo de efectivo.</li>
+<li>Ten lista la dirección de tu hotel en japonés.</li>
+</ol>
+
 </div>
 </details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">8</span><span class="aij-paso-titulo">💱 Cambiar dinero o retirar efectivo</span></summary>
+<summary><span class="aij-paso-num">7</span><span class="aij-paso-titulo">💱 Cambiar dinero o retirar efectivo</span></summary>
 
 <div class="subtema-content">
 
@@ -248,7 +241,7 @@ alt="Cambio dinero">
 </div>
 </details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">9</span><span class="aij-paso-titulo">📶 Comprar chip / SIM / eSIM</span></summary>
+<summary><span class="aij-paso-num">8</span><span class="aij-paso-titulo">📶 Comprar chip / SIM / eSIM</span></summary>
 
 <div class="subtema-content">
 
@@ -269,7 +262,7 @@ alt="SIM Japón">
 </div>
 </details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">10</span><span class="aij-paso-titulo">📦 Enviar equipaje (Kuroneko / Takkyubin)</span></summary>
+<summary><span class="aij-paso-num">9</span><span class="aij-paso-titulo">📦 Enviar equipaje (Kuroneko / Takkyubin)</span></summary>
 
 <div class="subtema-content"><details id="art-maletas" class="aij-video-art"><summary>Enviar maletas (takkyūbin)</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Enviar maletas (takkyūbin)</h3>
 <p>Puedes enviar maletas entre ciudades con Yamato Transport (Kuroneko TA-Q-BIN), por ejemplo de Tokio a Osaka. Si el hotel no recibe equipaje en recepción, elige una de estas alternativas antes de despachar.</p>
@@ -300,7 +293,7 @@ alt="Enviar equipaje">
 </div>
 </details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">11</span><span class="aij-paso-titulo">🚆 Trenes y metro desde el aeropuerto</span></summary>
+<summary><span class="aij-paso-num">10</span><span class="aij-paso-titulo">🚆 Trenes y metro desde el aeropuerto</span></summary>
 <div class="subtema-content">
 <img loading="lazy" decoding="async" src="Img/tren.webp" alt="Trenes y metro en Japón" style="width:100%;max-width:600px;height:auto;border-radius:12px;">
 <p>Comprueba la estación de destino, la línea, el sentido y el andén. Algunos servicios requieren un billete o suplemento aparte de la tarjeta IC.</p>
@@ -308,7 +301,7 @@ alt="Enviar equipaje">
 <p><a href="#ayuda-trenes">Ver guía de trenes y metro</a></p>
 </div></details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">12</span><span class="aij-paso-titulo">🚕 Taxi o transporte al hotel</span></summary>
+<summary><span class="aij-paso-num">11</span><span class="aij-paso-titulo">🚕 Taxi o transporte al hotel</span></summary>
 
 <div class="subtema-content">
 
@@ -329,7 +322,7 @@ alt="Taxi Japón">
 </div>
 </details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">13</span><span class="aij-paso-titulo">🏨 Cómo llegar a mi hotel</span></summary>
+<summary><span class="aij-paso-num">12</span><span class="aij-paso-titulo">🏨 Cómo llegar a mi hotel</span></summary>
 
 <div class="subtema-content">
 
@@ -348,7 +341,7 @@ alt="Hotel Japón">
 </div>
 </details>
 <details class="subtema-card aij-paso-opcional">
-<summary><span class="aij-paso-num">14</span><span class="aij-paso-titulo">🏨 Check-in, Check-out y normas del hotel</span></summary>
+<summary><span class="aij-paso-num">13</span><span class="aij-paso-titulo">🏨 Check-in, Check-out y normas del hotel</span></summary>
 
 <div class="subtema-content">
 
@@ -368,6 +361,7 @@ alt="Normas Hotel">
 <div class="aij-llegada-refuerzo"><p>Ten a mano la reserva, comprueba los horarios y avisa si llegarás tarde. Confirma con el alojamiento qué documento de identificación solicita.</p><p><a href="#ayuda-hoteles">Ver guía de hoteles y alojamientos</a></p></div>
 </div>
 </details>
+
 </div>
 
 <div style="max-width:900px; margin: 0 auto; padding: 0 15px;">

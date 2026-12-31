@@ -179,3 +179,47 @@
     clip:rect(0,0,0,0)!important;white-space:nowrap!important;
   }
 }
+
+/* Llegada: un único índice compacto. Las imágenes y ayudas se muestran al abrir cada tema. */
+@media screen {
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box {
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;align-items:stretch!important;margin:14px 0!important;
+  }
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box:not(:has(> details[open])) {
+    grid-auto-rows:1fr!important;
+  }
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card {
+    box-sizing:border-box!important;min-width:0!important;margin:0!important;
+    background:#152a25!important;color:#f2fbf6!important;border:1px solid #82ae9c!important;
+    border-radius:12px!important;box-shadow:none!important;overflow:hidden!important;align-self:stretch!important;
+  }
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card[open] {
+    grid-column:1/-1!important;
+  }
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card > summary {
+    position:relative!important;display:flex!important;align-items:center!important;gap:7px!important;
+    justify-content:flex-start!important;box-sizing:border-box!important;min-height:60px!important;
+    height:100%!important;padding:8px 9px!important;margin:0!important;
+    color:#f2fbf6!important;-webkit-text-fill-color:#f2fbf6!important;background:#152a25!important;
+    font-size:clamp(14px,2.1vw,16px)!important;font-weight:750!important;line-height:1.25!important;
+    text-align:left!important;list-style:none!important;overflow-wrap:anywhere!important;cursor:pointer;
+  }
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card[open] > summary {height:auto!important}
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card > summary::-webkit-details-marker {display:none}
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card > summary::after {
+    position:static!important;transform:none!important;margin-left:auto!important;flex:none!important;
+    font-size:13px!important;color:#b4e3cd!important;content:"⌄"!important;
+  }
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card[open] > summary::after {content:"⌃"!important}
+  html body #resultadoContent:has(#llegada-japon) .subtemas-box > details.subtema-card > summary:focus-visible {
+    outline:3px solid #e6bd63!important;outline-offset:-3px!important;
+  }
+  .aij-llegada-refuerzo {margin:10px 0;padding:8px 12px;border-left:3px solid #82ae9c;line-height:1.5}
+  @media(min-width:850px) {
+    html body #resultadoContent:has(#llegada-japon) .subtemas-box {grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  }
+  @media(max-width:300px) {
+    html body #resultadoContent:has(#llegada-japon) .subtemas-box {grid-template-columns:1fr!important}
+  }
+}

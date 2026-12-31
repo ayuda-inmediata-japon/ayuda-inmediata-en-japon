@@ -1,7 +1,7 @@
 /* Índices compactos: no modifica textos, destinos ni contenido de lectura. */
 (() => {
   'use strict';
-  const menuSelector = 'details.jpn-indice-panel,details.turismo-tarjeta,details.aij-noticias-tema,details.aij-llegada-tarjeta,details.aij-cortina-ficha,nav > details';
+  const menuSelector = 'details.jpn-indice-panel,details.turismo-tarjeta,details.planifica-tarjeta,details.category,details.provider,details.video-entry,section > details,details.aij-noticias-tema,details.aij-llegada-tarjeta,details.aij-cortina-ficha,nav > details';
   const linkGroups = '#aij-accesos-portada,.jpn-accesos-principales,.turismo-atajos-portada,.cards-wrap,.index';
   const iconFor = text => {
     const t=text.toLocaleLowerCase('es');
@@ -21,7 +21,7 @@
   }
   function menus() {
     const candidates=Array.from(document.querySelectorAll(menuSelector)).filter(d=>{
-      if(d.closest('[data-aij-no-compactar],.aij-cortina-oculta') || d.id==='clima-en-japon')return false;
+      if(d.closest('[data-aij-no-compactar]') || d.id==='clima-en-japon')return false;
       return !!d.querySelector(':scope > summary');
     });
     const set=new Set(candidates);

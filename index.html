@@ -1203,6 +1203,50 @@ details.subtema-card, #resultado, #resultadoContent > section,
 }
 @media print {#aij-return-search{display:none!important}}
 </style>
+
+<style id="aij-clima-vista-enfocada">
+/* Al abrir Clima, mostrar solo su panel y el regreso flotante, incluso sin la cortina JS. */
+@media screen {
+  html body:has(#clima-en-japon[open]) {margin:0!important;padding:0!important}
+  html body:has(#clima-en-japon[open]) > :not(#inicio):not(#aij-return-search):not(.aij-regreso-espacio):not(script):not(style):not(link) {
+    display:none!important;
+  }
+  html body:has(#clima-en-japon[open]) #inicio.hero {
+    display:block!important;position:relative!important;min-height:0!important;height:auto!important;
+    padding:12px!important;margin:0!important;background:#f7f4ed!important;
+    border:0!important;overflow:visible!important;
+  }
+  html body:has(#clima-en-japon[open]) #inicio.hero > :not(.hero-content),
+  html body:has(#clima-en-japon[open]) #inicio.hero .hero-content > :not(#clima-en-japon) {
+    display:none!important;
+  }
+  html body:has(#clima-en-japon[open]) #inicio.hero .hero-content {
+    display:block!important;box-sizing:border-box!important;width:min(100%,740px)!important;
+    max-width:100%!important;margin:0 auto!important;padding:0!important;
+  }
+  html body:has(#clima-en-japon[open]) #inicio.hero .hero-content > #clima-en-japon {
+    display:block!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;
+    margin:0!important;padding:0!important;border:0!important;background:transparent!important;overflow:visible!important;
+  }
+  html body:has(#clima-en-japon[open]) #clima-en-japon > summary {
+    display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;
+    min-height:54px!important;box-sizing:border-box!important;padding:10px 12px!important;margin:0!important;
+    background:#152a25!important;border:1px solid #82ae9c!important;border-radius:12px!important;
+    color:#f2fbf6!important;-webkit-text-fill-color:#f2fbf6!important;cursor:pointer!important;
+  }
+  html body:has(#clima-en-japon[open]) #clima-en-japon > summary small {display:none!important}
+  html body:has(#clima-en-japon[open]) #aij-clima-portada {display:block!important;max-width:100%!important;width:100%!important}
+  html body:has(#clima-en-japon[open]) #aij-clima-volver {
+    display:flex!important;align-items:center!important;min-height:44px!important;margin:8px 0!important;
+    padding:8px 12px!important;background:#fff!important;color:#16362d!important;border:1px solid #437667!important;
+    border-radius:10px!important;font:700 15px/1.25 system-ui,sans-serif!important;
+  }
+  html body:has(#clima-en-japon[open]) #aij-weather {
+    display:block!important;box-sizing:border-box!important;width:100%!important;max-width:100%!important;
+    margin:8px 0!important;color:#f2fbf6!important;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -2434,6 +2478,37 @@ document.addEventListener('submit',event=>{
       input.focus({preventScroll:true});
     }));
   });
+})();
+</script>
+
+<script>
+/* Respaldo de navegación del panel de clima si la portada aún está cargando. */
+(() => {
+  const panel=document.getElementById('clima-en-japon'), back=document.getElementById('aij-clima-volver'), home=document.getElementById('inicio');
+  if(!panel||!back||!home)return;
+  const weatherHash=()=>location.hash==='#clima-en-japon'||location.hash==='#aij-weather';
+  function sync(){
+    if(weatherHash()){
+      if(home.style.display==='none' && typeof window.aijMostrarPantalla==='function')window.aijMostrarPantalla('inicio',false);
+      panel.open=true;
+    } else if(panel.open) panel.open=false;
+  }
+  panel.addEventListener('toggle',()=>{
+    if(panel.open&&!weatherHash()){
+      history.pushState({aijCurtainEntry:'clima-en-japon'},'','#clima-en-japon');
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    }
+  });
+  back.addEventListener('click',event=>{
+    event.preventDefault();event.stopImmediatePropagation();
+    panel.open=false;panel.classList.remove('aij-active-curtain');home.classList.remove('aij-index-view');
+    if(weatherHash())history.replaceState(null,'',location.pathname+location.search+'#inicio');
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+    window.scrollTo({top:0,behavior:'auto'});
+  },true);
+  window.addEventListener('hashchange',sync);
+  window.addEventListener('popstate',sync);
+  sync();
 })();
 </script>
 </body>

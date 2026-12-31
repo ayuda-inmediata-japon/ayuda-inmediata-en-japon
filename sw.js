@@ -1,4 +1,4 @@
-const CACHE_NAME = "ayuda-japon-v134";
+const CACHE_NAME = "ayuda-japon-v135";
 
 const CORE_FILES = [
   "./",

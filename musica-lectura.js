@@ -22,7 +22,7 @@
   }
   label('♫ Activar música', false);
   control.append(button, hint);
-  anchor.after(control);
+  (document.querySelector('#inicio #aij-videoteca-portada') || anchor).after(control);
   const css = document.createElement('style');
   css.textContent = '.aij-music-control{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .55rem;margin:.25rem 0 .55rem}.aij-music-control button{font:inherit;font-size:.88rem;font-weight:650;min-height:36px;padding:.28em .8em;background:#f7f4ed;color:#143d33;border:1px solid #548877;border-radius:999px;cursor:pointer}.aij-music-control button:focus-visible{outline:3px solid #429e84;outline-offset:2px}.aij-music-status{font-size:.8rem}#inicio .aij-music-control{justify-content:center;margin:0 auto;max-width:98%}#inicio .aij-music-status{color:#18332e}';
   document.head.append(css);

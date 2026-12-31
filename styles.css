@@ -329,7 +329,7 @@ input, textarea, select{
   color: var(--text);
 }
 
-.resultado-content a{ color: #8df8ff; }
+.resultado-content a{ color: #ffffff; }
 
 .oculto{ display:none; }
 
@@ -1072,8 +1072,7 @@ a[href="ingles.html"] {
 /* === BOTONES ESTÁNDAR GLOBAL (NO TOCAR) === */
 .btn-base {
   flex: 1;
-  background: #ddd;
-  color: #2a6edb;
+  background:#20384a;color:#ffffff;
   padding: 8px 0;
   font-size: 14px;
   border: none;

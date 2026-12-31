@@ -37,3 +37,123 @@
   .jpn-accesos-principales.aij-compact-links{grid-auto-rows:auto!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
   .jpn-accesos-principales > #practica-interactiva{height:auto!important}
 }
+
+/* Diseño común de los índices: el mismo verde suave y texto claro de Aprende japonés.
+   Las notas, alertas y contenidos abiertos conservan su formato propio. */
+@media screen {
+  html body {
+    --aij-card-bg:#152a25;
+    --aij-card-border:#82ae9c;
+    --aij-card-text:#f2fbf6;
+    --aij-card-hover:#203c33;
+  }
+  html body :is(.aij-menu-grid,.planifica-accesos):not(.aij-cortina-rama) {
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;
+    align-items:stretch!important;
+  }
+  html body:not(.modo-subtema) .planifica-accesos {
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;
+    align-items:stretch!important;
+  }
+  html body .aij-menu-grid:not(.aij-cortina-rama):not(:has(> details[open])),
+  html body:not(.modo-subtema) .planifica-accesos:not(:has(> details[open])),
+  html body .aij-compact-links:not(.aij-cortina-rama) {
+    grid-auto-rows:1fr!important;
+  }
+  html body .jpn-accesos-principales.aij-compact-links{grid-auto-rows:auto!important}
+  html body :is(.aij-menu-tile,.planifica-accesos > details.planifica-tarjeta,
+    .turismo-accesos > details.turismo-tarjeta,.aij-llegada-tarjeta,
+    .aij-noticias-tarjetas > details.aij-noticias-tema) {
+    box-sizing:border-box!important;
+    min-width:0!important;
+    margin:0!important;
+    background:var(--aij-card-bg)!important;
+    border:1px solid var(--aij-card-border)!important;
+    border-radius:12px!important;
+    color:var(--aij-card-text)!important;
+    box-shadow:none!important;
+    overflow:hidden!important;
+    align-self:stretch!important;
+  }
+  html body :is(.aij-menu-tile,.planifica-accesos > details.planifica-tarjeta,
+    .turismo-accesos > details.turismo-tarjeta,.aij-llegada-tarjeta,
+    .aij-noticias-tarjetas > details.aij-noticias-tema) > summary {
+    position:relative!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    gap:7px!important;
+    box-sizing:border-box!important;
+    min-height:60px!important;
+    height:100%!important;
+    padding:8px 9px!important;
+    margin:0!important;
+    font-size:clamp(14px,2.1vw,16px)!important;
+    line-height:1.25!important;
+    font-weight:750!important;
+    text-align:left!important;
+    color:var(--aij-card-text)!important;
+    -webkit-text-fill-color:var(--aij-card-text)!important;
+    background:var(--aij-card-bg)!important;
+    list-style:none!important;
+    overflow-wrap:anywhere!important;
+  }
+  html body :is(.aij-menu-tile,.planifica-accesos > details.planifica-tarjeta,
+    .turismo-accesos > details.turismo-tarjeta,.aij-llegada-tarjeta,
+    .aij-noticias-tarjetas > details.aij-noticias-tema)[open] > summary {
+    height:auto!important;
+  }
+  html body :is(.aij-menu-tile,.planifica-accesos > details.planifica-tarjeta,
+    .turismo-accesos > details.turismo-tarjeta,.aij-llegada-tarjeta,
+    .aij-noticias-tarjetas > details.aij-noticias-tema) > summary::after {
+    position:static!important;transform:none!important;top:auto!important;right:auto!important;
+    margin-left:auto!important;flex:none!important;font-size:13px!important;
+    color:#b4e3cd!important;content:"⌄"!important;
+  }
+  html body :is(.aij-menu-tile,.planifica-accesos > details.planifica-tarjeta,
+    .turismo-accesos > details.turismo-tarjeta,.aij-llegada-tarjeta,
+    .aij-noticias-tarjetas > details.aij-noticias-tema)[open] > summary::after {content:"⌃"!important}
+  html body :is(.aij-compact-link,.planifica-accesos > a,
+    .turismo-atajos-portada > a,.aij-conexiones-grid > a.aij-conexion,
+    #inicio.hero #aij-accesos-portada > a.aij-tarjeta-principal) {
+    background:var(--aij-card-bg)!important;
+    border:1px solid var(--aij-card-border)!important;
+    border-radius:12px!important;
+    color:var(--aij-card-text)!important;
+    -webkit-text-fill-color:var(--aij-card-text)!important;
+    box-shadow:none!important;
+  }
+  html body :is(.aij-compact-link,#inicio.hero #aij-accesos-portada > a.aij-tarjeta-principal)
+    :is(strong,.card-title,.aij-tarjeta-texto,.jpn-practica-titulo) {
+    color:var(--aij-card-text)!important;
+    -webkit-text-fill-color:var(--aij-card-text)!important;
+    font-size:clamp(14px,2.1vw,16px)!important;
+    line-height:1.25!important;
+  }
+  html body :is(.aij-compact-link,#inicio.hero #aij-accesos-portada > a.aij-tarjeta-principal):hover,
+  html body :is(.aij-menu-tile,.planifica-accesos > details.planifica-tarjeta) > summary:hover {
+    background:var(--aij-card-hover)!important;
+  }
+  html body #inicio.hero #aij-accesos-portada > a.aij-tarjeta-principal {
+    box-sizing:border-box!important;min-width:0!important;min-height:60px!important;
+    padding:8px 10px!important;gap:8px!important;align-items:center!important;
+  }
+  html body #inicio.hero #aij-accesos-portada > a.aij-tarjeta-principal .aij-tarjeta-icono {
+    font-size:20px!important;line-height:1.1!important;width:auto!important;height:auto!important;
+  }
+  html body:has(.planifica-accesos) .section-title{color:#f2fbf6!important;font-size:clamp(19px,4vw,24px)!important}
+  @media(min-width:850px){
+    html body .aij-menu-grid:not(.aij-cortina-rama),
+    html body:not(.modo-subtema) .planifica-accesos,
+    html body .aij-compact-links:not(.aij-cortina-rama){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+    html body .jpn-accesos-principales.aij-compact-links{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  }
+  @media(max-width:300px){
+    html body .aij-menu-grid:not(.aij-cortina-rama),
+    html body:not(.modo-subtema) .planifica-accesos,
+    html body .aij-compact-links:not(.aij-cortina-rama){grid-template-columns:1fr!important}
+  }
+}

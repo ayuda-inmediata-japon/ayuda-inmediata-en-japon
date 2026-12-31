@@ -1238,49 +1238,26 @@ Saber a quién llamar puede ayudarte a actuar rápido y correctamente.
 <p><strong>🟢 Presiona una situación para ver qué hacer:</strong></p>
 
 <section class="aij-ampliacion"><h3>🚨 Ayuda urgente: elige la situación</h3>
-<details class="subtema-card aij-practica-ampliada"><summary>🚑 Hospital y ambulancia · 119</summary><div class="subtema-content"><p>Ante una urgencia médica grave, llama al 119 y di tu ubicación, qué ocurre y un teléfono de contacto. No esperes a completar un formulario. Si no puedes comunicarte, pide a alguien cercano que llame. Para atención no urgente, consulta la guía de hospitales y clínicas.</p><p><strong>救急車を呼んでください</strong> · Kyūkyūsha o yonde kudasai · Por favor, llame a una ambulancia.</p><p class="aij-guia-fuentes"><a href="#ayuda-hospital">Hospitales y atención médica</a> · <a href="https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_spanish.pdf" target="_blank" rel="noopener noreferrer">Guía oficial de ambulancias en español ↗</a></p></div></details>
-<details class="subtema-card aij-practica-ampliada"><summary>🔥 Incendio o rescate · 119</summary><div class="subtema-content"><p>Aléjate del peligro y llama al 119. Indica si hay fuego o alguien necesita rescate y da la dirección o una referencia clara. Sigue las instrucciones del personal de emergencia.</p><p class="aij-guia-fuentes"><a href="https://www.japan.travel/es/plan/hotline/" target="_blank" rel="noopener noreferrer">Números de emergencia · JNTO ↗</a></p></div></details>
-<details class="subtema-card aij-practica-ampliada"><summary>🚓 Policía · 110</summary><div class="subtema-content"><img loading="lazy" decoding="async" src="Img/policia1.webp" alt="Policía en Japón" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Si hay un delito o peligro inmediato, llama al 110. Para objetos perdidos u otras consultas no urgentes, busca un kōban (puesto de policía). La ficha completa explica robos, pérdidas y accidentes.</p><p class="aij-guia-fuentes"><a href="#ayuda-policia">Información completa de Policía</a> · <a href="https://www.japan.travel/es/plan/emergencies/" target="_blank" rel="noopener noreferrer">Seguridad en Japón · JNTO ↗</a></p></div></details>
-</section>
-<div class="subtemas-box">
-
-<details class="subtema-card">
-<summary>🚑 Necesito una ambulancia</summary>
-
-<div class="subtema-content"><details id="art-ambulancia" class="aij-video-art"><summary>Cómo pedir una ambulancia</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Cómo pedir una ambulancia</h3><p>Ante una emergencia médica llama al 119. Indica que necesitas una ambulancia: 救急車をお願いします (Kyūkyūsha o onegai shimasu). Comunica tu ubicación, el estado de la persona y sigue las instrucciones del operador.</p><p><a style="color:#ffffff" href="https://www.japan.travel/es/plan/hotline/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_spanish.pdf#page=2" target="_blank" rel="noopener noreferrer">Guía oficial de ambulancias en español (PDF)</a> · <a style="color:#ffffff" href="videoteca.html#video-ambulancia">← Videoteca</a></p></div></details>
+<details class="subtema-card aij-practica-ampliada"><summary>🚑 Hospital / necesito ambulancia · 119</summary><div class="subtema-content"><p>Ante una urgencia médica grave, llama al 119 y di tu ubicación, qué ocurre y un teléfono de contacto. No esperes a completar un formulario. Si no puedes comunicarte, pide a alguien cercano que llame. Para atención no urgente, consulta la guía de hospitales y clínicas.</p><p><strong>救急車を呼んでください</strong> · Kyūkyūsha o yonde kudasai · Por favor, llame a una ambulancia.</p><p class="aij-guia-fuentes"><a href="#ayuda-hospital">Hospitales y atención médica</a> · <a href="https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_spanish.pdf" target="_blank" rel="noopener noreferrer">Guía oficial de ambulancias en español ↗</a></p><p><a href="tel:119" aria-label="Llamar al 119">Llamar al 119</a></p>
+<details id="art-ambulancia" class="aij-video-art"><summary>Cómo pedir una ambulancia</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Cómo pedir una ambulancia</h3><p>Ante una emergencia médica llama al 119. Indica que necesitas una ambulancia: 救急車をお願いします (Kyūkyūsha o onegai shimasu). Comunica tu ubicación, el estado de la persona y sigue las instrucciones del operador.</p><p><a style="color:#ffffff" href="https://www.japan.travel/es/plan/hotline/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_spanish.pdf#page=2" target="_blank" rel="noopener noreferrer">Guía oficial de ambulancias en español (PDF)</a> · <a style="color:#ffffff" href="videoteca.html#video-ambulancia">← Videoteca</a></p></div></details>
 
 <Img src="Img/emergencia2.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="Ambulancia en Japón">
-
-</div>
-</details>
-
-<details class="subtema-card">
-<summary>🚓 Necesito a la policía</summary>
-
-<div class="subtema-content"><details id="art-policia" class="aij-video-art"><summary>Policía en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Policía en Japón</h3><p>Para delitos o accidentes que requieren ayuda urgente llama al 110. Indica qué sucede, dónde estás y si hay heridos. Para una pérdida o consulta no urgente puedes acudir a un kōban, puesto de policía.</p><p>Frase útil: 助けてください (Tasukete kudasai): por favor, ayúdeme.</p><p><a style="color:#ffffff" href="https://www.japan.travel/en/plan/emergencies/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.youtube.com/shorts/bxM-150FkhY" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-policia">← Videoteca</a></p></div></details>
+</div></details>
+<details class="subtema-card aij-practica-ampliada"><summary>🔥 Incendio o rescate · 119</summary><div class="subtema-content"><p>Aléjate del peligro y llama al 119. Indica si hay fuego o alguien necesita rescate y da la dirección o una referencia clara. Sigue las instrucciones del personal de emergencia.</p><p class="aij-guia-fuentes"><a href="https://www.japan.travel/es/plan/hotline/" target="_blank" rel="noopener noreferrer">Números de emergencia · JNTO ↗</a></p><p><a href="tel:119" aria-label="Llamar al 119">Llamar al 119</a></p>
+<Img src="Img/emergencia4.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="Incendio o rescate en Japón">
+</div></details>
+<details class="subtema-card aij-practica-ampliada"><summary>🚓 Policía / necesito a la policía · 110</summary><div class="subtema-content"><img loading="lazy" decoding="async" src="Img/policia1.webp" alt="Policía en Japón" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Si hay un delito o peligro inmediato, llama al 110. Para objetos perdidos u otras consultas no urgentes, busca un kōban (puesto de policía). La ficha completa explica robos, pérdidas y accidentes.</p><p class="aij-guia-fuentes"><a href="#ayuda-policia">Información completa de Policía</a> · <a href="https://www.japan.travel/es/plan/emergencies/" target="_blank" rel="noopener noreferrer">Seguridad en Japón · JNTO ↗</a></p><p><a href="tel:110" aria-label="Llamar al 110">Llamar al 110</a></p>
+<details id="art-policia" class="aij-video-art"><summary>Policía en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Policía en Japón</h3><p>Para delitos o accidentes que requieren ayuda urgente llama al 110. Indica qué sucede, dónde estás y si hay heridos. Para una pérdida o consulta no urgente puedes acudir a un kōban, puesto de policía.</p><p>Frase útil: 助けてください (Tasukete kudasai): por favor, ayúdeme.</p><p><a style="color:#ffffff" href="https://www.japan.travel/en/plan/emergencies/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.youtube.com/shorts/bxM-150FkhY" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-policia">← Videoteca</a></p></div></details>
 
 <Img src="Img/emergencia3.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="Policía en Japón">
-
-</div>
-</details>
-
-<details class="subtema-card">
-<summary>🔥 Incendio o rescate</summary>
-
-<div class="subtema-content">
-
-<Img src="Img/emergencia4.webp"
-style="width:100%;display:block;margin:0 auto;border-radius:18px;"
-alt="Incendio o rescate en Japón">
-
-</div>
-</details>
-
-<details class="subtema-card">
+</div></details>
+<details class="subtema-card aij-practica-ampliada">
 <summary>🌊 Terremoto o tsunami</summary>
 
 <div class="subtema-content"><details id="art-terremoto" class="aij-video-art"><summary>Qué hacer durante un terremoto</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Qué hacer durante un terremoto</h3><p>Durante el temblor protege la cabeza y aléjate de objetos que puedan caer. No corras hacia la salida mientras dure. Después sigue los avisos oficiales; si estás en la costa y hay riesgo de tsunami, evacúa inmediatamente a un lugar elevado.</p><p><a style="color:#ffffff" href="https://www.japan.travel/en/japan-safe-travel-information/earthquake/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.youtube.com/shorts/_SaU0AqVsEg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-terremoto">← Videoteca</a></p></div></details>
@@ -1291,9 +1268,7 @@ alt="Terremoto y tsunami en Japón">
 
 </div>
 </details>
-
-</div>
-
+</section>
 <h3>🌐 Si tienes dificultad con el idioma</h3>
 
 <p>

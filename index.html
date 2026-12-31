@@ -2209,7 +2209,10 @@ document.addEventListener('DOMContentLoaded',()=>{
    const title=document.createElement('h3');title.textContent='También puede servirte';box.appendChild(title);
    const grid=document.createElement('div');grid.className='aij-conexiones-grid';
    keys.forEach(key=>{const a=document.createElement('a');a.className='aij-conexion';a.href=(validSource?'?desde='+source+'&volver='+safeAnchor:'')+'#ayuda-'+key;a.textContent=routes[key][2];grid.appendChild(a);});
-   box.appendChild(grid);content.appendChild(box);
+   box.appendChild(grid);
+   const arrivalVisual=id==='llegada-japon'?content.querySelector('#lamina-llegada'):null;
+   if(arrivalVisual)arrivalVisual.insertAdjacentElement('afterend',box);
+   else content.appendChild(box);
   }
  }
  function openRoute(){

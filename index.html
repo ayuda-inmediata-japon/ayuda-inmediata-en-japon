@@ -1169,6 +1169,17 @@ details.subtema-card, #resultado, #resultadoContent > section,
  #inicio.hero:not(.aij-index-view) .hero-content > a#aij-videoteca-portada{padding:4px 5px!important;min-height:44px!important}
 }
 </style>
+<style id="aij-portada-siete-accesos">
+/* Centrar el último acceso si queda una fila impar, manteniendo el tamaño de tarjeta. */
+#inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal:last-child{
+ grid-column:2!important;justify-self:stretch!important;width:100%!important;
+}
+@media(max-width:600px){
+ #inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal:last-child{
+  grid-column:1 / -1!important;justify-self:center!important;width:calc((100% - 5px) / 2)!important;
+ }
+}
+</style>
 </head>
 
 <body>
@@ -1198,6 +1209,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </section>
 <nav id="aij-accesos-portada" class="aij-portada-principal" aria-label="Temas principales">
   <a class="aij-tarjeta-principal japanese" href="japones.html#jpn-entrada"><span class="aij-tarjeta-icono" aria-hidden="true">あ</span><span class="aij-tarjeta-texto"><strong>Aprende japonés</strong><small>Práctica, lectura y JLPT</small></span></a>
+  <a class="aij-tarjeta-principal" href="planifica.html"><span class="aij-tarjeta-icono" aria-hidden="true">🧳</span><span class="aij-tarjeta-texto"><strong>Planifica tu viaje</strong><small>Visa, presupuesto y requisitos</small></span></a>
   <a id="aij-llegada-destacada" class="aij-tarjeta-principal " href="#ayuda-llegada"><span class="aij-tarjeta-icono" aria-hidden="true">✈️</span><span class="aij-tarjeta-texto"><strong>Llegada a Japón</strong><small>Aeropuerto, aduana y dinero</small></span></a>
   <a class="aij-tarjeta-principal " href="#transporte-y-alojamiento"><span class="aij-tarjeta-icono" aria-hidden="true">🚆</span><span class="aij-tarjeta-texto"><strong>Transporte y alojamiento</strong><small>Bus, tren, taxi y hoteles</small></span></a>
   <a class="aij-tarjeta-principal " href="#turismo-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🗾</span><span class="aij-tarjeta-texto"><strong>Turismo</strong><small>Destinos, reservas y rutas</small></span></a>

@@ -250,7 +250,8 @@ alt="Cambio dinero">
 <li>Úsalo para transporte, comida y pequeños gastos.</li>
 </ol>
 
-<div class="aij-llegada-detalle"><img loading="lazy" decoding="async" src="Img/llegada9.webp" alt="Cambio de dinero" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Puedes cambiar divisas o buscar un cajero que acepte tu tarjeta. Compara el importe final y las comisiones; lleva algo de efectivo para lugares que no acepten tarjeta. Si transportas valores sujetos a declaración, consulta las reglas de Aduanas.</p><p class="aij-guia-fuentes"><a href="#ayuda-dinero">Dinero, cajeros y pagos</a> · <a href="https://www.japan.travel/es/plan/currency/" target="_blank" rel="noopener noreferrer">Cambio de divisas · JNTO ↗</a></p></div>
+<div class="aij-llegada-detalle"><p>Puedes cambiar divisas o buscar un cajero que acepte tu tarjeta. Compara el importe final y las comisiones; lleva algo de efectivo para lugares que no acepten tarjeta. Si transportas valores sujetos a declaración, consulta las reglas de Aduanas.</p><p class="aij-guia-fuentes"><a href="#ayuda-dinero">Dinero, cajeros y pagos</a> · <a href="https://www.japan.travel/es/plan/currency/" target="_blank" rel="noopener noreferrer">Cambio de divisas · JNTO ↗</a></p></div>
+<div class="aij-llegada-refuerzo"><p>Compara el importe final y las comisiones. Si usas un cajero, verifica que acepte tu tarjeta y guarda el comprobante.</p><p><a href="#ayuda-dinero">Ver dinero, cajeros y pagos</a></p></div>
 </div>
 </details>
 
@@ -271,7 +272,8 @@ alt="SIM Japón">
 <li>Internet será importante para mapas y traductor.</li>
 </ol>
 
-<div class="aij-llegada-detalle"><img loading="lazy" decoding="async" src="Img/llegada8.webp" alt="Conexión móvil al llegar" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Comprueba si tu teléfono admite eSIM y si está desbloqueado para otra compañía. Compara cobertura, datos y duración antes de pagar. Puedes buscar mostradores o máquinas en el aeropuerto; su horario varía. Descarga la información de tu destino antes de salir.</p><p class="aij-guia-fuentes"><a href="#ayuda-sim-internet">Guía de SIM y eSIM</a></p></div>
+<div class="aij-llegada-detalle"><p>Comprueba si tu teléfono admite eSIM y si está desbloqueado para otra compañía. Compara cobertura, datos y duración antes de pagar. Puedes buscar mostradores o máquinas en el aeropuerto; su horario varía. Descarga la información de tu destino antes de salir.</p><p class="aij-guia-fuentes"><a href="#ayuda-sim-internet">Guía de SIM y eSIM</a></p></div>
+<div class="aij-llegada-refuerzo"><p>Compara cobertura, datos y duración antes de pagar. Guarda la dirección de tu destino y los mapas necesarios antes de salir del aeropuerto.</p></div>
 </div>
 </details>
 
@@ -303,9 +305,18 @@ alt="Enviar equipaje">
 <li>Si no, pide entregarlas en una oficina de Yamato en la ciudad de destino. Consulta las alternativas en la ficha de arriba.</li>
 </ol>
 
+<div class="aij-llegada-refuerzo"><p>Confirma que el alojamiento acepta entregas y la fecha antes de despachar. Si no las acepta, consulta la recogida en una oficina de Yamato.</p></div>
 </div>
 </details>
 
+<details class="subtema-card">
+<summary>🚆 Trenes y metro desde el aeropuerto</summary>
+<div class="subtema-content">
+<img loading="lazy" decoding="async" src="Img/tren.webp" alt="Trenes y metro en Japón" style="width:100%;max-width:600px;height:auto;border-radius:12px;">
+<p>Comprueba la estación de destino, la línea, el sentido y el andén. Algunos servicios requieren un billete o suplemento aparte de la tarjeta IC.</p>
+<p>Si dudas, enseña al personal el nombre de tu destino antes de subir. Revisa también los horarios del operador, sobre todo si llegas tarde.</p>
+<p><a href="#ayuda-trenes">Ver guía de trenes y metro</a></p>
+</div></details>
 <details class="subtema-card">
 <summary>🚕 Taxi o transporte al hotel</summary>
 
@@ -324,6 +335,7 @@ alt="Taxi Japón">
 </ol>
 
 <div class="aij-llegada-detalle"><h4>Primera tarjeta IC</h4><p>Si la necesitas al salir del aeropuerto, consulta qué tarjeta vende el operador y dónde comprarla. PASMO y Suica tienen modalidades distintas; comprueba la vigencia y el reembolso antes de elegir una tarjeta para visitantes.</p><p class="aij-guia-fuentes"><a href="#transporte-y-alojamiento">Transporte y alojamiento</a> · <a href="https://www.japan.travel/es/plan/ic-card/" target="_blank" rel="noopener noreferrer">Tarjetas IC · JNTO ↗</a></p></div>
+<div class="aij-llegada-refuerzo"><p>En una parada oficial, muestra la dirección escrita en japonés. La puerta trasera del taxi suele abrirse y cerrarse automáticamente. Compara el coste con el tren o autobús.</p><p><a href="#ayuda-taxi">Ver guía para tomar un taxi</a></p></div>
 </div>
 </details>
 
@@ -364,6 +376,7 @@ alt="Normas Hotel">
 <li>Deja la habitación ordenada al salir.</li>
 </ol>
 
+<div class="aij-llegada-refuerzo"><p>Ten a mano la reserva, comprueba los horarios y avisa si llegarás tarde. Confirma con el alojamiento qué documento de identificación solicita.</p><p><a href="#ayuda-hoteles">Ver guía de hoteles y alojamientos</a></p></div>
 </div>
 </details>
 </div>

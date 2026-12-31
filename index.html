@@ -2442,12 +2442,12 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
  function decorate(){
   if(!content.textContent.trim())return;
-  // Emergencias ya ofrece Hospital y Policía en sus tarjetas de situación.
-  if(content.querySelector('h2#emergencia')){content.querySelector('#aij-temas-relacionados')?.remove();return;}
   if(validSource&&!content.querySelector('#aij-volver-origen')){
    const box=document.createElement('div');box.className='aij-conexiones';box.id='aij-volver-origen';
    const a=document.createElement('a');a.className='aij-conexion';a.href=sourceHref();a.textContent=source==='turismo'?'← Volver a Turismo':'← Volver a Planifica';box.appendChild(a);content.prepend(box);
   }
+  // Emergencias ya ofrece Hospital y Policía en sus tarjetas de situación.
+  if(content.querySelector('h2#emergencia')){content.querySelector('#aij-temas-relacionados')?.remove();return;}
   if(!content.querySelector('#aij-temas-relacionados')){
    const heading=content.querySelector('h2');if(!heading)return;
    const id=heading.id;

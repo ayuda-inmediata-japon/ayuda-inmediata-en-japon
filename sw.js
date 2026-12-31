@@ -1,8 +1,9 @@
-const CACHE_NAME = "ayuda-japon-v156";
+const CACHE_NAME = "ayuda-japon-v157";
 
 const CORE_FILES = [
   "./",
   "./index.html",
+  "./navegacion-unificada.js?v=157",
   "./ayuda-idioma.html",
   "./compartir-guia.js?v=153",
   "./tarjetas-uniformes.css?v=134",

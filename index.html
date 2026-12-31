@@ -1208,7 +1208,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 /* Al abrir Clima, mostrar solo su panel y el regreso flotante, incluso sin la cortina JS. */
 @media screen {
   html body:has(#clima-en-japon[open]) {margin:0!important;padding:0!important}
-  html body:has(#clima-en-japon[open]) > :not(#inicio):not(#aij-return-search):not(.aij-regreso-espacio):not(script):not(style):not(link) {
+  html body:has(#clima-en-japon[open]) > :not(#inicio):not(#aij-return-search):not(#aij-go-top):not(.aij-regreso-espacio):not(script):not(style):not(link) {
     display:none!important;
   }
   html body:has(#clima-en-japon[open]) #inicio.hero {
@@ -1286,7 +1286,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio.hero:has(#aij-indice-portada[open]) #aij-indice-portada{
  display:block!important;order:2!important;width:100%!important;max-width:740px!important;margin:0!important;
 }
-body:has(#inicio #aij-indice-portada[open]) > #aij-return-search,
+
 body:has(#inicio #aij-indice-portada[open]) #aijLegalFooter{display:none!important}
 </style>
 <style id="aij-indice-compacto">
@@ -2701,6 +2701,7 @@ document.addEventListener('submit',event=>{
 })();
 </script>
 <script src="compartir-guia.js?v=153" defer></script>
+<script src="navegacion-unificada.js?v=157" defer></script>
 </body>
 
 </html>

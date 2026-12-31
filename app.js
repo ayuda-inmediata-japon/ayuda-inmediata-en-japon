@@ -70,12 +70,12 @@ llegada: `
 <div style="display:grid;gap:12px;margin:18px auto;max-width:100%;"></div>
 
 <section class="aij-ampliacion"><h3>🛬 Del avión a la salida del aeropuerto</h3><p>La ruta general se parece para visitantes y residentes, pero los documentos y controles dependen de tu situación.</p>
-<details class="subtema-card aij-practica-ampliada"><summary>🛂 Migración y documentos</summary><div class="subtema-content"><img loading="lazy" decoding="async" src="Img/llegada2.webp" alt="Migración y control de pasaporte en Japón" style="display:block;width:100%;max-width:600px;height:auto;border-radius:12px;margin:8px 0;"><p>Sigue los letreros de Arrivals / 到着 y prepara tu pasaporte. Si entras como visitante, comprueba antes de viajar si necesitas visado según tu nacionalidad y motivo. Si vuelves a Japón como residente, revisa las condiciones de reingreso y lleva tu tarjeta de residencia cuando corresponda.</p><p>Visit Japan Web permite preparar datos de inmigración y aduanas; sigue las instrucciones oficiales y ten disponibles tus documentos.</p><p class="aij-guia-fuentes"><a href="https://services.digital.go.jp/en/visit-japan-web" target="_blank" rel="noopener noreferrer">Visit Japan Web: guía oficial ↗</a> · <a href="https://www.mofa.go.jp/j_info/visit/visa/index.html" target="_blank" rel="noopener noreferrer">Visados · MOFA ↗</a> · <a href="https://www.moj.go.jp/isa/publications/faq/newimmiact_4_port-city.html" target="_blank" rel="noopener noreferrer">Procedimientos de entrada ↗</a></p></div></details>
-<details class="subtema-card aij-practica-ampliada"><summary>🧳 Equipaje y aduana</summary><div class="subtema-content"><p>Consulta la pantalla para localizar la cinta de tu vuelo. Si falta una maleta, acude al mostrador de equipajes de la aerolínea antes de salir. Después sigue la señal de Aduana / 税関 y declara lo que corresponda; la inspección puede ser necesaria aunque hayas usado el código digital.</p><p class="aij-guia-fuentes"><a href="https://www.customs.go.jp/english/summary/passenger.htm" target="_blank" rel="noopener noreferrer">Guía oficial de aduanas ↗</a> · <a href="#ayuda-enviar-maletas">Enviar equipaje al hotel</a></p></div></details>
-<details class="subtema-card aij-practica-ampliada"><summary>📶 SIM, eSIM y conexión</summary><div class="subtema-content"><img loading="lazy" decoding="async" src="Img/llegada8.webp" alt="Conexión móvil al llegar" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Comprueba si tu teléfono admite eSIM y si está desbloqueado para otra compañía. Compara cobertura, datos y duración antes de pagar. Puedes buscar mostradores o máquinas en el aeropuerto; su horario varía. Descarga la información de tu destino antes de salir.</p><p class="aij-guia-fuentes"><a href="#ayuda-sim-internet">Guía de SIM y eSIM</a></p></div></details>
-<details class="subtema-card aij-practica-ampliada"><summary>💴 Dinero y pagos</summary><div class="subtema-content"><img loading="lazy" decoding="async" src="Img/llegada9.webp" alt="Cambio de dinero" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Puedes cambiar divisas o buscar un cajero que acepte tu tarjeta. Compara el importe final y las comisiones; lleva algo de efectivo para lugares que no acepten tarjeta. Si transportas valores sujetos a declaración, consulta las reglas de Aduanas.</p><p class="aij-guia-fuentes"><a href="#ayuda-dinero">Dinero, cajeros y pagos</a> · <a href="https://www.japan.travel/es/plan/currency/" target="_blank" rel="noopener noreferrer">Cambio de divisas · JNTO ↗</a></p></div></details>
-<details class="subtema-card aij-practica-ampliada"><summary>🏠 Si vienes a vivir a Japón</summary><div class="subtema-content"><p>Los trámites de residencia no terminan necesariamente en el aeropuerto. Si te conviertes en residente de medio o largo plazo, la Agencia de Inmigración indica registrar tu domicilio en el municipio dentro de los 14 días desde que estableces tu residencia. Si aún no recibiste la tarjeta, consulta qué documento llevar.</p><p class="aij-guia-fuentes"><a href="#ayuda-tramites">Trámites y documentos</a> · <a href="https://www.moj.go.jp/isa/support/guidance/index.html?hl=en" target="_blank" rel="noopener noreferrer">Orientación oficial para nuevos residentes ↗</a></p></div></details>
-<details class="subtema-card aij-practica-ampliada"><summary>💳 Primera tarjeta IC</summary><div class="subtema-content"><p>Si la necesitas al salir del aeropuerto, consulta qué tarjeta vende el operador y dónde comprarla. PASMO y Suica tienen modalidades distintas; comprueba la vigencia y el reembolso antes de elegir una tarjeta para visitantes.</p><p class="aij-guia-fuentes"><a href="#transporte-y-alojamiento">Transporte y alojamiento</a> · <a href="https://www.japan.travel/es/plan/ic-card/" target="_blank" rel="noopener noreferrer">Tarjetas IC · JNTO ↗</a></p></div></details>
+
+
+
+
+
+
 </section>
 <div class="subtemas-box">
 <details class="subtema-card">
@@ -114,7 +114,7 @@ alt="Llegada a Japón">
 <details class="subtema-card">
 <summary>🛂 Migración / control de pasaporte</summary>
 
-<div class="subtema-content">
+<div class="subtema-content"><img loading="lazy" decoding="async" src="Img/llegada2.webp" alt="Migración y control de pasaporte en Japón" style="display:block;width:100%;max-width:600px;height:auto;border-radius:12px;margin:8px 0;">
 
 
 
@@ -127,6 +127,8 @@ alt="Llegada a Japón">
 <li>Ten lista la dirección del hotel o alojamiento.</li>
 </ol>
 
+<div class="aij-llegada-detalle"><img loading="lazy" decoding="async" src="Img/llegada2.webp" alt="Migración y control de pasaporte en Japón" style="display:block;width:100%;max-width:600px;height:auto;border-radius:12px;margin:8px 0;"><p>Sigue los letreros de Arrivals / 到着 y prepara tu pasaporte. Si entras como visitante, comprueba antes de viajar si necesitas visado según tu nacionalidad y motivo. Si vuelves a Japón como residente, revisa las condiciones de reingreso y lleva tu tarjeta de residencia cuando corresponda.</p><p>Visit Japan Web permite preparar datos de inmigración y aduanas; sigue las instrucciones oficiales y ten disponibles tus documentos.</p><p class="aij-guia-fuentes"><a href="https://services.digital.go.jp/en/visit-japan-web" target="_blank" rel="noopener noreferrer">Visit Japan Web: guía oficial ↗</a> · <a href="https://www.mofa.go.jp/j_info/visit/visa/index.html" target="_blank" rel="noopener noreferrer">Visados · MOFA ↗</a> · <a href="https://www.moj.go.jp/isa/publications/faq/newimmiact_4_port-city.html" target="_blank" rel="noopener noreferrer">Procedimientos de entrada ↗</a></p></div>
+<div class="aij-llegada-detalle"><h4>Si vienes a vivir a Japón</h4><p>Los trámites de residencia no terminan necesariamente en el aeropuerto. Si te conviertes en residente de medio o largo plazo, la Agencia de Inmigración indica registrar tu domicilio en el municipio dentro de los 14 días desde que estableces tu residencia. Si aún no recibiste la tarjeta, consulta qué documento llevar.</p><p class="aij-guia-fuentes"><a href="#ayuda-tramites">Trámites y documentos</a> · <a href="https://www.moj.go.jp/isa/support/guidance/index.html?hl=en" target="_blank" rel="noopener noreferrer">Orientación oficial para nuevos residentes ↗</a></p></div>
 </div>
 </details>
 
@@ -188,6 +190,7 @@ alt="Aduana Japón">
 <li>Entrega o muestra lo que te soliciten con calma.</li>
 </ol>
 
+<div class="aij-llegada-detalle"><p>Consulta la pantalla para localizar la cinta de tu vuelo. Si falta una maleta, acude al mostrador de equipajes de la aerolínea antes de salir. Después sigue la señal de Aduana / 税関 y declara lo que corresponda; la inspección puede ser necesaria aunque hayas usado el código digital.</p><p class="aij-guia-fuentes"><a href="https://www.customs.go.jp/english/summary/passenger.htm" target="_blank" rel="noopener noreferrer">Guía oficial de aduanas ↗</a> · <a href="#ayuda-enviar-maletas">Enviar equipaje al hotel</a></p></div>
 </div>
 </details>
 
@@ -247,6 +250,7 @@ alt="Cambio dinero">
 <li>Úsalo para transporte, comida y pequeños gastos.</li>
 </ol>
 
+<div class="aij-llegada-detalle"><img loading="lazy" decoding="async" src="Img/llegada9.webp" alt="Cambio de dinero" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Puedes cambiar divisas o buscar un cajero que acepte tu tarjeta. Compara el importe final y las comisiones; lleva algo de efectivo para lugares que no acepten tarjeta. Si transportas valores sujetos a declaración, consulta las reglas de Aduanas.</p><p class="aij-guia-fuentes"><a href="#ayuda-dinero">Dinero, cajeros y pagos</a> · <a href="https://www.japan.travel/es/plan/currency/" target="_blank" rel="noopener noreferrer">Cambio de divisas · JNTO ↗</a></p></div>
 </div>
 </details>
 
@@ -267,6 +271,7 @@ alt="SIM Japón">
 <li>Internet será importante para mapas y traductor.</li>
 </ol>
 
+<div class="aij-llegada-detalle"><img loading="lazy" decoding="async" src="Img/llegada8.webp" alt="Conexión móvil al llegar" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Comprueba si tu teléfono admite eSIM y si está desbloqueado para otra compañía. Compara cobertura, datos y duración antes de pagar. Puedes buscar mostradores o máquinas en el aeropuerto; su horario varía. Descarga la información de tu destino antes de salir.</p><p class="aij-guia-fuentes"><a href="#ayuda-sim-internet">Guía de SIM y eSIM</a></p></div>
 </div>
 </details>
 
@@ -318,6 +323,7 @@ alt="Taxi Japón">
 <li>Confirma línea y estación si vas en tren.</li>
 </ol>
 
+<div class="aij-llegada-detalle"><h4>Primera tarjeta IC</h4><p>Si la necesitas al salir del aeropuerto, consulta qué tarjeta vende el operador y dónde comprarla. PASMO y Suica tienen modalidades distintas; comprueba la vigencia y el reembolso antes de elegir una tarjeta para visitantes.</p><p class="aij-guia-fuentes"><a href="#transporte-y-alojamiento">Transporte y alojamiento</a> · <a href="https://www.japan.travel/es/plan/ic-card/" target="_blank" rel="noopener noreferrer">Tarjetas IC · JNTO ↗</a></p></div>
 </div>
 </details>
 

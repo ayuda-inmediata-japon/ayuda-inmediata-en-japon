@@ -551,6 +551,17 @@ function openPassport(ev){
 }
 function update(){
  const q=norm(input.value);results.replaceChildren();status.textContent='';if(!q)return;
+ const principales={
+  'aprende japones':['あ Aprende japonés','#aprende-japones'],
+  'aprender japones':['あ Aprende japonés','#aprende-japones'],
+  'llegada a japon':['✈️ Llegada a Japón','#ayuda-llegada'],
+  'transporte y alojamiento':['🚆 Transporte y alojamiento','#transporte-y-alojamiento'],
+  'transporte':['🚆 Transporte y alojamiento','#transporte-y-alojamiento'],
+  'turismo':['🗾 Turismo','#turismo-en-japon'],
+  'vida diaria':['🏠 Vida diaria','#vida-diaria-en-japon'],
+  'emergencias':['🚨 Emergencias','#ayuda-emergencias']
+ };
+ if(principales[q]){const [label,url]=principales[q],a=document.createElement('a');a.href=url;a.textContent=label;results.append(a);status.textContent='Apartado principal:';return;}
  const intent=intentRules.find(rule=>rule.match(q));
  if(intent){
   for(const [label,url] of (typeof intent.items==='function'?intent.items():intent.items)){const a=document.createElement('a');a.href=url;a.textContent=label;if(url==='#faq-pasaporte')a.addEventListener('click',openPassport);results.append(a);}

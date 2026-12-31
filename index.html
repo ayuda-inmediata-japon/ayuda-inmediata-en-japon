@@ -1032,6 +1032,34 @@ details.subtema-card, #resultado, #resultadoContent > section,
 .aij-vida-grid a:focus-visible,.aij-vida-nav a:focus-visible{outline:3px solid #e3a92f;outline-offset:2px}
 @media(max-width:600px){.aij-vida-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<style id="aij-portada-acordada">
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;width:100%!important;max-width:740px!important;gap:8px!important;margin:4px auto!important}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal a{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;min-width:0!important;min-height:70px!important;padding:9px 10px!important;border:1px solid #86b5a9!important;border-radius:12px!important;background:#102b27!important;color:#fff!important;text-align:left!important;text-decoration:none!important;box-sizing:border-box!important}
+#inicio #aij-accesos-portada .aij-tarjeta-icono{font-size:clamp(1.25rem,5vw,1.7rem)!important;line-height:1!important;flex:0 0 auto!important;color:#f6d785}
+#inicio #aij-accesos-portada .aij-tarjeta-texto{min-width:0!important;display:block!important}
+#inicio #aij-accesos-portada .aij-tarjeta-texto strong{display:block;font-size:clamp(.93rem,3.6vw,1.15rem);line-height:1.18;font-weight:800}
+#inicio #aij-accesos-portada .aij-tarjeta-texto small{display:block;font-size:clamp(.72rem,2.7vw,.87rem);line-height:1.25;font-weight:550;color:#cce5dc;margin-top:3px}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada .japanese{border-color:#e3c777!important}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada .emergency{border-color:#e78878!important}
+#inicio .aij-portada-secundaria{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;font-size:.9rem}
+#inicio .aij-portada-secundaria a,#inicio #aij-grupos-portada a{font-weight:800!important;color:#21473b!important;text-decoration:underline!important;text-underline-offset:3px}
+#inicio #aij-grupos-portada a{font-size:clamp(.9rem,3.8vw,1.12rem)!important;line-height:1.3!important;min-height:36px!important;padding:4px 2px!important}
+.aij-guia-agrupada .aij-guia-enlaces,.aij-guia-enlaces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
+.aij-guia-enlaces>a{display:flex;flex-direction:column;justify-content:center;min-height:54px;gap:3px;padding:10px 12px;border:1px solid #84b7a7;border-radius:12px;background:#12342d;color:#fff;text-decoration:none}
+.aij-guia-enlaces>a strong{font-size:1rem;line-height:1.25}.aij-guia-enlaces>a small{font-size:.84rem;color:#cce6dc;line-height:1.3}
+.aij-guia-retornos{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.aij-guia-retornos a,.aij-guia-fuentes a{color:#b8f1dd;text-decoration:underline;text-underline-offset:3px}
+.aij-guia-imagenes{display:flex;gap:8px;margin:12px 0}.aij-guia-imagenes img{width:calc(50% - 4px);max-height:130px;object-fit:cover;border-radius:10px}
+.aij-ampliacion{margin:14px 0 20px}.aij-ampliacion h3{margin:.5em 0}.aij-ampliacion p,.aij-ampliacion li{line-height:1.5}.aij-ampliacion a{color:#b8efff;text-decoration:underline}
+.aij-juego{margin:12px 0;padding:10px;border:1px solid #68978a;border-radius:10px}.aij-juego fieldset{border:0;margin:0;padding:0}.aij-juego label{display:inline-flex;gap:4px;align-items:center;padding:6px}.aij-juego button{padding:7px 12px;border-radius:8px}.aij-juego output{display:block;margin-top:6px}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal a{min-height:65px!important;padding:6px 7px!important;gap:5px!important}
+ #inicio #aij-accesos-portada .aij-tarjeta-texto strong{font-size:clamp(.84rem,3.7vw,1rem)}
+ #inicio #aij-accesos-portada .aij-tarjeta-texto small{font-size:clamp(.68rem,2.9vw,.81rem)}
+ .aij-guia-enlaces{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:340px){#inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal a{padding:5px!important}#inicio #aij-accesos-portada .aij-tarjeta-icono{font-size:1.1rem!important}}
+</style>
 </head>
 
 <body>
@@ -1059,25 +1087,15 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <form id="aij-global-form" role="search"><input id="aij-global-input" type="search" autocomplete="off" placeholder="Ej.: robo, policía, hotel, visa…" aria-label="Buscar información en toda la página" required><button type="submit">Buscar</button></form>
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
 </section>
-<a id="aij-abrir-tarjetas" href="#vida-diaria-en-japon"><span><span aria-hidden="true">🏠 </span>Vida diaria en Japón</span><span aria-hidden="true">›</span></a>
-<a class="aij-course-note aij-japanese-app" href="japones.html#practica-interactiva">
-  <span aria-hidden="true" lang="ja">あ</span>
-  <span class="aij-app-copy"><strong>Aprende japonés</strong><small>Práctica interactiva · Escritura y pronunciación</small></span>
-  <span class="aij-app-badge">GRATIS</span>
-</a>
-
-
-<nav id="aij-accesos-portada" aria-label="Accesos rápidos">
-<a id="aij-llegada-destacada" href="#ayuda-llegada"><span aria-hidden="true">✈️</span><span>Llegada a Japón</span></a>
-<a href="#ayuda-transporte"><span aria-hidden="true">🚆</span><span class="aij-access-label">Transporte</span></a>
-<a href="#ayuda-alojamiento"><span aria-hidden="true">🏨</span><span class="aij-access-label">Alojamiento</span></a>
-<a href="#ayuda-emergencias"><span class="aij-emergency-icon" aria-hidden="true">🚨</span><span class="aij-access-label">Emergencias</span></a>
-<a href="#ayuda-dinero"><span aria-hidden="true">💴</span><span class="aij-access-label">Dinero</span></a>
-<a href="turismo.html" class="aij-turismo-destacado"><span aria-hidden="true">🗾</span><span class="aij-access-label">Turismo</span></a>
-<a href="#ayuda-tramites"><span aria-hidden="true">🗂️</span><span class="aij-access-label">Trámites</span></a>
-<a href="noticias.html"><span aria-hidden="true">📰</span><span class="aij-access-label">Noticias útiles</span></a>
-<a href="videoteca.html"><span aria-hidden="true">🎬</span><span class="aij-access-label">Videoteca</span></a>
+<nav id="aij-accesos-portada" class="aij-portada-principal" aria-label="Temas principales">
+  <a class="aij-tarjeta-principal japanese" href="#aprende-japones"><span class="aij-tarjeta-icono" aria-hidden="true">あ</span><span class="aij-tarjeta-texto"><strong>Aprende japonés</strong><small>Práctica, lectura y JLPT</small></span></a>
+  <a id="aij-llegada-destacada" class="aij-tarjeta-principal " href="#ayuda-llegada"><span class="aij-tarjeta-icono" aria-hidden="true">✈️</span><span class="aij-tarjeta-texto"><strong>Llegada a Japón</strong><small>Aeropuerto, aduana y dinero</small></span></a>
+  <a class="aij-tarjeta-principal " href="#transporte-y-alojamiento"><span class="aij-tarjeta-icono" aria-hidden="true">🚆</span><span class="aij-tarjeta-texto"><strong>Transporte y alojamiento</strong><small>Bus, tren, taxi y hoteles</small></span></a>
+  <a class="aij-tarjeta-principal " href="#turismo-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🗾</span><span class="aij-tarjeta-texto"><strong>Turismo</strong><small>Destinos, reservas y rutas</small></span></a>
+  <a id="aij-abrir-tarjetas" class="aij-tarjeta-principal " href="#vida-diaria-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🏠</span><span class="aij-tarjeta-texto"><strong>Vida diaria</strong><small>Trámites, vivienda y trabajo</small></span></a>
+  <a class="aij-tarjeta-principal emergency" href="#ayuda-emergencias"><span class="aij-tarjeta-icono" aria-hidden="true">🚨</span><span class="aij-tarjeta-texto"><strong>Emergencias</strong><small>Hospital, ambulancia y policía</small></span></a>
 </nav>
+<nav class="aij-portada-secundaria" aria-label="Más recursos"><a href="noticias.html">📰 Noticias útiles</a><a href="videoteca.html">🎬 Videoteca</a></nav>
 
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>
@@ -1098,7 +1116,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </nav>
 <nav id="aij-grupos-portada" aria-label="Grupos de Facebook">
   <a href="https://www.facebook.com/groups/japonesparatodos.consejosjapon/">Grupo de japonés</a>
-  <a href="https://www.facebook.com/groups/grupodeintercambiocultural.consejosjapon/">Intercambio cultural</a>
+  <a href="https://www.facebook.com/groups/grupodeintercambiocultural.consejosjapon/">Grupo de intercambio cultural</a>
 </nav>
 <details id="aij-indice-portada" class="aij-home-disclosure">
   <summary>Ver todas las secciones</summary>
@@ -1138,22 +1156,81 @@ details.subtema-card, #resultado, #resultadoContent > section,
     <h1 tabindex="-1">🏠 Vida diaria en Japón</h1>
     <p>Elige un tema para abrir solo la información que necesitas.</p>
     <nav class="aij-vida-grid" aria-label="Temas de vida diaria">
-      <a data-vida-tema href="#ayuda-llegada"><span aria-hidden="true">✈️</span> Llegada a Japón <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-transporte"><span aria-hidden="true">🚆</span> Transporte <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-alojamiento"><span aria-hidden="true">🏨</span> Alojamiento <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-emergencias"><span aria-hidden="true">🚨</span> Emergencias <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-dinero"><span aria-hidden="true">💴</span> Dinero <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-policia"><span aria-hidden="true">🚓</span> Policía <span aria-hidden="true">›</span></a>
-      <a href="trabajo.html"><span aria-hidden="true">💼</span> Trabajo en Japón <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-salud"><span aria-hidden="true">🏥</span> Salud <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-vida-diaria"><span aria-hidden="true">🏠</span> Vida cotidiana <span aria-hidden="true">›</span></a>
       <a data-vida-tema href="#ayuda-tramites"><span aria-hidden="true">📄</span> Trámites <span aria-hidden="true">›</span></a>
       <a data-vida-tema href="#ayuda-servicios"><span aria-hidden="true">🧰</span> Servicios <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-alojamiento"><span aria-hidden="true">🏡</span> Vivienda <span aria-hidden="true">›</span></a>
+      <a href="seguros.html"><span aria-hidden="true">🛡️</span> Seguros <span aria-hidden="true">›</span></a>
+      <a href="trabajo.html"><span aria-hidden="true">💼</span> Trabajo y empleo <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-policia"><span aria-hidden="true">🚓</span> Policía <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-salud"><span aria-hidden="true">🏥</span> Salud <span aria-hidden="true">›</span></a>
+      <a data-vida-tema href="#ayuda-vida-diaria"><span aria-hidden="true">🏠</span> Vida cotidiana <span aria-hidden="true">›</span></a>
       <a href="noticias.html"><span aria-hidden="true">📰</span> Noticias útiles <span aria-hidden="true">›</span></a>
     </nav>
     <nav class="aij-vida-nav"><a href="#buscador">🔎 Ir al buscador principal</a><a href="#inicio">← Volver a la portada</a></nav>
   </section>
 </main>
+<!-- Guías agrupadas: los contenidos originales siguen disponibles en sus fichas. -->
+<main class="main aij-guia-agrupada" id="pantallaMovilidad" style="display:none">
+ <section class="panel">
+  <h1 tabindex="-1">🚆 Transporte y alojamiento</h1>
+  <p>Para viajar del aeropuerto a tu hotel o a casa, o moverte por tu barrio.</p>
+  <nav class="aij-guia-enlaces" aria-label="Transporte y alojamiento">
+   <a data-guia-origen="movilidad" href="#ayuda-transporte"><strong>🚌 Transporte en Japón</strong><small>Bus local, tren, metro, taxi y tarjetas IC</small></a>
+   <a data-guia-origen="movilidad" href="#ayuda-alojamiento"><strong>🏨 Alojamiento</strong><small>Hoteles, ryokan, cápsulas y Airbnb</small></a>
+   <a href="reservas.html#hoteles"><strong>🛏️ Reservas de alojamiento</strong><small>Consulta opciones y condiciones</small></a>
+  </nav>
+  <div class="aij-guia-imagenes"><img loading="lazy" src="Img/Bus.webp" alt="Autobús en Japón"><img loading="lazy" src="Img/Airbnb.webp" alt="Alojamiento en apartamento"></div>
+  <details class="subtema-card"><summary>🚌 Desde el barrio hasta la estación</summary><div class="subtema-content">
+   <p>Busca la parada, confirma el sentido y el horario del operador. La entrada y el pago varían: en algunas rutas pagas al subir y en otras al bajar. Comprueba si aceptan IC o efectivo y pulsa el botón antes de tu parada.</p>
+   <p><a href="https://www.japan.travel/es/guide/how-to-travel-by-train-and-bus-in-japan/" target="_blank" rel="noopener noreferrer">Guía oficial de trenes y buses</a></p>
+  </div></details>
+  <details class="subtema-card"><summary>💳 Comprar y usar una tarjeta IC</summary><div class="subtema-content">
+   <p>Suica y PASMO son tarjetas recargables. Compra la que corresponda en las máquinas o ventanillas habilitadas del operador. Revisa el saldo, recarga en una máquina compatible y toca el lector al entrar y salir cuando la ruta lo requiera.</p>
+   <p>Las tarjetas infantiles, nominativas y para turistas tienen condiciones diferentes. Algunas requieren datos o identificación. Las tarjetas para visitantes pueden tener vigencia limitada y no devolver el saldo. Comprueba las reglas antes de comprar.</p>
+   <p><a href="https://www.pasmo.co.jp/en/use/" target="_blank" rel="noopener noreferrer">PASMO: compra, uso y devolución</a> · <a href="https://www.pasmo.co.jp/en/tourist-pasmo/" target="_blank" rel="noopener noreferrer">TOURIST PASMO</a> · <a href="https://www.jreast.co.jp/en/multi/welcomesuica/purchase.html" target="_blank" rel="noopener noreferrer">Welcome Suica</a></p>
+  </div></details>
+  <nav class="aij-guia-retornos"><a href="#vida-diaria-en-japon">← Vida diaria</a><a href="#inicio">← Portada</a></nav>
+ </section>
+</main>
+<main class="main aij-guia-agrupada" id="pantallaAprende" style="display:none">
+ <section class="panel">
+  <h1 tabindex="-1">あ Aprende japonés</h1>
+  <p>Elige cómo practicar: desde cero, con frases de uso diario o según tu nivel.</p>
+  <nav class="aij-guia-enlaces" aria-label="Aprender japonés">
+   <a href="japones.html#practica-interactiva"><strong>✍️ Práctica interactiva</strong><small>Escribe hiragana, katakana y kanji; escucha frases</small></a>
+   <a href="curso-japones-principiantes.html"><strong>📖 Curso escrito desde cero</strong><small>Lectura, vocabulario, gramática y ejercicios</small></a>
+   <a href="https://japones-para-todos-fichas.creamygrebe16384.chatgpt.site/#biblioteca" target="_blank" rel="noopener noreferrer"><strong>🗂️ Fichas de estudio</strong><small>Consulta las fichas y los niveles disponibles</small></a>
+   <a href="https://www.jlpt.jp/e/about/levelsummary.html" target="_blank" rel="noopener noreferrer"><strong>🎓 Niveles JLPT N5 a N1</strong><small>Orientación oficial de niveles, en inglés</small></a>
+   <a href="videoteca.html#videos-curso-japones"><strong>🎬 Vídeos de apoyo</strong><small>Lecciones y japonés práctico</small></a>
+  </nav>
+  <details class="subtema-card"><summary>🎯 Ruta de estudio JLPT N5–N1</summary><div class="subtema-content">
+   <p>Empieza por N5 y avanza hacia N1. Esta orientación resume la progresión; el examen evalúa vocabulario, gramática, lectura y comprensión auditiva.</p>
+   <ul><li><strong>N5:</strong> palabras y frases básicas, hiragana y katakana.</li><li><strong>N4:</strong> conversaciones y textos cotidianos sencillos.</li><li><strong>N3:</strong> situaciones diarias más variadas y textos de mayor extensión.</li><li><strong>N2:</strong> textos y conversaciones de temas más amplios.</li><li><strong>N1:</strong> comprensión avanzada de textos y discursos complejos.</li></ul>
+   <p><a href="https://www.jlpt.jp/e/about/levelsummary.html" target="_blank" rel="noopener noreferrer">Descripción oficial de niveles ↗</a> · <a href="https://japones-para-todos-fichas.creamygrebe16384.chatgpt.site/#biblioteca" target="_blank" rel="noopener noreferrer">Biblioteca de fichas ↗</a></p>
+  </div></details>
+  <details class="subtema-card"><summary>🎮 Juegos rápidos de lectura</summary><div class="subtema-content">
+   <form class="aij-juego" data-correcta="a"><fieldset><legend>¿Cómo se lee あ?</legend><label><input type="radio" name="respuesta" value="a" required> a</label> <label><input type="radio" name="respuesta" value="i"> i</label> <label><input type="radio" name="respuesta" value="u"> u</label></fieldset><button type="submit">Comprobar</button><output aria-live="polite"></output></form>
+   <form class="aij-juego" data-correcta="b"><fieldset><legend>¿Qué significa こんにちは?</legend><label><input type="radio" name="respuesta" value="a" required> Gracias</label> <label><input type="radio" name="respuesta" value="b"> Hola</label> <label><input type="radio" name="respuesta" value="c"> Adiós</label></fieldset><button type="submit">Comprobar</button><output aria-live="polite"></output></form>
+  <form class="aij-juego" data-correcta="c"><fieldset><legend>¿Cómo se lee き?</legend><label><input type="radio" name="respuesta" value="a" required> sa</label> <label><input type="radio" name="respuesta" value="b"> ta</label> <label><input type="radio" name="respuesta" value="c"> ki</label></fieldset><button type="submit">Comprobar</button><output aria-live="polite"></output></form>
+<form class="aij-juego" data-correcta="a"><fieldset><legend>Lee: これは水です。 ¿Qué es?</legend><label><input type="radio" name="respuesta" value="a" required> Agua</label> <label><input type="radio" name="respuesta" value="b"> Té</label> <label><input type="radio" name="respuesta" value="c"> Arroz</label></fieldset><button type="submit">Comprobar</button><output aria-live="polite"></output></form>
+</div></details>
+  <nav class="aij-guia-retornos"><a href="#inicio">← Portada</a></nav>
+ </section>
+</main>
+<main class="main aij-guia-agrupada" id="pantallaTurismoGuia" style="display:none">
+ <section class="panel">
+  <h1 tabindex="-1">🗾 Turismo en Japón</h1>
+  <p>Consulta destinos, prepara tu recorrido y compara las opciones de reserva.</p>
+  <nav class="aij-guia-enlaces" aria-label="Turismo">
+   <a href="turismo.html#tur-destinations"><strong>📍 Destinos por región</strong><small>Prefecturas, ciudades, cultura y comida</small></a>
+   <a href="reservas.html"><strong>🎟️ Reservas y precios</strong><small>Entradas, excursiones y alojamientos</small></a>
+   <a href="turismo.html"><strong>🗺️ Rutas e itinerarios</strong><small>Consulta las rutas de cada ciudad</small></a>
+   <a href="planifica.html"><strong>🧭 Planificar el viaje</strong><small>Antes de salir y durante el recorrido</small></a>
+  </nav>
+  <nav class="aij-guia-retornos"><a href="#inicio">← Portada</a></nav>
+ </section>
+</main>
+
 
   <script>
   {
@@ -1689,7 +1766,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261231-llegada-114"></script>
+  <script src="app.js?v=20261231-portada-116"></script>
 
   <!-- Service Worker -->
   <script>
@@ -1787,7 +1864,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 /* Navegación de las pantallas, sin sustituir el buscador de app.js.
    Captura únicamente estos controles para evitar ejecutar dos navegaciones. */
 document.addEventListener('DOMContentLoaded', function () {
-  const ids = ['inicio', 'pantallaVidaDiaria', 'pantallaTurismo', 'buscador', 'pantallaOrientacion', 'pantallaApoyo', 'pantallaFinal'];
+  const ids = ['inicio', 'pantallaVidaDiaria', 'pantallaMovilidad', 'pantallaAprende', 'pantallaTurismoGuia', 'pantallaTurismo', 'buscador', 'pantallaOrientacion', 'pantallaApoyo', 'pantallaFinal'];
   const pantallas = ids.map(id => document.getElementById(id));
   const ayuda = document.getElementById('buscador');
   const resultado = document.getElementById('resultado');
@@ -1798,7 +1875,20 @@ document.addEventListener('DOMContentLoaded', function () {
     Array.from(document.querySelectorAll('#aij-accesos-portada a[href^="#ayuda-"]'))
       .map(enlace => [enlace.hash, enlace])
   );
+  const guiasOrigen = {
+    movilidad:['pantallaMovilidad','#transporte-y-alojamiento','Transporte y alojamiento'],
+    aprende:['pantallaAprende','#aprende-japones','Aprende japonés'],
+    turismo:['pantallaTurismoGuia','#turismo-en-japon','Turismo']
+  };
   ayuda.addEventListener('click', event => {
+    const origen = guiasOrigen[history.state?.aijOrigenGuia];
+    if (event.target.closest('#volverBtn') && origen) {
+      queueMicrotask(() => {
+        history.replaceState(null, '', origen[1]);
+        mostrar(origen[0], false);
+      });
+      return;
+    }
     if (event.target.closest('#volverBtn') && history.state?.aijDesdeVida) {
       const key = location.hash;
       queueMicrotask(() => {
@@ -1809,6 +1899,10 @@ document.addEventListener('DOMContentLoaded', function () {
       return;
     }
     const enlace = accesosGuias.get(location.hash);
+    if (event.target.closest('#volverBtn') && location.hash.startsWith('#ayuda-') && !enlace) {
+      queueMicrotask(() => mostrar('inicio'));
+      return;
+    }
     if (!enlace || !ayuda.classList.contains('aij-guia-portada') || !event.target.closest('#volverBtn')) return;
     queueMicrotask(() => {
       mostrar('inicio');
@@ -1874,6 +1968,14 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     window.scrollTo({top:0, behavior:'instant'});
   }
+  document.querySelectorAll('a[data-guia-origen]').forEach(enlace => {
+    enlace.addEventListener('click', event => {
+      if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.pushState({aijOrigenGuia:enlace.dataset.guiaOrigen}, '', enlace.getAttribute('href'));
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    });
+  });
   document.querySelectorAll('#pantallaVidaDiaria a[data-vida-tema]').forEach(enlace => {
     enlace.addEventListener('click', event => {
       if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -1885,6 +1987,8 @@ document.addEventListener('DOMContentLoaded', function () {
   window.aijMostrarPantalla = mostrar;
   function restaurarPantalla() {
     const id = location.hash.slice(1) || 'inicio';
+    const agrupadas = {'aprende-japones':'pantallaAprende','transporte-y-alojamiento':'pantallaMovilidad','turismo-en-japon':'pantallaTurismoGuia'};
+    if (agrupadas[id]) { mostrar(agrupadas[id], false); return; }
     if (id === 'tarjetas-de-ayuda' || id === 'vida-diaria-en-japon') {
       if (id === 'tarjetas-de-ayuda') history.replaceState(history.state, '', '#vida-diaria-en-japon');
       mostrar('pantallaVidaDiaria', false);
@@ -2000,7 +2104,11 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(!button)return;
   showHelp();button.click();result.classList.remove('oculto');
   const vistaGuiaPortada=document.getElementById('buscador').classList.contains('aij-guia-portada');
-  if(vistaGuiaPortada) document.getElementById('volverBtn').textContent='← Volver a la portada';
+  if(vistaGuiaPortada) {
+   const nombres={movilidad:'Transporte y alojamiento',aprende:'Aprende japonés',turismo:'Turismo'};
+   const origen=history.state?.aijOrigenGuia;
+   document.getElementById('volverBtn').textContent=origen&&nombres[origen]?'← Volver a '+nombres[origen]:history.state?.aijDesdeVida?'← Volver a Vida diaria':'← Volver a la portada';
+  }
   const footer=document.getElementById('aijLegalFooter');if(footer)footer.style.display='none';
   const details=Array.from(content.querySelectorAll('details'));
   const selected=route[1]?details.find(d=>{const s=d.querySelector('summary');return s&&normalize(s.textContent).includes(normalize(route[1]));}):null;
@@ -2017,9 +2125,9 @@ document.addEventListener('DOMContentLoaded',()=>{
  content.addEventListener('click',event=>{
   const a=event.target.closest('a');if(!a)return;
   const url=new URL(a.href,location.href);
-  if(history.state?.aijDesdeVida && url.origin===location.origin && url.pathname===location.pathname && url.hash.startsWith('#ayuda-') && url.hash!==location.hash) {
+  if((history.state?.aijDesdeVida || history.state?.aijOrigenGuia) && url.origin===location.origin && url.pathname===location.pathname && url.hash.startsWith('#ayuda-') && url.hash!==location.hash) {
    event.preventDefault();
-   history.pushState({aijDesdeVida:true}, '', url.hash);
+   history.pushState({...history.state}, '', url.hash);
    window.dispatchEvent(new HashChangeEvent('hashchange'));
    return;
   }
@@ -2073,7 +2181,7 @@ setInterval(()=>{if(document.visibilityState==='visible'&&document.getElementByI
 #pantallaTurismo .aij-japanese-highlight{background:linear-gradient(115deg,#173b34,#173b50)!important;border:2px solid #e7c36a!important;margin:7px 0!important;min-height:0!important;padding:8px!important}
 @media(max-width:600px){#pantallaTurismo .cards-wrap.aij-sixcards > a.card-link,#pantallaTurismo .cards-wrap.aij-sixcards > #continuarDesdeTurismo.aij-next{min-height:74px!important;padding:5px!important;gap:2px!important}#pantallaTurismo .cards-wrap.aij-sixcards .card-icon,#pantallaTurismo .cards-wrap.aij-sixcards .aij-daily-icon{font-size:21px!important;line-height:1.05!important}#pantallaTurismo .cards-wrap.aij-sixcards .card-title,#pantallaTurismo .cards-wrap.aij-sixcards .aij-daily-title{font-size:clamp(13px,3.5vw,16px)!important;line-height:1.15!important}#pantallaTurismo .cards-wrap.aij-sixcards .card-desc,#pantallaTurismo .cards-wrap.aij-sixcards .aij-daily-desc{font-size:clamp(11px,2.8vw,13px)!important;line-height:1.18!important}}
 </style>
-<style id="aij-video-art-style">.aij-video-art{margin:12px 0;border:1px solid #648f83;border-radius:12px;background:#162b2b;padding:10px;color:#fff}.aij-video-art>summary{color:#b8e4cf;font-weight:800;cursor:pointer}.aij-video-art a,.aij-video-info a{color:#8ed2ff!important;text-decoration:underline}.aij-video-art p,.aij-video-info p{line-height:1.55}</style><script src="smart-search.js?v=20261231-toyama" defer></script>
+<style id="aij-video-art-style">.aij-video-art{margin:12px 0;border:1px solid #648f83;border-radius:12px;background:#162b2b;padding:10px;color:#fff}.aij-video-art>summary{color:#b8e4cf;font-weight:800;cursor:pointer}.aij-video-art a,.aij-video-info a{color:#8ed2ff!important;text-decoration:underline}.aij-video-art p,.aij-video-info p{line-height:1.55}</style><script src="smart-search.js?v=20261231-portada-116" defer></script>
 <script>
 (() => {
   const layers = [...document.querySelectorAll('.aij-scenes .aij-scene')];
@@ -2130,6 +2238,14 @@ setInterval(()=>{if(document.visibilityState==='visible'&&document.getElementByI
   setPlaying(!reducedMotion.matches);
 })();
 </script><script src="musica-lectura.js?v=20261220-controles" defer></script>
+<script id="aij-juegos-practica">
+document.addEventListener('submit',event=>{
+ const form=event.target.closest?.('.aij-juego');if(!form)return;
+ event.preventDefault();
+ const elegido=new FormData(form).get('respuesta'),salida=form.querySelector('output');
+ if(salida)salida.textContent=elegido===form.dataset.correcta?'¡Correcto!':'Inténtalo otra vez.';
+});
+</script>
 </body>
 
 </html>

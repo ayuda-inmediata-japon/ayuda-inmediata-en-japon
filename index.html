@@ -1122,6 +1122,23 @@ details.subtema-card, #resultado, #resultadoContent > section,
  #inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) .aij-tarjeta-icono{font-size:1.2rem!important}
 }
 </style>
+<style id="aij-noticias-musica-enlaces">
+#inicio.hero:not(.aij-index-view) .hero-content > .aij-portada-secundaria{
+ display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:4px 12px!important;
+ width:100%!important;grid-column:1 / -1!important;margin:0!important;padding:0!important;
+}
+#inicio.hero:not(.aij-index-view) .aij-portada-secundaria .aij-music-control{
+ display:flex!important;align-items:center!important;justify-content:center!important;width:auto!important;max-width:none!important;
+ margin:0!important;padding:0!important;gap:4px!important;grid-column:auto!important;
+}
+#inicio.hero:not(.aij-index-view) .aij-portada-secundaria .aij-music-control button{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;width:auto!important;height:auto!important;
+ min-height:36px!important;padding:4px 0!important;margin:0!important;background:transparent!important;border:0!important;border-radius:0!important;
+ color:#21473b!important;font:inherit!important;font-weight:800!important;text-decoration:underline!important;text-underline-offset:3px!important;cursor:pointer;
+}
+#inicio.hero:not(.aij-index-view) .aij-portada-secundaria .aij-music-control button::before{content:none!important}
+#inicio.hero:not(.aij-index-view) .aij-portada-secundaria .aij-music-control button:focus-visible{outline:2px solid #387460!important;outline-offset:2px!important}
+</style>
 </head>
 
 <body>
@@ -1157,7 +1174,6 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <a id="aij-abrir-tarjetas" class="aij-tarjeta-principal " href="#vida-diaria-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🏠</span><span class="aij-tarjeta-texto"><strong>Vida diaria</strong><small>Trámites, vivienda y trabajo</small></span></a>
   <a class="aij-tarjeta-principal emergency" href="#ayuda-emergencias"><span class="aij-tarjeta-icono" aria-hidden="true">🚨</span><span class="aij-tarjeta-texto"><strong>Emergencias</strong><small>Hospital, ambulancia y policía</small></span></a>
 </nav>
-<nav class="aij-portada-secundaria" aria-label="Más recursos"><a href="noticias.html">📰 Noticias útiles</a></nav>
 
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span class="aij-tarjeta-icono" aria-hidden="true">🌤️</span><span class="aij-tarjeta-texto"><strong>Clima en Japón</strong><small>Pronóstico por prefectura</small></span></summary>
@@ -1171,6 +1187,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 </section></div>
 </details>
 <a id="aij-videoteca-portada" class="aij-tarjeta-principal" href="videoteca.html"><span class="aij-tarjeta-icono" aria-hidden="true">🎬</span><span class="aij-tarjeta-texto"><strong>Videoteca</strong><small>Videos y guías</small></span></a>
+<nav class="aij-portada-secundaria" aria-label="Más recursos"><a href="noticias.html">📰 Noticias útiles</a></nav>
 <nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
   <a href="https://www.youtube.com/@AyudaInmediataJapon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0033"/><path d="M10 8l6 4-6 4z" fill="white"/></svg><span>YouTube</span></a>
   <a href="https://www.facebook.com/104010165228800" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="#0866FF"/><path fill="white" d="M13.7 22V13h3l.5-3h-3.5V8c0-1 .4-1.5 1.6-1.5H17V3.8c-.6-.1-1.5-.3-2.6-.3-2.8 0-4.6 1.7-4.6 4.7V10H7v3h2.8v9z"/></svg><span>Facebook</span></a>
@@ -2300,7 +2317,7 @@ setInterval(()=>{if(document.visibilityState==='visible'&&document.getElementByI
   button.addEventListener('click', () => setPlaying(timer === null));
   setPlaying(!reducedMotion.matches);
 })();
-</script><script src="musica-lectura.js?v=20261231-videoteca" defer></script>
+</script><script src="musica-lectura.js?v=20261231-enlaces" defer></script>
 <script id="aij-juegos-practica">
 document.addEventListener('submit',event=>{
  const form=event.target.closest?.('.aij-juego');if(!form)return;

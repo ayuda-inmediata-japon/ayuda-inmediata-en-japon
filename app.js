@@ -290,7 +290,7 @@ alt="SIM Japón">
 <p>El precio depende de la ruta y del tamaño o peso. Comprueba el plazo según el origen, el destino y la hora de despacho. Si la necesitas al día siguiente, confírmalo antes de pagar. Conserva el recibo y lleva contigo los documentos, medicamentos y lo esencial de la primera noche.</p>
 <p><strong>Frase para mostrar en Yamato:</strong> <span lang="ja">この荷物を大阪のヤマト運輸の営業所で受け取りたいです。</span> («Quiero recoger esta maleta en una oficina de Yamato en Osaka»).</p>
 <p><a href="https://www.kuronekoyamato.co.jp/ytc/en/send/preparations/ta-q-bin.html" target="_blank" rel="noopener noreferrer">Yamato: cómo enviar y elegir franja</a> · <a href="https://faq.kuronekoyamato.co.jp/app/answers/detail/a_id/3105/p/32" target="_blank" rel="noopener noreferrer">Yamato: solicitar retiro en oficina</a> · <a href="https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/5591" target="_blank" rel="noopener noreferrer">Qué llevar para recoger</a> · <a href="https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/2824/c/553" target="_blank" rel="noopener noreferrer">Consultar tarifas y plazos</a></p>
-<p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=Qjcmb_Qqkeg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-maletas">← Videoteca</a></p></div></details>
+<p><a style="color:#ffffff" href="https://www.youtube.com/watch?v=Qjcmb_Qqkeg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-maletas">← Videoteca</a></p></div></details>
 
 <Img src="Img/llegada10.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
@@ -419,17 +419,17 @@ alt="Normas Hotel">
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
 <button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ↗ Compartir
 </button>
 
 <button onclick="mostrarGuardar()"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 • Guardar
 </button>
 
 <button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ❤️ Apoyar
 </button>
 
@@ -956,7 +956,7 @@ alt="no tengo seguro medico s">
       background:#151515;
       ">
 
-        <h4 style="margin-top:0;color:#4da6ff;">
+        <h4 style="margin-top:0;color:#ffffff;">
           🌐 Portal oficial para contratar después de llegar
         </h4>
 
@@ -1157,17 +1157,17 @@ Si puedes explicar tus síntomas con calma, todo será más fácil.
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
 <button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ↗ Compartir
 </button>
 
 <button onclick="mostrarGuardar()"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 • Guardar
 </button>
 
 <button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ❤️ Apoyar
 </button>
 
@@ -1234,7 +1234,7 @@ Saber a quién llamar puede ayudarte a actuar rápido y correctamente.
 <details class="subtema-card">
 <summary>🚑 Necesito una ambulancia</summary>
 
-<div class="subtema-content"><details id="art-ambulancia" class="aij-video-art"><summary>Cómo pedir una ambulancia</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Cómo pedir una ambulancia</h3><p>Ante una emergencia médica llama al 119. Indica que necesitas una ambulancia: 救急車をお願いします (Kyūkyūsha o onegai shimasu). Comunica tu ubicación, el estado de la persona y sigue las instrucciones del operador.</p><p><a style="color:#8ed2ff" href="https://www.japan.travel/es/plan/hotline/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#8ed2ff" href="https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_spanish.pdf#page=2" target="_blank" rel="noopener noreferrer">Guía oficial de ambulancias en español (PDF)</a> · <a style="color:#8ed2ff" href="videoteca.html#video-ambulancia">← Videoteca</a></p></div></details>
+<div class="subtema-content"><details id="art-ambulancia" class="aij-video-art"><summary>Cómo pedir una ambulancia</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Cómo pedir una ambulancia</h3><p>Ante una emergencia médica llama al 119. Indica que necesitas una ambulancia: 救急車をお願いします (Kyūkyūsha o onegai shimasu). Comunica tu ubicación, el estado de la persona y sigue las instrucciones del operador.</p><p><a style="color:#ffffff" href="https://www.japan.travel/es/plan/hotline/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_spanish.pdf#page=2" target="_blank" rel="noopener noreferrer">Guía oficial de ambulancias en español (PDF)</a> · <a style="color:#ffffff" href="videoteca.html#video-ambulancia">← Videoteca</a></p></div></details>
 
 <Img src="Img/emergencia2.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
@@ -1246,7 +1246,7 @@ alt="Ambulancia en Japón">
 <details class="subtema-card">
 <summary>🚓 Necesito a la policía</summary>
 
-<div class="subtema-content"><details id="art-policia" class="aij-video-art"><summary>Policía en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Policía en Japón</h3><p>Para delitos o accidentes que requieren ayuda urgente llama al 110. Indica qué sucede, dónde estás y si hay heridos. Para una pérdida o consulta no urgente puedes acudir a un kōban, puesto de policía.</p><p>Frase útil: 助けてください (Tasukete kudasai): por favor, ayúdeme.</p><p><a style="color:#8ed2ff" href="https://www.japan.travel/en/plan/emergencies/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#8ed2ff" href="https://www.youtube.com/shorts/bxM-150FkhY" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-policia">← Videoteca</a></p></div></details>
+<div class="subtema-content"><details id="art-policia" class="aij-video-art"><summary>Policía en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Policía en Japón</h3><p>Para delitos o accidentes que requieren ayuda urgente llama al 110. Indica qué sucede, dónde estás y si hay heridos. Para una pérdida o consulta no urgente puedes acudir a un kōban, puesto de policía.</p><p>Frase útil: 助けてください (Tasukete kudasai): por favor, ayúdeme.</p><p><a style="color:#ffffff" href="https://www.japan.travel/en/plan/emergencies/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.youtube.com/shorts/bxM-150FkhY" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-policia">← Videoteca</a></p></div></details>
 
 <Img src="Img/emergencia3.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
@@ -1270,7 +1270,7 @@ alt="Incendio o rescate en Japón">
 <details class="subtema-card">
 <summary>🌊 Terremoto o tsunami</summary>
 
-<div class="subtema-content"><details id="art-terremoto" class="aij-video-art"><summary>Qué hacer durante un terremoto</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Qué hacer durante un terremoto</h3><p>Durante el temblor protege la cabeza y aléjate de objetos que puedan caer. No corras hacia la salida mientras dure. Después sigue los avisos oficiales; si estás en la costa y hay riesgo de tsunami, evacúa inmediatamente a un lugar elevado.</p><p><a style="color:#8ed2ff" href="https://www.japan.travel/en/japan-safe-travel-information/earthquake/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#8ed2ff" href="https://www.youtube.com/shorts/_SaU0AqVsEg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-terremoto">← Videoteca</a></p></div></details>
+<div class="subtema-content"><details id="art-terremoto" class="aij-video-art"><summary>Qué hacer durante un terremoto</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Qué hacer durante un terremoto</h3><p>Durante el temblor protege la cabeza y aléjate de objetos que puedan caer. No corras hacia la salida mientras dure. Después sigue los avisos oficiales; si estás en la costa y hay riesgo de tsunami, evacúa inmediatamente a un lugar elevado.</p><p><a style="color:#ffffff" href="https://www.japan.travel/en/japan-safe-travel-information/earthquake/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.youtube.com/shorts/_SaU0AqVsEg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-terremoto">← Videoteca</a></p></div></details>
 
 <Img src="Img/emergencia5.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
@@ -1364,17 +1364,17 @@ En caso de desastre, busca los puntos de evacuación señalizados:
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
 <button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
 ↗ Compartir
 </button>
 
 <button onclick="mostrarGuardar()"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
 • Guardar
 </button>
 
 <button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
 ❤️ Apoyar
 </button>
 
@@ -1811,7 +1811,7 @@ alt=" taxi en Japón">
 
 <details class="subtema-card">
 <summary>🚆 No entiendo el tren o el metro</summary>
-<div class="subtema-content"><details id="art-estacion" class="aij-video-art"><summary>Qué hacer si te pierdes en una estación</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Qué hacer si te pierdes en una estación</h3><p>Si te pierdes, no sigas avanzando al azar. Identifica el nombre de la estación, línea, dirección y número de andén. Enseña tu destino al personal.</p><p>Pregunta: すみません、ここへ行きたいです (Sumimasen, koko e ikitai desu): disculpe, quiero ir aquí.</p><p><a style="color:#8ed2ff" href="https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=EbrwKr2Qvxc" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-estacion">← Videoteca</a></p></div></details><details id="art-ic" class="aij-video-art"><summary>Tarjetas IC y la luz roja</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Tarjetas IC y la luz roja</h3><p>Suica, PASMO e ICOCA son tarjetas recargables de transporte compatibles con numerosas redes. Toca al entrar y al salir cuando el sistema lo requiera. Si la barrera muestra una luz roja, detente y consulta al personal: puede faltar saldo o haber un registro pendiente.</p><p>Recarga en máquinas compatibles. No todas las rutas aceptan tarjeta IC ni cubren suplementos de trenes especiales.</p><p><a style="color:#8ed2ff" href="https://www.japan.travel/en/plan/ic-card/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=9OC7oR_DWTg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-ic">← Videoteca</a></p></div></details>
+<div class="subtema-content"><details id="art-estacion" class="aij-video-art"><summary>Qué hacer si te pierdes en una estación</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Qué hacer si te pierdes en una estación</h3><p>Si te pierdes, no sigas avanzando al azar. Identifica el nombre de la estación, línea, dirección y número de andén. Enseña tu destino al personal.</p><p>Pregunta: すみません、ここへ行きたいです (Sumimasen, koko e ikitai desu): disculpe, quiero ir aquí.</p><p><a style="color:#ffffff" href="https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.youtube.com/watch?v=EbrwKr2Qvxc" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-estacion">← Videoteca</a></p></div></details><details id="art-ic" class="aij-video-art"><summary>Tarjetas IC y la luz roja</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Tarjetas IC y la luz roja</h3><p>Suica, PASMO e ICOCA son tarjetas recargables de transporte compatibles con numerosas redes. Toca al entrar y al salir cuando el sistema lo requiera. Si la barrera muestra una luz roja, detente y consulta al personal: puede faltar saldo o haber un registro pendiente.</p><p>Recarga en máquinas compatibles. No todas las rutas aceptan tarjeta IC ni cubren suplementos de trenes especiales.</p><p><a style="color:#ffffff" href="https://www.japan.travel/en/plan/ic-card/" target="_blank" rel="noopener noreferrer">Fuente oficial y más información</a></p><p><a style="color:#ffffff" href="https://www.youtube.com/watch?v=9OC7oR_DWTg" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-ic">← Videoteca</a></p></div></details>
 
   <Img src="Img/tren.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
@@ -2067,17 +2067,17 @@ Si llevas maletas grandes o viajas muy cansado, a veces un taxi puede ser mejor 
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
 <button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ↗ Compartir
 </button>
 
 <button onclick="mostrarGuardar()"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 • Guardar
 </button>
 
 <button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ❤️ Apoyar
 </button>
 
@@ -2354,17 +2354,17 @@ Reserva con anticipación en temporadas altas (sakura, otoño, feriados).
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
 <button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ↗ Compartir
 </button>
 
 <button onclick="mostrarGuardar()"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 • Guardar
 </button>
 
 <button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ❤️ Apoyar
 </button>
 
@@ -2615,17 +2615,17 @@ En Japón conviene llevar siempre algo de efectivo. No todos los lugares aceptan
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
 <button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ↗ Compartir
 </button>
 
 <button onclick="mostrarGuardar()"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 • Guardar
 </button>
 
 <button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ❤️ Apoyar
 </button>
 
@@ -2685,7 +2685,7 @@ alt="vida diaria en japon">
 
 <details class="subtema-card">
   <summary>🏪 Konbini (tiendas 24h)</summary>
-  <div class="subtema-content"><details id="art-konbini" class="aij-video-art"><summary>Servicios del konbini</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Servicios del konbini</h3><p>Además de alimentos y bebidas, muchos konbini tienen cajeros, impresión y pago de determinadas facturas. No todos ofrecen los mismos servicios ni permanecen abiertos 24 horas.</p><p>Para pedir algo aprende これをください (kore o kudasai): esto, por favor. <a style='color:#8ed2ff' href='japones.html#leccion-01-konbini'>Ver lección de japonés</a>.</p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=iYgTJGGGO7s" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-konbini">← Videoteca</a></p></div></details>
+  <div class="subtema-content"><details id="art-konbini" class="aij-video-art"><summary>Servicios del konbini</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Servicios del konbini</h3><p>Además de alimentos y bebidas, muchos konbini tienen cajeros, impresión y pago de determinadas facturas. No todos ofrecen los mismos servicios ni permanecen abiertos 24 horas.</p><p>Para pedir algo aprende これをください (kore o kudasai): esto, por favor. <a style='color:#ffffff' href='japones.html#leccion-01-konbini'>Ver lección de japonés</a>.</p><p><a style="color:#ffffff" href="https://www.youtube.com/watch?v=iYgTJGGGO7s" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-konbini">← Videoteca</a></p></div></details>
 <Img src="Img/konbini.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="konnini en japon">
@@ -2705,7 +2705,7 @@ alt="konnini en japon">
 
 <details class="subtema-card">
   <summary>🛒 Supermercados y descuentos</summary>
-  <div class="subtema-content"><details id="art-supermercados" class="aij-video-art"><summary>Descuentos en supermercados</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Descuentos en supermercados</h3><p>Busca 値引き (rebaja), 割引 (descuento) y 半額 (mitad de precio). Por ejemplo, 20%引 indica un 20 % menos. Las horas y descuentos dependen de cada tienda.</p><p>Comprueba el precio final y la fecha de consumo antes de comprar.</p><p>El vídeo no está disponible públicamente. <a style="color:#8ed2ff" href="videoteca.html#video-supermercados">Consultar la ficha en la Videoteca</a></p></div></details>
+  <div class="subtema-content"><details id="art-supermercados" class="aij-video-art"><summary>Descuentos en supermercados</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Descuentos en supermercados</h3><p>Busca 値引き (rebaja), 割引 (descuento) y 半額 (mitad de precio). Por ejemplo, 20%引 indica un 20 % menos. Las horas y descuentos dependen de cada tienda.</p><p>Comprueba el precio final y la fecha de consumo antes de comprar.</p><p>El vídeo no está disponible públicamente. <a style="color:#ffffff" href="videoteca.html#video-supermercados">Consultar la ficha en la Videoteca</a></p></div></details>
 <Img src="Img/supermercados .webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="supermercados en japon">
@@ -2724,7 +2724,7 @@ alt="supermercados en japon">
 
 <details class="subtema-card">
   <summary>🍱 Dónde comer barato</summary>
-  <div class="subtema-content"><details id="art-comida" class="aij-video-art"><summary>Comer barato en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Comer barato en Japón</h3><p>Compara los bentō de supermercados, platos de arroz y fideos de cadenas económicas, y menús de almuerzo. Busca ランチ (ranchi, almuerzo) y evita comprar más comida de la que necesitas.</p><p>En productos preparados con descuento, comprueba siempre la fecha de consumo y conservación.</p><p>El vídeo no está disponible públicamente. <a style="color:#8ed2ff" href="videoteca.html#video-comida">Consultar la ficha en la Videoteca</a></p></div></details>
+  <div class="subtema-content"><details id="art-comida" class="aij-video-art"><summary>Comer barato en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Comer barato en Japón</h3><p>Compara los bentō de supermercados, platos de arroz y fideos de cadenas económicas, y menús de almuerzo. Busca ランチ (ranchi, almuerzo) y evita comprar más comida de la que necesitas.</p><p>En productos preparados con descuento, comprueba siempre la fecha de consumo y conservación.</p><p>El vídeo no está disponible públicamente. <a style="color:#ffffff" href="videoteca.html#video-comida">Consultar la ficha en la Videoteca</a></p></div></details>
 <Img src="Img/comer barato.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="comer barato en japon">
@@ -2743,7 +2743,7 @@ alt="comer barato en japon">
 
 <details class="subtema-card">
   <summary>🗑️ Basura y reciclaje</summary>
-  <div class="subtema-content"><details id="art-basura" class="aij-video-art"><summary>Basura y reciclaje</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Basura y reciclaje</h3><p>Separa según las categorías de tu municipio: combustible, no combustible, botellas PET, latas y vidrio, entre otras. Consulta las bolsas autorizadas, días, horarios y lugar de recogida; no son uniformes en Japón.</p><p>Para objetos voluminosos puede ser necesaria una reserva y pago. Si eres turista, pregunta en tu alojamiento dónde depositar los residuos.</p><p><a style="color:#8ed2ff" href="https://www.youtube.com/watch?v=DFV2dek6dcA" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#8ed2ff" href="videoteca.html#video-basura">← Videoteca</a></p></div></details>
+  <div class="subtema-content"><details id="art-basura" class="aij-video-art"><summary>Basura y reciclaje</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Basura y reciclaje</h3><p>Separa según las categorías de tu municipio: combustible, no combustible, botellas PET, latas y vidrio, entre otras. Consulta las bolsas autorizadas, días, horarios y lugar de recogida; no son uniformes en Japón.</p><p>Para objetos voluminosos puede ser necesaria una reserva y pago. Si eres turista, pregunta en tu alojamiento dónde depositar los residuos.</p><p><a style="color:#ffffff" href="https://www.youtube.com/watch?v=DFV2dek6dcA" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-basura">← Videoteca</a></p></div></details>
 <Img src="Img/basura.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="basura en japon">
@@ -2778,7 +2778,7 @@ alt="banos publicos en japon">
 
 <details class="subtema-card">
   <summary>🧺 Lavandería</summary>
-  <div class="subtema-content"><details id="art-lavanderia" class="aij-video-art"><summary>Lavanderías en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Lavanderías en Japón</h3><p>Busca コインランドリー (coin laundry). Revisa si la máquina lava, seca o hace ambas cosas. Consulta la carga máxima, si incluye detergente y los métodos de pago; respeta el tiempo de uso.</p><p>Comprueba las etiquetas de tu ropa antes de secar y retírala al acabar.</p><p><a style="color:#8ed2ff" href="https://www.facebook.com/reel/1147008981194629/" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en Facebook</a> · <a style="color:#8ed2ff" href="videoteca.html#video-lavanderia">← Videoteca</a></p></div></details>
+  <div class="subtema-content"><details id="art-lavanderia" class="aij-video-art"><summary>Lavanderías en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Lavanderías en Japón</h3><p>Busca コインランドリー (coin laundry). Revisa si la máquina lava, seca o hace ambas cosas. Consulta la carga máxima, si incluye detergente y los métodos de pago; respeta el tiempo de uso.</p><p>Comprueba las etiquetas de tu ropa antes de secar y retírala al acabar.</p><p><a style="color:#ffffff" href="https://www.facebook.com/reel/1147008981194629/" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en Facebook</a> · <a style="color:#ffffff" href="videoteca.html#video-lavanderia">← Videoteca</a></p></div></details>
 <Img src="Img/lavanderia.webp"
 style="width:100%;display:block;margin:0 auto;border-radius:18px;"
 alt="lavanderia en japon">
@@ -2853,17 +2853,17 @@ En Japón respeta las normas, mantén el orden y evita hacer ruido en espacios p
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
 <button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ↗ Compartir
 </button>
 
 <button onclick="mostrarGuardar()"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 • Guardar
 </button>
 
 <button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#ddd;color:#2a6edb;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
+style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
 ❤️ Apoyar
 </button>
 

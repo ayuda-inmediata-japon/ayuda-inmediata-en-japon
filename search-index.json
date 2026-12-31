@@ -3004,5 +3004,40 @@
       "雨晴海岸"
     ],
     "text": "Takaoka, Toyama: transporte, lugares, cultura, gastronomía, itinerario, festivales, precios, reservas y accesibilidad."
+  },
+  {
+    "title": "Kanazawa: Kenrokuen, castillo y Higashi Chaya",
+    "url": "turismo.html#ciudad-kanazawa",
+    "category": "Turismo",
+    "terms": [
+      "kanazawa",
+      "金沢",
+      "金沢市",
+      "kenrokuen",
+      "兼六園",
+      "omicho",
+      "近江町市場",
+      "higashi chaya",
+      "nagamachi",
+      "ishikawa"
+    ],
+    "text": "Jardín, cultura, cocina Kaga, transporte, tarifas, reservas y horarios de Año Nuevo."
+  },
+  {
+    "title": "Kaga: Yamashiro y Yamanaka Onsen",
+    "url": "turismo.html#ciudad-kaga",
+    "category": "Turismo",
+    "terms": [
+      "kaga",
+      "加賀",
+      "加賀市",
+      "yamashiro",
+      "山代温泉",
+      "yamanaka",
+      "山中温泉",
+      "kakusenkei",
+      "ishikawa"
+    ],
+    "text": "Baños termales, artesanía, mariscos, transporte, tarifas y alojamiento."
   }
 ]

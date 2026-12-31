@@ -157,3 +157,25 @@
     html body .aij-compact-links:not(.aij-cortina-rama){grid-template-columns:1fr!important}
   }
 }
+
+@media screen {
+  html body #inicio.hero #clima-en-japon > summary,
+  html body #inicio.hero #aij-videoteca-portada {
+    box-sizing:border-box!important;display:flex!important;align-items:center!important;
+    justify-content:flex-start!important;gap:8px!important;min-height:60px!important;
+    padding:8px 10px!important;background:#152a25!important;color:#f2fbf6!important;
+    border:1px solid #82ae9c!important;border-radius:12px!important;box-shadow:none!important;
+  }
+  html body #inicio.hero #clima-en-japon > summary .aij-tarjeta-texto,
+  html body #inicio.hero #aij-videoteca-portada .aij-tarjeta-texto,
+  html body #inicio.hero #clima-en-japon > summary strong,
+  html body #inicio.hero #aij-videoteca-portada strong {
+    color:#f2fbf6!important;-webkit-text-fill-color:#f2fbf6!important;
+    font-size:clamp(14px,2.1vw,16px)!important;line-height:1.25!important;
+  }
+  html body #inicio.hero #clima-en-japon > summary small,
+  html body #inicio.hero #aij-videoteca-portada small {
+    position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;
+    clip:rect(0,0,0,0)!important;white-space:nowrap!important;
+  }
+}

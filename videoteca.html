@@ -23,6 +23,14 @@
 #lista-videos{display:flex;align-items:center;min-height:48px;width:100%;margin-top:.6rem;padding:.5rem .9rem;border:1px solid #9ed4c5;border-radius:12px;background:#203b36;color:#eefbf6;font-weight:750;scroll-margin-top:1rem}
 </style><link rel="stylesheet" href="tarjetas-uniformes.css?v=128">
 <script src="tarjetas-uniformes.js?v=122" defer></script>
+<style id="videoteca-indice-az-css">
+.video-indice-az ul{list-style:none;padding:0;margin:10px 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.video-indice-az a{display:flex;align-items:center;min-height:46px;padding:8px 10px;background:#192f2b;border:1px solid #67958b;border-radius:9px;color:#e6f6ee;font-weight:750;line-height:1.28;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:2px}
+.video-indice-az a:hover,.video-indice-az a:focus-visible{border-color:#fbd18c}
+.video-volver-indice{display:inline-block;padding:8px 10px;text-decoration:underline;font-weight:700}
+#explorar-por-temas>summary{cursor:pointer;font-weight:800;color:#b8e4cf}
+@media(max-width:350px){.video-indice-az ul{grid-template-columns:1fr}}
+</style>
 </head><body>
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
 
@@ -38,8 +46,64 @@
 </section>
 <section id="indice-videos" aria-labelledby="titulo-indice-videos">
   <button type="button" id="volver-busqueda-videos" hidden>← Volver a buscar</button>
-  <h2 id="titulo-indice-videos" tabindex="-1">Índice de vídeos</h2>
-  <p>Elige un tema para ver sus vídeos y guías.</p>
+  <h2 id="titulo-indice-videos" tabindex="-1">Índice alfabético de vídeos y guías (A–Z)</h2>
+  <p>Toca un título para abrir su ficha.</p>
+  <nav class="video-indice-az" aria-label="Índice alfabético de vídeos y guías"><ul id="video-indice-az-lista">
+<li><a href="#video-basura">Basura y reciclaje Guía escrita</a></li>
+<li><a href="#video-comida">Comer barato en Japón Guía escrita</a></li>
+<li><a href="#video-inodoro-japones">¿Cómo descargo en Japón? Guía del inodoro japonés</a></li>
+<li><a href="#video-clinica-derivacion">Cómo ir a una clínica en Japón y cuándo se cobra el recargo</a></li>
+<li><a href="#video-cuenta">Cómo pedir la cuenta en japonés</a></li>
+<li><a href="#video-ambulancia">Cómo pedir una ambulancia en Japón · 119 Guía escrita</a></li>
+<li><a href="#video-konbini-01">Comprar en un konbini · N5, vídeo 1</a></li>
+<li><a href="#video-supermercados">Descuentos en supermercados Guía escrita</a></li>
+<li><a href="#video-primer-onsen">El error de tu primer onsen en Japón</a></li>
+<li><a href="#video-konbini">El konbini japonés · Onigiri, cajeros y servicios</a></li>
+<li><a href="#video-maletas">Enviar maletas de un hotel a otro (takkyūbin) Guía escrita</a></li>
+<li><a href="#video-farmacias">Farmacias en Japón · Dónde comprar medicamentos</a></li>
+<li><a href="#video-gabu-capitulo-1">Gabu · Capítulo 1 · ¡Gabu llegó a Japón!</a></li>
+<li><a href="#video-genkan">Genkan · Por qué se quitan los zapatos en Japón</a></li>
+<li><a href="#video-kamakura">Gran Buda de Kamakura · Templo Kōtoku-in</a></li>
+<li><a href="#video-hokkaido-47-capitulo-2">Hokkaidō · 3 festivales de nieve en un solo viaje (cap. 2)</a></li>
+<li><a href="#video-hokkaido-47">Hokkaidō · Prefectura 1 de 47</a></li>
+<li><a href="#video-japon-conde-nast">Japón en los Readers’ Choice Awards 2026</a></li>
+<li><a href="#video-documental-1">Japón que todavía no conoces · Episodio 1</a></li>
+<li><a href="#video-japon-sin-filtros">Japón sin filtros · El Japón que no sale en las postales</a></li>
+<li><a href="#video-cobros-abusivos-tokio">Japón sin filtros · Una copa gratis y cobros abusivos en Tokio</a></li>
+<li><a href="#video-documental-2">Kansai y Chūgoku · Japón que todavía no conoces, episodio 2</a></li>
+<li><a href="#video-kenrokuen">Kenrokuen, Kanazawa Guía escrita</a></li>
+<li><a href="#video-lavanderia">Lavanderías en Japón Guía escrita</a></li>
+<li><a href="#video-ciervos-nara">Los ciervos que saludan en Nara, Japón</a></li>
+<li><a href="#guia-manga-anime">Manga y anime en Japón · De una canción a un viaje</a></li>
+<li><a href="#video-miyajima">Miyajima · El torii de Itsukushima Guía escrita</a></li>
+<li><a href="#video-fuji">Monte Fuji Guía escrita</a></li>
+<li><a href="#video-nikko">Nikkō · Santuarios, bosques y esculturas Guía escrita</a></li>
+<li><a href="#video-okinawa">Okinawa · Acuario Churaumi y cueva Gyokusendō</a></li>
+<li><a href="#video-pedir-ayuda-08">Pedir ayuda con amabilidad · N5, vídeo 8</a></li>
+<li><a href="#video-restaurante-03">Pedir comida en un restaurante · N5, vídeo 3</a></li>
+<li><a href="#video-calentar-bento-07">Pedir que calienten el bentō · N5, vídeo 7</a></li>
+<li><a href="#video-pedir-uno-mas-06">Pedir uno más en un matsuri · N5, vídeo 6</a></li>
+<li><a href="#video-billetera-koban">¿Perdiste tu billetera en Japón? El kōban y el 110</a></li>
+<li><a href="#video-policia">Policía en Japón · 110, 119, #9110 y accidentes</a></li>
+<li><a href="#video-donde-esta-05">Preguntar dónde está un lugar · N5, vídeo 5</a></li>
+<li><a href="#video-precios-04">Preguntar el precio en japonés · N5, vídeo 4</a></li>
+<li><a href="#video-presentacion">Presentación · Ayuda Inmediata en Japón</a></li>
+<li><a href="#video-terremoto">Qué hacer durante un terremoto en Japón · Tasukete</a></li>
+<li><a href="#video-estacion">Qué hacer si te pierdes en una estación Guía escrita</a></li>
+<li><a href="#video-saludos-02">Saludos de cada día · N5, vídeo 2</a></li>
+<li><a href="#video-propinas-japon">¿Se deja propina en Japón? El kokorozuke</a></li>
+<li><a href="#video-seguro-nacional-salud">Seguro Nacional de Salud en Japón · Kokumin Kenkō Hoken</a></li>
+<li><a href="#video-shikoku-kyushu-okinawa">Shikoku, Kyūshū y Okinawa · Japón que todavía no conoces, episodio 3</a></li>
+<li><a href="#video-sumimasen">Sumimasen: una palabra muy útil</a></li>
+<li><a href="#video-ic">Tarjetas IC y la luz roja Guía escrita</a></li>
+<li><a href="#video-nozomi-reservas">¿Te quedas sin viajar en el Nozomi? · Reservas de fin de año</a></li>
+<li><a href="#video-tramites-municipales">Trámites en el ayuntamiento · Registrar o cambiar tu domicilio</a></li>
+<li><a href="#video-tren-cancelado-nieve">¿Tu tren se canceló por la nieve en Japón?</a></li>
+<li><a href="#video-vivir-sin-japones">Vivir en Japón sin hablar japonés · El precio de no comprender</a></li>
+<li><a href="#video-clinicas-ano-nuevo">Vivir mejor en Japón · ¿Clínica cerrada en Año Nuevo?</a></li>
+  </ul></nav>
+  <details id="explorar-por-temas" class="category"><summary>Explorar por temas</summary>
+
 <details class="category"><summary><span class="category-title">Conoce la guía</span></summary>
 <details class="video-entry" id="video-presentacion" data-search="presentación de Ayuda Inmediata en Japón vídeo de presentación guía gratuita para vivir y viajar por Japón conocer la guía">
   <summary><span class="video-title">Presentación · Ayuda Inmediata en Japón</span></summary>
@@ -778,7 +842,10 @@
   <h4>Guía práctica</h4>
 <ol><li><strong>Durante el temblor.</strong> Dentro, protege la cabeza y aléjate de cristales y muebles que puedan caer cuando sea posible moverte con seguridad. Evita salir corriendo. En la calle, mantente lejos de muros, letreros y fachadas.</li><li><strong>Evacuación en la costa.</strong> Si sientes un temblor fuerte, uno prolongado o recibes una alerta de tsunami, dirígete a terreno alto o a un punto de evacuación señalizado en cuanto puedas moverte. Permanece en un lugar seguro hasta que se levante la alerta.</li><li><strong>Después.</strong> Cuando cese el temblor, comprueba que la salida esté libre si es seguro hacerlo. Si hay que evacuar, ve a pie por la ruta indicada y sigue las instrucciones del personal o las autoridades. Sigue los avisos oficiales y prepárate para réplicas. Si hace falta una ambulancia o hay un incendio, llama al <strong>119</strong> e indica tu ubicación. Para pedir ayuda a alguien cerca, puedes decir <span lang="ja">助けてください</span> (<i>Tasukete kudasai</i>), «Por favor, ayúdeme».</li></ol><p><a href="https://www.jma.go.jp/jma/kishou/books/eqtsunami_guidance/index.html" target="_blank" rel="noopener noreferrer">Agencia Meteorológica de Japón: folleto en español</a> · <a href="https://www.jnto.go.jp/safety-tips/eng/emergency/earthquake/e04.html" target="_blank" rel="noopener noreferrer">Qué hacer en un alojamiento (JNTO)</a> · <a href="https://www.japan.travel/es/plan/emergencies/" target="_blank" rel="noopener noreferrer">Orientación de JNTO en español</a> · <a href="index.html#ayuda-terremoto">Guía del sitio sobre terremotos</a></p>
   <p>Falta verificar el enlace directo del clip en Instagram.</p>
-</details></details></section>
+</details></details>
+  <p><a class="video-volver-indice" href="#indice-videos">← Volver al índice alfabético</a></p>
+</details>
+</section>
 <footer>Ayuda Inmediata en Japón · Guía gratuita en español<details id="videoteca-redes" data-aij-cortina-excluir><summary>Canales oficiales y privacidad</summary>
 <nav class="links" aria-label="Canales oficiales de Ayuda Inmediata en Japón"><a href="https://www.youtube.com/@AyudaInmediataJapon" target="_blank" rel="noopener noreferrer">Canal de YouTube</a><a href="https://www.tiktok.com/@ayudainmediataenjp" target="_blank" rel="noopener noreferrer">Perfil de TikTok</a><a href="https://www.instagram.com/ayudainmediataenjp/" target="_blank" rel="noopener noreferrer">Perfil de Instagram</a></nav><details id="medicion-opcional" class="medicion-opcional">
   <summary>Privacidad y medición de visitas</summary>
@@ -800,6 +867,29 @@
     const label=q(':scope > summary .video-availability',card)?.textContent.trim()||'';
     return {card,title,cat,label,terms:norm([title,cat,label,card.dataset.search||''].join(' '))};
   });
+  // El índice se reconstruye desde las fichas para incluir futuras publicaciones.
+  const azList=q('#video-indice-az-lista');
+  function displayTitle(t){
+    const m=t.match(/^N5 · Video (\d+) · (.+)$/i);
+    if(m)return m[2]+' · N5, vídeo '+m[1];
+    if(t.startsWith('Capítulo 1 ·')&&t.includes('Gabu'))return 'Gabu · '+t;
+    return t;
+  }
+  const sortKey=t=>norm(t).replace(/^[¿¡\s]+/,'');
+  if(azList){
+    const ordered=cards.map(x=>({id:x.card.id,title:displayTitle(x.title)}))
+      .sort((a,b)=>sortKey(a.title).localeCompare(sortKey(b.title),'es',{numeric:true,sensitivity:'base'}));
+    const fragment=doc.createDocumentFragment();
+    for(const item of ordered){
+      const li=doc.createElement('li'),a=doc.createElement('a');
+      a.href='#'+item.id;a.textContent=item.title;li.append(a);fragment.append(li);
+    }
+    azList.replaceChildren(fragment);
+  }
+  for(const x of cards){
+    const a=doc.createElement('a');a.className='video-volver-indice';
+    a.href='#indice-videos';a.textContent='← Volver al índice alfabético';x.card.append(a);
+  }
   function filter(){
     const words=norm(field.value).trim().split(/\s+/).filter(Boolean);
     output.replaceChildren();
@@ -822,6 +912,7 @@
     const target=targetFromHash();
     if(!target||!index.contains(target)){view('home');return;}
     view('index');
+    if(target===index){const topics=q('#explorar-por-temas');if(topics)topics.open=false;}
     for(let node=target;node&&node!==index;node=node.parentElement){if(node.tagName==='DETAILS')node.open=true;}
     if(target!==index)requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
   }

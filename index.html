@@ -1190,6 +1190,8 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #aij-temas-relacionados .aij-llegada-tarjeta-cuerpo p{margin:6px 0;line-height:1.45}
 #aij-temas-relacionados .aij-llegada-tarjeta-cuerpo .aij-conexion{margin-top:8px;background:#102b27}
 </style>
+<link rel="stylesheet" href="tarjetas-uniformes.css?v=122">
+<script src="tarjetas-uniformes.js?v=122" defer></script>
 </head>
 
 <body>
@@ -1218,7 +1220,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
 </section>
 <nav id="aij-accesos-portada" class="aij-portada-principal" aria-label="Temas principales">
-  <a class="aij-tarjeta-principal japanese" href="japones.html#jpn-entrada"><span class="aij-tarjeta-icono" aria-hidden="true">あ</span><span class="aij-tarjeta-texto"><strong>Aprende japonés</strong><small>Práctica, lectura y JLPT</small></span></a>
+  <a class="aij-tarjeta-principal japanese" href="japones.html"><span class="aij-tarjeta-icono" aria-hidden="true">あ</span><span class="aij-tarjeta-texto"><strong>Aprende japonés</strong><small>Práctica, lectura y JLPT</small></span></a>
   <a class="aij-tarjeta-principal" href="planifica.html"><span class="aij-tarjeta-icono" aria-hidden="true">🧳</span><span class="aij-tarjeta-texto"><strong>Planifica tu viaje</strong><small>Visa, presupuesto y requisitos</small></span></a>
   <a id="aij-llegada-destacada" class="aij-tarjeta-principal " href="#ayuda-llegada"><span class="aij-tarjeta-icono" aria-hidden="true">✈️</span><span class="aij-tarjeta-texto"><strong>Llegada a Japón</strong><small>Aeropuerto, aduana y dinero</small></span></a>
   <a class="aij-tarjeta-principal " href="#transporte-y-alojamiento"><span class="aij-tarjeta-icono" aria-hidden="true">🚆</span><span class="aij-tarjeta-texto"><strong>Transporte y alojamiento</strong><small>Bus, tren, taxi y hoteles</small></span></a>
@@ -2118,7 +2120,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function restaurarPantalla() {
     const id = location.hash.slice(1) || 'inicio';
     if (id === 'aprende-japones' || id === 'pantallaAprende') {
-      location.replace('japones.html#jpn-entrada');
+      location.replace('japones.html');
       return;
     }
     if (id === 'turismo-en-japon' || id === 'pantallaTurismoGuia') {

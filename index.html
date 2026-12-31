@@ -1180,17 +1180,8 @@ details.subtema-card, #resultado, #resultadoContent > section,
  }
 }
 </style>
-<style id="aij-llegada-fichas-compactas">
-#aij-temas-relacionados .aij-llegada-tarjeta{min-width:0;border:1px solid #658c72;border-radius:12px;background:#1c3a2b;color:#fff;overflow:hidden}
-#aij-temas-relacionados .aij-llegada-tarjeta > summary{box-sizing:border-box;min-height:46px;padding:10px 12px;cursor:pointer;font-size:1rem;font-weight:700;line-height:1.3}
-#aij-temas-relacionados .aij-llegada-tarjeta > summary:focus-visible{outline:3px solid #ffd08a;outline-offset:-3px}
-#aij-temas-relacionados .aij-llegada-tarjeta[open]{grid-column:1 / -1}
-#aij-temas-relacionados .aij-llegada-tarjeta-cuerpo{padding:0 12px 12px}
-#aij-temas-relacionados .aij-llegada-tarjeta-cuerpo img{display:block;width:100%;max-width:520px;height:auto;border-radius:9px;margin:4px auto 8px}
-#aij-temas-relacionados .aij-llegada-tarjeta-cuerpo p{margin:6px 0;line-height:1.45}
-#aij-temas-relacionados .aij-llegada-tarjeta-cuerpo .aij-conexion{margin-top:8px;background:#102b27}
-</style>
-<link rel="stylesheet" href="tarjetas-uniformes.css?v=126">
+
+<link rel="stylesheet" href="tarjetas-uniformes.css?v=127">
 <script src="tarjetas-uniformes.js?v=122" defer></script>
 </head>
 
@@ -1898,7 +1889,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261231-contraste-121"></script>
+  <script src="app.js?v=20261231-llegada-127"></script>
 
   <!-- Service Worker -->
   <script>
@@ -2205,6 +2196,8 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(!content.querySelector('#aij-temas-relacionados')){
    const heading=content.querySelector('h2');if(!heading)return;
    const id=heading.id;
+   // Las seis fichas de llegada están integradas en sus temas, no como otro bloque duplicado.
+   if(id==='llegada-japon'){content.querySelector('#aij-temas-relacionados')?.remove();return;}
    const related={
     'llegada-japon':['taxi','trenes','enviar-maletas','sim-internet','check-in','cambio-dinero'],
     transporte:['enviar-maletas','transporte-hotel','llegar-hotel','cajeros'],
@@ -2222,32 +2215,12 @@ document.addEventListener('DOMContentLoaded',()=>{
     const title=document.createElement('h3');title.textContent='También puede servirte';box.appendChild(title);
    } else box.setAttribute('aria-label','Accesos de llegada');
    const grid=document.createElement('div');grid.className='aij-conexiones-grid';
-   const fichasLlegada={
-    taxi:['Img/llegada11.webp','Busca una parada oficial de taxis y muestra la dirección del destino. La puerta trasera suele abrirse automáticamente. Compara el coste con tren o autobús.'],
-    trenes:['Img/tren.webp','Comprueba el nombre de la estación, la línea, el sentido y el andén. Si dudas, enseña tu destino al personal antes de subir.'],
-    'enviar-maletas':['Img/llegada10.webp','Pregunta en recepción si el alojamiento acepta entregas y confirma la dirección y fecha antes de enviar la maleta. También puedes consultar una oficina de recogida.'],
-    'sim-internet':['Img/llegada8.webp','Comprueba si tu teléfono admite eSIM y está desbloqueado. Compara cobertura, datos y duración; guarda la dirección del alojamiento antes de salir.'],
-    'check-in':['Img/llegada14.webp','Revisa la hora de entrada y salida y ten a mano tu reserva. Confirma con el alojamiento qué documentación solicita y avisa si llegarás tarde.'],
-    'cambio-dinero':['Img/llegada9.webp','Compara el importe final y las comisiones al cambiar dinero o retirar efectivo. Lleva algo de yenes para lugares que no acepten tarjeta.']
-   };
    keys.forEach(key=>{
     const href=(validSource?'?desde='+source+'&volver='+safeAnchor:'')+'#ayuda-'+key;
-    const ficha=id==='llegada-japon'&&fichasLlegada[key];
-    if(!ficha){
-     const a=document.createElement('a');a.className='aij-conexion';a.href=href;a.textContent=routes[key][2];grid.appendChild(a);return;
-    }
-    const d=document.createElement('details');d.className='aij-llegada-tarjeta';
-    const summary=document.createElement('summary');summary.textContent=routes[key][2];d.appendChild(summary);
-    const body=document.createElement('div');body.className='aij-llegada-tarjeta-cuerpo';
-    const img=document.createElement('img');img.src=ficha[0];img.alt=routes[key][2].replace(/^\\S+\\s*/,'');img.loading='lazy';img.decoding='async';body.appendChild(img);
-    const p=document.createElement('p');p.textContent=ficha[1];body.appendChild(p);
-    const a=document.createElement('a');a.className='aij-conexion';a.href=href;a.textContent='Abrir guía completa';a.setAttribute('aria-label','Abrir guía completa: '+routes[key][2]);body.appendChild(a);
-    d.appendChild(body);grid.appendChild(d);
+    const a=document.createElement('a');a.className='aij-conexion';a.href=href;a.textContent=routes[key][2];grid.appendChild(a);
    });
    box.appendChild(grid);
-   const arrivalVisual=id==='llegada-japon'?content.querySelector('#lamina-llegada'):null;
-   if(arrivalVisual)arrivalVisual.insertAdjacentElement('afterend',box);
-   else content.appendChild(box);
+   content.appendChild(box);
   }
  }
  function openRoute(){

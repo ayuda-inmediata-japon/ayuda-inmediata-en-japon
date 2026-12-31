@@ -1,7 +1,7 @@
 /* Índices compactos: no modifica textos, destinos ni contenido de lectura. */
 (() => {
   'use strict';
-  const menuSelector = 'details.jpn-indice-panel,details.turismo-tarjeta,details.planifica-tarjeta,details.category,details.provider,details.video-entry,section > details,details.aij-noticias-tema,details.aij-llegada-tarjeta,details.aij-cortina-ficha,nav > details';
+  const menuSelector = (location.pathname.endsWith('/vida-tramites.html') ? 'section > details,' : '') + 'details.jpn-indice-panel,details.turismo-tarjeta,details.planifica-tarjeta,details.category,details.provider,details.video-entry,details.aij-noticias-tema,details.aij-llegada-tarjeta,details.aij-cortina-ficha,nav > details';
   const linkGroups = '#aij-accesos-portada,.jpn-accesos-principales,.turismo-atajos-portada,.cards-wrap,.index';
   const iconFor = text => {
     const t=text.toLocaleLowerCase('es');

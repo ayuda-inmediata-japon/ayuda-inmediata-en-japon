@@ -1197,7 +1197,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
 <div id="aij-global-status" role="status" aria-live="polite"></div><div id="aij-global-results"></div>
 </section>
 <nav id="aij-accesos-portada" class="aij-portada-principal" aria-label="Temas principales">
-  <a class="aij-tarjeta-principal japanese" href="#aprende-japones"><span class="aij-tarjeta-icono" aria-hidden="true">あ</span><span class="aij-tarjeta-texto"><strong>Aprende japonés</strong><small>Práctica, lectura y JLPT</small></span></a>
+  <a class="aij-tarjeta-principal japanese" href="japones.html#jpn-entrada"><span class="aij-tarjeta-icono" aria-hidden="true">あ</span><span class="aij-tarjeta-texto"><strong>Aprende japonés</strong><small>Práctica, lectura y JLPT</small></span></a>
   <a id="aij-llegada-destacada" class="aij-tarjeta-principal " href="#ayuda-llegada"><span class="aij-tarjeta-icono" aria-hidden="true">✈️</span><span class="aij-tarjeta-texto"><strong>Llegada a Japón</strong><small>Aeropuerto, aduana y dinero</small></span></a>
   <a class="aij-tarjeta-principal " href="#transporte-y-alojamiento"><span class="aij-tarjeta-icono" aria-hidden="true">🚆</span><span class="aij-tarjeta-texto"><strong>Transporte y alojamiento</strong><small>Bus, tren, taxi y hoteles</small></span></a>
   <a class="aij-tarjeta-principal " href="#turismo-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🗾</span><span class="aij-tarjeta-texto"><strong>Turismo</strong><small>Destinos, reservas y rutas</small></span></a>
@@ -2097,7 +2097,11 @@ document.addEventListener('DOMContentLoaded', function () {
   window.aijMostrarPantalla = mostrar;
   function restaurarPantalla() {
     const id = location.hash.slice(1) || 'inicio';
-    const agrupadas = {'aprende-japones':'pantallaAprende','transporte-y-alojamiento':'pantallaMovilidad','turismo-en-japon':'pantallaTurismoGuia'};
+    if (id === 'aprende-japones' || id === 'pantallaAprende') {
+      location.replace('japones.html#jpn-entrada');
+      return;
+    }
+    const agrupadas = {'transporte-y-alojamiento':'pantallaMovilidad','turismo-en-japon':'pantallaTurismoGuia'};
     if (agrupadas[id]) { mostrar(agrupadas[id], false); return; }
     if (id === 'tarjetas-de-ayuda' || id === 'vida-diaria-en-japon') {
       if (id === 'tarjetas-de-ayuda') history.replaceState(history.state, '', '#vida-diaria-en-japon');

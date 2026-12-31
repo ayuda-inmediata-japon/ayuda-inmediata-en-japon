@@ -1087,6 +1087,13 @@ details.subtema-card, #resultado, #resultadoContent > section,
  #inicio.hero #aij-accesos-portada .aij-tarjeta-icono{font-size:1.2rem!important}
 }
 </style>
+<style id="aij-videoteca-portada">
+#inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-videoteca-destacada{
+ grid-column:1 / -1!important;grid-row:auto!important;justify-self:stretch!important;
+ min-height:52px!important;justify-content:center!important;
+}
+#inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-videoteca-destacada .aij-tarjeta-texto{display:flex!important;align-items:baseline;gap:4px 9px;flex-wrap:wrap}
+</style>
 </head>
 
 <body>
@@ -1121,8 +1128,9 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <a class="aij-tarjeta-principal " href="#turismo-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🗾</span><span class="aij-tarjeta-texto"><strong>Turismo</strong><small>Destinos, reservas y rutas</small></span></a>
   <a id="aij-abrir-tarjetas" class="aij-tarjeta-principal " href="#vida-diaria-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🏠</span><span class="aij-tarjeta-texto"><strong>Vida diaria</strong><small>Trámites, vivienda y trabajo</small></span></a>
   <a class="aij-tarjeta-principal emergency" href="#ayuda-emergencias"><span class="aij-tarjeta-icono" aria-hidden="true">🚨</span><span class="aij-tarjeta-texto"><strong>Emergencias</strong><small>Hospital, ambulancia y policía</small></span></a>
+  <a class="aij-tarjeta-principal aij-videoteca-destacada" href="videoteca.html"><span class="aij-tarjeta-icono" aria-hidden="true">🎬</span><span class="aij-tarjeta-texto"><strong>Videoteca</strong><small>Videos y guías de Ayuda Inmediata en Japón</small></span></a>
 </nav>
-<nav class="aij-portada-secundaria" aria-label="Más recursos"><a href="noticias.html">📰 Noticias útiles</a><a href="videoteca.html">🎬 Videoteca</a></nav>
+<nav class="aij-portada-secundaria" aria-label="Más recursos"><a href="noticias.html">📰 Noticias útiles</a></nav>
 
 <details id="clima-en-japon" class="aij-home-disclosure">
   <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>

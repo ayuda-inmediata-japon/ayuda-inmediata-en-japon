@@ -32,3 +32,8 @@
   }
   @media(max-width:300px){.aij-menu-grid:not(.aij-cortina-rama),.aij-compact-links:not(.aij-cortina-rama){grid-template-columns:1fr!important}}
 }
+
+@media screen {
+  .jpn-accesos-principales.aij-compact-links{grid-auto-rows:auto!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .jpn-accesos-principales > #practica-interactiva{height:auto!important}
+}

@@ -1060,6 +1060,32 @@ details.subtema-card, #resultado, #resultadoContent > section,
 }
 @media(max-width:340px){#inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal a{padding:5px!important}#inicio #aij-accesos-portada .aij-tarjeta-icono{font-size:1.1rem!important}}
 </style>
+<style id="aij-portada-cuadricula-final">
+/* La vista del índice comparte clases con la portada: fijar la cuadrícula solo en estos accesos. */
+#inicio.hero #aij-accesos-portada.aij-portada-principal{
+ display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ grid-auto-flow:row!important;grid-auto-rows:1fr!important;align-items:stretch!important;
+ justify-items:stretch!important;width:100%!important;max-width:560px!important;
+ gap:8px!important;margin:5px auto!important;box-sizing:border-box!important;
+}
+#inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ justify-content:flex-start!important;gap:7px!important;width:100%!important;max-width:none!important;
+ min-width:0!important;min-height:64px!important;height:auto!important;margin:0!important;
+ padding:8px!important;border:1px solid #86b5a9!important;border-radius:12px!important;
+ background:#102b27!important;color:#fff!important;text-align:left!important;text-decoration:none!important;
+ box-sizing:border-box!important;white-space:normal!important;
+}
+#inicio.hero #aij-accesos-portada .aij-tarjeta-texto{min-width:0!important;display:block!important;overflow-wrap:normal!important}
+#inicio.hero #aij-accesos-portada .aij-tarjeta-texto strong{display:block!important;font-size:clamp(.92rem,2.6vw,1.05rem)!important;line-height:1.18!important;font-weight:800!important}
+#inicio.hero #aij-accesos-portada .aij-tarjeta-texto small{display:block!important;font-size:clamp(.72rem,2.2vw,.82rem)!important;line-height:1.22!important;font-weight:600!important;color:#cce5dc!important;margin-top:3px!important}
+#inicio.hero #aij-accesos-portada .aij-tarjeta-icono{flex:0 0 auto!important;font-size:1.4rem!important;line-height:1!important}
+@media(max-width:600px){
+ #inicio.hero #aij-accesos-portada.aij-portada-principal{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+ #inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal{min-height:58px!important;padding:6px!important;gap:5px!important}
+ #inicio.hero #aij-accesos-portada .aij-tarjeta-icono{font-size:1.2rem!important}
+}
+</style>
 </head>
 
 <body>

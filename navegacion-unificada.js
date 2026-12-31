@@ -8,7 +8,7 @@
     if(!search) {
       search=d.createElement('a');search.id='aij-return-search';
       search.href=new URL('index.html?buscar=1#inicio',location.href).href;
-      search.textContent='Volver al buscador';body.append(search);
+      search.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Buscador</span>';body.append(search);
     }
     if(search.parentElement!==body)body.append(search);
     const top=d.createElement('button');top.id='aij-go-top';top.type='button';
@@ -32,15 +32,20 @@
     // En móvil, dos controles pequeños en una sola fila dejan libre la lectura.
     search.setAttribute('aria-label','Volver al buscador de toda la guía');
     search.title='Volver al buscador';
-    search.querySelector('span')?.classList.add('aij-nav-label');
+    const searchLabel=search.querySelector('span')||search.appendChild(d.createElement('span'));
+    searchLabel.textContent='Buscador';searchLabel.classList.add('aij-nav-label');
     const compact=d.createElement('style');
     compact.textContent=[
       'html body > #aij-return-search[data-aij-oculto="true"]{display:none!important}',
-      'html body > #aij-go-top svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
-      '@media(max-width:600px){html body > #aij-return-search,html body > #aij-go-top{width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;border-radius:50%!important;bottom:max(10px,env(safe-area-inset-bottom,0px))!important;box-shadow:0 2px 7px #0004!important}html body > #aij-go-top{right:calc(max(10px,env(safe-area-inset-right,0px)) + 50px)!important}html body > #aij-return-search{right:max(10px,env(safe-area-inset-right,0px))!important}html body > :is(#aij-return-search,#aij-go-top) .aij-nav-label{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}html{scroll-padding-bottom:64px!important}html body .aij-regreso-espacio{min-height:60px!important}}',
-      '@media print{html body > #aij-return-search,html body > #aij-go-top{display:none!important}}'
+      'html body > :is(#aij-return-search,#aij-go-top) svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}',
+      'html body > :is(#aij-return-search,#aij-go-top) .aij-nav-label{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip-path:none!important;white-space:nowrap!important;color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      'html{scroll-padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))!important}',
+      'html body > .aij-nav-reserva-espacio{display:block!important;height:calc(112px + env(safe-area-inset-bottom,0px))!important;clear:both;pointer-events:none}',
+      '@media(max-width:600px){html body > #aij-return-search,html body > #aij-go-top{width:auto!important;height:44px!important;min-height:44px!important;padding:8px 10px!important;border-radius:24px!important;bottom:calc(max(10px,env(safe-area-inset-bottom,0px)))!important;box-shadow:0 2px 7px #0005!important;font-size:14px!important}html body > #aij-go-top{right:calc(max(10px,env(safe-area-inset-right,0px)) + 118px)!important}html body > #aij-return-search{right:max(10px,env(safe-area-inset-right,0px))!important}html{scroll-padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))!important}html body > .aij-nav-reserva-espacio{height:calc(64px + env(safe-area-inset-bottom,0px))!important}}',
+      '@media print{html body > #aij-return-search,html body > #aij-go-top,html body > .aij-nav-reserva-espacio{display:none!important}}'
     ].join('');
     d.head.append(compact);
+    const breathingRoom=d.createElement('div');breathingRoom.className='aij-nav-reserva-espacio';breathingRoom.setAttribute('aria-hidden','true');body.append(breathingRoom);
     const visible=el=>!!el && !!el.getClientRects().length && getComputedStyle(el).visibility!=='hidden' && getComputedStyle(el).display!=='none';
     const firstVisible=sel=>Array.from(d.querySelectorAll(sel)).find(visible);
     function target() {

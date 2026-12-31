@@ -1247,6 +1247,17 @@ details.subtema-card, #resultado, #resultadoContent > section,
   }
 }
 </style>
+<style id="vida-diaria-unificada">
+#pantallaVidaDiaria .aij-vida-grid{align-items:start}
+#pantallaVidaDiaria .aij-vida-grid > details.aij-vida-tarjeta{min-width:0;border:1px solid #86b5a9;border-radius:12px;background:#102b27;color:#fff;overflow:hidden}
+#pantallaVidaDiaria .aij-vida-grid > details.aij-vida-tarjeta > summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:9px 10px;font-weight:750;cursor:pointer;list-style:none;line-height:1.25}
+#pantallaVidaDiaria .aij-vida-grid > details.aij-vida-tarjeta > summary::after{content:"⌄";color:#b4e3cd;flex:none}
+#pantallaVidaDiaria .aij-vida-grid > details[open].aij-vida-tarjeta{grid-column:1/-1}
+#pantallaVidaDiaria .aij-vida-contenido,#pantallaVidaDiaria .aij-vida-subtema > div{padding:10px 12px;background:#0c1d19;line-height:1.5}
+#pantallaVidaDiaria .aij-vida-subtema{margin:8px 0;border:1px solid #658d7e;border-radius:9px;overflow:hidden}
+#pantallaVidaDiaria .aij-vida-subtema > summary{padding:8px 10px;cursor:pointer;font-weight:700}
+#pantallaVidaDiaria .aij-vida-grid details a{display:inline!important;min-height:0!important;padding:0!important;border:0!important;background:none!important;color:#b5f0d9!important;text-decoration:underline!important;font-size:inherit!important;font-weight:600!important}
+</style>
 </head>
 
 <body>
@@ -1349,17 +1360,170 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <section class="panel">
     <h1 tabindex="-1">🏠 Vida diaria en Japón</h1>
     <p>Elige un tema para abrir solo la información que necesitas.</p>
-    <nav class="aij-vida-grid" aria-label="Temas de vida diaria">
-      <a data-vida-tema href="#ayuda-tramites"><span aria-hidden="true">📄</span> Trámites <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-servicios"><span aria-hidden="true">🧰</span> Servicios <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-alojamiento"><span aria-hidden="true">🏡</span> Vivienda <span aria-hidden="true">›</span></a>
-      <a href="seguros.html"><span aria-hidden="true">🛡️</span> Seguros <span aria-hidden="true">›</span></a>
-      <a href="trabajo.html"><span aria-hidden="true">💼</span> Trabajo y empleo <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-policia"><span aria-hidden="true">🚓</span> Policía <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-salud"><span aria-hidden="true">🏥</span> Salud <span aria-hidden="true">›</span></a>
-      <a data-vida-tema href="#ayuda-vida-diaria"><span aria-hidden="true">🏠</span> Vida cotidiana <span aria-hidden="true">›</span></a>
-      <a href="noticias.html"><span aria-hidden="true">📰</span> Noticias útiles <span aria-hidden="true">›</span></a>
-    </nav>
+    <div class="aij-vida-grid" data-aij-no-compactar aria-label="Temas de vida diaria">
+<details class="aij-vida-tarjeta"><summary>📄 Trámites</summary><div class="aij-vida-contenido"><p>Consulta la guía de documentos, registro de domicilio, certificados, impuestos y servicios cotidianos. Los requisitos cambian según municipio y situación.</p><p class="aij-guia-fuentes"><a data-vida-tema href="#ayuda-tramites">Trámites completos</a> · <a data-vida-tema href="#ayuda-servicios">Servicios</a> · <a href="vida-tramites.html">Vida y trámites</a></p><details class="aij-vida-subtema"><summary>💴 Impuestos y declaraciones</summary><div class="subtema-content"><p>Shiminzei, Jūminzei, Shotokuzei, propiedad, Kakutei Shinkoku, Nenmatsu Chōsei, deducciones y devoluciones.</p><p><a href="vida-tramites.html#impuestos">📖 Consultar requisitos, documentos, costos y trámites</a></p></div></details><details class="aij-vida-subtema"><summary>🏛️ Certificados municipales</summary><div class="subtema-content"><p>Jūminhyō, Kazei, Nōzei, Inkan, certificados de ingresos y más.</p><p><a href="vida-tramites.html#certificados">📖 Consultar requisitos, documentos, costos y trámites</a></p></div></details><details class="aij-vida-subtema"><summary>🤝 Ayudas sociales y familiares</summary><div class="subtema-content"><p>Seikatsu Hogo, asistencia de alquiler, hijos, escuela y reducción de cuotas.</p><p><a href="vida-tramites.html#ayudas-sociales">📖 Consultar requisitos, documentos, costos y trámites</a></p></div></details><details class="aij-vida-subtema"><summary>🚘 Licencia de conducir y convenios internacionales</summary><div class="subtema-content"><p>Obtener licencia japonesa, canje, permiso internacional y países reconocidos.</p><p><a href="vida-tramites.html#licencias">📖 Consultar requisitos, documentos, costos y trámites</a></p></div></details></div></details>
+<a data-vida-tema href="#ayuda-servicios"><span aria-hidden="true">🧰</span> Servicios <span aria-hidden="true">›</span></a>
+<details class="aij-vida-tarjeta"><summary>🏡 Vivienda</summary><div class="aij-vida-contenido"><img loading="lazy" decoding="async" src="Img/direccion.webp" alt="Registro de domicilio" style="width:100%;max-width:440px;height:auto;border-radius:12px;"><p>Para alquilar una vivienda, compara coste mensual, gastos iniciales, condiciones de contrato y acceso al transporte. Pregunta qué seguro exige el contrato y qué cobertura tienes. Para seguro de salud, consulta el sistema correspondiente a tu situación.</p><p class="aij-guia-fuentes"><a data-vida-tema href="#ayuda-alojamiento">Alojamiento y vivienda</a> · <a href="seguros.html">Guía de seguros</a> · <a data-vida-tema href="#ayuda-tramites">Seguro de salud y trámites</a></p><p><a data-vida-tema href="#ayuda-alojamiento">Abrir guía de vivienda y alojamiento</a></p></div></details>
+<a href="seguros.html"><span aria-hidden="true">🛡️</span> Seguros <span aria-hidden="true">›</span></a>
+<details class="aij-vida-tarjeta"><summary>💼 Trabajo y empleo</summary><div class="aij-vida-contenido"><p>Consulta la guía de empleo, contratos y documentos laborales. Si eres residente extranjero, verifica que tu estatus permita la actividad antes de aceptar un trabajo y consulta a la autoridad competente si hay dudas.</p><p class="aij-guia-fuentes"><a href="trabajo.html">Trabajo y empleo en Japón</a> · <a data-vida-tema href="#ayuda-tramites">Documentos y certificados</a></p><details class="aij-vida-subtema"><summary>💼 Documentos laborales y desempleo</summary><div class="subtema-content"><p>Certificados de trabajo y cese, Rishokuhyō, Gensen y nóminas.</p><p><a href="vida-tramites.html#documentos-trabajo">📖 Consultar requisitos, documentos, costos y trámites</a></p></div></details></div></details>
+<details class="aij-vida-tarjeta"><summary>🚓 Policía</summary><div class="aij-vida-contenido"><p>Para consultas no urgentes puedes acudir a un kōban; ante peligro inmediato llama al 110. Para el trayecto al trabajo o estudios, revisa si conviene una tarjeta IC o un abono de la ruta habitual. Consulta si tu bus o tren acepta la tarjeta y qué condiciones tiene el abono.</p><p class="aij-guia-fuentes"><a data-vida-tema href="#ayuda-policia">Guía completa de Policía</a> · <a data-vida-tema href="#ayuda-transporte">Transporte y tarjetas IC</a> · <a href="https://www.pasmo.co.jp/en/use/" target="_blank" rel="noopener noreferrer">PASMO · condiciones ↗</a></p></div></details>
+<details class="aij-vida-tarjeta"><summary>🏥 Salud</summary><div class="aij-vida-contenido"><p><a data-vida-tema href="#ayuda-salud">Abrir guía de salud</a></p><details class="aij-vida-subtema"><summary>🏥 Beneficios médicos y devoluciones</summary><div class="subtema-content"><p>Operaciones, gastos elevados, deducción médica, incapacidad, maternidad y ayudas municipales.</p><p><a href="vida-tramites.html#prestaciones-medicas">📖 Consultar requisitos, documentos, costos y trámites</a></p></div></details></div></details>
+<a href="noticias.html"><span aria-hidden="true">📰</span> Noticias útiles <span aria-hidden="true">›</span></a>
+<details class="aij-vida-tarjeta">
+  <summary>🏪 Konbini (tiendas 24h)</summary>
+  <div class="subtema-content"><details id="vida-art-konbini" class="aij-video-art"><summary>Servicios del konbini</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Servicios del konbini</h3><p>Además de alimentos y bebidas, muchos konbini tienen cajeros, impresión y pago de determinadas facturas. No todos ofrecen los mismos servicios ni permanecen abiertos 24 horas.</p><p>Para pedir algo aprende これをください (kore o kudasai): esto, por favor. <a style='color:#ffffff' href='japones.html#leccion-01-konbini'>Ver lección de japonés</a>.</p><p><a style="color:#ffffff" href="https://www.youtube.com/watch?v=iYgTJGGGO7s" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-konbini">← Videoteca</a></p></div></details>
+<Img src="Img/konbini.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="konnini en japon">
+    <p><strong>Qué puedes hacer:</strong></p>
+    <ul>
+      <li>Comprar comida, bebidas y productos básicos</li>
+      <li>Retirar dinero en ATM</li>
+      <li>Pagar algunos servicios</li>
+      <li>Usar baño en algunos casos</li>
+    </ul>
+
+    <p><strong>Importante:</strong></p>
+    <p>Son muy útiles y están por todas partes.</p>
+
+  </div>
+</details>
+<details class="aij-vida-tarjeta">
+  <summary>🛒 Supermercados y descuentos</summary>
+  <div class="subtema-content"><details id="vida-art-supermercados" class="aij-video-art"><summary>Descuentos en supermercados</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Descuentos en supermercados</h3><p>Busca 値引き (rebaja), 割引 (descuento) y 半額 (mitad de precio). Por ejemplo, 20%引 indica un 20 % menos. Las horas y descuentos dependen de cada tienda.</p><p>Comprueba el precio final y la fecha de consumo antes de comprar.</p><p>El vídeo no está disponible públicamente. <a style="color:#ffffff" href="videoteca.html#video-supermercados">Consultar la ficha en la Videoteca</a></p></div></details>
+<Img src="Img/supermercados .webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="supermercados en japon">
+    <p><strong>Qué saber:</strong></p>
+    <ul>
+      <li>Los precios suelen ser más bajos que en konbini</li>
+      <li>Antes del cierre hay descuentos en comida preparada</li>
+      <li>Busca etiquetas con rebajas</li>
+    </ul>
+
+    <p><strong>Importante:</strong></p>
+    <p>Es una de las mejores formas de ahorrar dinero.</p>
+
+  </div>
+</details>
+<details class="aij-vida-tarjeta">
+  <summary>🍱 Dónde comer barato</summary>
+  <div class="subtema-content"><details id="vida-art-comida" class="aij-video-art"><summary>Comer barato en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Comer barato en Japón</h3><p>Compara los bentō de supermercados, platos de arroz y fideos de cadenas económicas, y menús de almuerzo. Busca ランチ (ranchi, almuerzo) y evita comprar más comida de la que necesitas.</p><p>En productos preparados con descuento, comprueba siempre la fecha de consumo y conservación.</p><p>El vídeo no está disponible públicamente. <a style="color:#ffffff" href="videoteca.html#video-comida">Consultar la ficha en la Videoteca</a></p></div></details>
+<Img src="Img/comer barato.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="comer barato en japon">
+    <p><strong>Opciones:</strong></p>
+    <ul>
+      <li>Konbini</li>
+      <li>Supermercados</li>
+      <li>Cadenas económicas</li>
+    </ul>
+
+    <p><strong>Qué esperar:</strong></p>
+    <p>Comida rápida, limpia y accesible.</p>
+
+  </div>
+</details>
+<details class="aij-vida-tarjeta">
+  <summary>🗑️ Basura y reciclaje</summary>
+  <div class="subtema-content"><details id="vida-art-basura" class="aij-video-art"><summary>Basura y reciclaje</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Basura y reciclaje</h3><p>Separa según las categorías de tu municipio: combustible, no combustible, botellas PET, latas y vidrio, entre otras. Consulta las bolsas autorizadas, días, horarios y lugar de recogida; no son uniformes en Japón.</p><p>Para objetos voluminosos puede ser necesaria una reserva y pago. Si eres turista, pregunta en tu alojamiento dónde depositar los residuos.</p><p><a style="color:#ffffff" href="https://www.youtube.com/watch?v=DFV2dek6dcA" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en YouTube</a> · <a style="color:#ffffff" href="videoteca.html#video-basura">← Videoteca</a></p></div></details>
+<Img src="Img/basura.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="basura en japon">
+    <p><strong>Qué saber:</strong></p>
+    <ul>
+      <li>La basura se separa por tipo</li>
+      <li>No hay muchos basureros en la calle</li>
+      <li>Debes llevar tu basura contigo</li>
+    </ul>
+
+    <p><strong>Importante:</strong></p>
+    <p>Cada ciudad tiene reglas diferentes para la basura.</p>
+
+  </div>
+</details>
+<details class="aij-vida-tarjeta">
+  <summary>🚻 Baños públicos</summary>
+  <div class="subtema-content">
+<Img src="Img/banos publicos.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="banos publicos en japon">
+    <p><strong>Qué saber:</strong></p>
+    <ul>
+      <li>Son gratuitos y muy limpios</li>
+      <li>Muchos tienen funciones electrónicas</li>
+      <li>Se encuentran en estaciones, konbini y parques</li>
+    </ul>
+
+  </div>
+</details>
+<details class="aij-vida-tarjeta">
+  <summary>🧺 Lavandería</summary>
+  <div class="subtema-content"><details id="vida-art-lavanderia" class="aij-video-art"><summary>Lavanderías en Japón</summary><div class="aij-video-info" style="border:1px solid #648f83;border-radius:12px;padding:12px;margin:12px 0"><h3>Lavanderías en Japón</h3><p>Busca コインランドリー (coin laundry). Revisa si la máquina lava, seca o hace ambas cosas. Consulta la carga máxima, si incluye detergente y los métodos de pago; respeta el tiempo de uso.</p><p>Comprueba las etiquetas de tu ropa antes de secar y retírala al acabar.</p><p><a style="color:#ffffff" href="https://www.facebook.com/reel/1147008981194629/" target="_blank" rel="noopener noreferrer">▶ Ver nuestro vídeo en Facebook</a> · <a style="color:#ffffff" href="videoteca.html#video-lavanderia">← Videoteca</a></p></div></details>
+<Img src="Img/lavanderia.webp"
+style="width:100%;display:block;margin:0 auto;border-radius:18px;"
+alt="lavanderia en japon">
+    <p><strong>Qué hacer:</strong></p>
+    <ol>
+      <li>Busca coin laundry</li>
+      <li>Introduce monedas o IC card</li>
+      <li>Selecciona lavado o secado</li>
+    </ol>
+
+    <p><strong>Importante:</strong></p>
+    <p>Algunas máquinas ya incluyen detergente.</p>
+
+  </div>
+</details>
+<details class="aij-vida-tarjeta"><summary>🌐 Consejos e idioma</summary><div class="aij-vida-contenido"><p>En Japón hay muchas cosas cotidianas que pueden ser diferentes si es tu primera vez. Aquí tienes lo esencial para moverte sin problemas.</p><img loading="lazy" decoding="async" src="Img/vida diaria.webp" alt="Vida diaria en Japón" style="width:100%;height:auto;border-radius:12px"><h3>🌐 Si tienes dificultad con el idioma</h3>
+
+<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
+
+<ul class="aij-idioma-lista">
+
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">日本語が話せません。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está el baño?</span></div><div><small>Romaji</small><span>Toire wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">トイレはどこですか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Me puede ayudar?</span></div><div><small>Romaji</small><span>Tetsudatte moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">手伝ってもらえますか？</span></span></div></div></li>
+
+</ul>
+
+<h3>🌐 Traductores recomendados</h3>
+
+<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">Traductor español → japonés (DeepL)</a></p>
+
+<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja&op=translate" target="_blank">Traductor español → japonés (Google)</a></p>
+
+<p>🟢 <a href="https://chat.openai.com" target="_blank">ChatGPT</a></p>
+
+<h3>🗣️ Frases útiles</h3>
+
+<ul class="aij-idioma-lista">
+
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero comprar esto.</span></div><div><small>Romaji</small><span>Kore o kaitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">これを買いたいです。</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Aceptan tarjeta?</span></div><div><small>Romaji</small><span>Kaado wa tsukaemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">カードは使えますか？</span></span></div></div></li>
+<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Gracias.</span></div><div><small>Romaji</small><span>Arigatou gozaimasu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ありがとうございます。</span></span></div></div></li>
+
+</ul>
+
+<div style="
+border:3px solid #f5c542;
+border-radius:10px;
+padding:14px;
+margin-top:22px;
+background:#1c1c1c;
+box-shadow:0 0 8px rgba(245,197,66,0.4);
+animation:brilloConsejo 4s ease-in-out infinite;
+">
+
+<h3 style="color:#f5c542;">💡 Consejo importante</h3>
+
+<p>
+En Japón respeta las normas, mantén el orden y evita hacer ruido en espacios públicos.
+</p>
+
+</div>
+<p>Para guardar esta guía: en iPhone o iPad usa Compartir; en Android abre el menú del navegador; en PC usa Ctrl + D.</p></div></details>
+</div>
     <nav class="aij-vida-nav"><a href="#buscador">🔎 Ir al buscador principal</a><a href="#inicio">← Volver a la portada</a></nav>
   </section>
 </main>
@@ -1958,7 +2122,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   </main>
 
   <!-- JavaScript principal -->
-  <script src="app.js?v=20261231-colores-139"></script>
+  <script src="app.js?v=20261231-vida-145"></script>
 
   <!-- Service Worker -->
   <script>
@@ -2179,6 +2343,10 @@ document.addEventListener('DOMContentLoaded', function () {
   window.aijMostrarPantalla = mostrar;
   function restaurarPantalla() {
     const id = location.hash.slice(1) || 'inicio';
+    if (id === 'ayuda-vida-diaria') {
+      history.replaceState(history.state, '', '#vida-diaria-en-japon');
+      mostrar('pantallaVidaDiaria', false); return;
+    }
     if (id === 'aprende-japones' || id === 'pantallaAprende') {
       location.replace('japones.html');
       return;
@@ -2293,6 +2461,10 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
  }
  function openRoute(){
+  if(location.hash==='#ayuda-vida-diaria'){
+   history.replaceState(history.state,'','#vida-diaria-en-japon');
+   window.aijMostrarPantalla('pantallaVidaDiaria',false);return;
+  }
   if(location.hash==='#faq-pasaporte'){
    const faq=document.getElementById('faq-pasaporte');
    if(faq&&typeof window.aijMostrarPantalla==='function'){

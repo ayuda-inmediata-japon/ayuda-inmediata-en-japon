@@ -3766,6 +3766,10 @@ airbnb: "alojamiento",
   };
 
   const mostrar = (html) => {
+    if (html === respuestas.vida && (!location.hash.startsWith('#ayuda-') || location.hash === '#ayuda-vida-diaria') && window.aijMostrarPantalla) {
+      if(location.hash!=='#vida-diaria-en-japon') history.pushState(null,'','#vida-diaria-en-japon');
+      window.aijMostrarPantalla('pantallaVidaDiaria',false); return;
+    }
     if (!resultado || !resultadoContent) return;
     resultadoContent.innerHTML = html;
     const tituloTramites = resultadoContent.querySelector("#tr");

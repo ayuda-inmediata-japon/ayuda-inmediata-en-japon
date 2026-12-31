@@ -15,7 +15,17 @@ input{width:100%;border:1px solid #83ae9e;border-radius:10px;background:#15251f;
 .recursos ul{padding-left:20px}.urgente{border-left:4px solid #f78873;padding:8px 10px;background:#321c18;border-radius:7px}
 :focus-visible{outline:3px solid #ffd480;outline-offset:2px}dialog{max-width:min(94vw,680px);border:1px solid #83ae9e;border-radius:14px;background:#10231b;color:#fff;padding:18px}dialog::backdrop{background:#000a}#frase-grande{font-size:clamp(1.8rem,7vw,3.5rem);font-weight:750;line-height:1.35;overflow-wrap:anywhere}
 [hidden]{display:none!important}
-</style></head><body><main>
+</style><style id="regreso-flotante">
+@media screen{
+ html{scroll-padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+ body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+ #aij-return-search{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:9000;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 12px;border:1px solid #a5c9b9;border-radius:24px;background:#17312e;color:#fff;text-decoration:none;font:700 14px/1.2 system-ui,sans-serif;box-shadow:0 3px 12px #0006}
+ #aij-return-search svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none}
+ #aij-return-search:focus-visible{outline:3px solid #f6d16e;outline-offset:3px}
+}
+@media print{#aij-return-search{display:none}}
+</style>
+</head><body><main>
 <a class="back" href="index.html">← Volver a la portada</a>
 <h1>🌐 Ayuda con el idioma</h1>
 <p>Busca una situación y muestra la frase japonesa directamente desde tu teléfono. También encontrarás español y rōmaji.</p>
@@ -113,4 +123,9 @@ input{width:100%;border:1px solid #83ae9e;border-radius:10px;background:#15251f;
 })();
 </script>
 <script src="compartir-guia.js?v=153" defer></script>
-</main></body></html>
+</main>
+<a id="aij-return-search" href="index.html?buscar=1#inicio" aria-label="Volver al buscador de toda la guía">
+ <svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+ <span>Volver al buscador</span>
+</a>
+</body></html>

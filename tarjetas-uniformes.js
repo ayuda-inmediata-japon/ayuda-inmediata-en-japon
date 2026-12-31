@@ -26,6 +26,8 @@
     });
     const set=new Set(candidates);
     for(const d of candidates) {
+      // Turismo ya tiene su propia cuadrícula: no envolver sus tarjetas en otra.
+      if(d.parentElement?.matches(".turismo-accesos"))continue;
       if(d.parentElement?.classList.contains('aij-menu-grid'))continue;
       const run=[d];let n=d.nextElementSibling;
       while(n && set.has(n)){run.push(n);n=n.nextElementSibling;}

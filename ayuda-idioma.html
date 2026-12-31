@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ayuda con el idioma en Japón | Ayuda Inmediata en Japón</title>
+<meta name="description" content="Frases en español, rōmaji y japonés para mostrar en el aeropuerto, la clínica, la policía, el transporte, el hotel y los trámites.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080d0b;color:#eef8f2;font:16px/1.45 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:16px 14px 40px}a{color:#b9efd7;text-underline-offset:3px}
+h1{font-size:clamp(1.55rem,5vw,2.15rem);line-height:1.18;margin:18px 0 8px}h2{font-size:1.2rem;color:#bce5d0;margin:22px 0 8px}p{margin:6px 0 12px}
+.back,button{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid #83ae9e;border-radius:10px;background:#172d26;color:#eef8f2;font:650 .95rem/1.3 system-ui,sans-serif;text-decoration:none;cursor:pointer}
+input{width:100%;border:1px solid #83ae9e;border-radius:10px;background:#15251f;color:#fff;padding:10px 12px;font:inherit;min-height:46px}
+.situacion{border:1px solid #638a78;border-radius:11px;background:#14271f;margin:8px 0;overflow:hidden}
+.situacion>summary{cursor:pointer;font-weight:750;min-height:48px;padding:12px;color:#eef8f2}
+.frases{padding:4px 12px 12px}.frase{border-top:1px solid #45675a;padding:10px 0}.frase p{margin:3px 0}.frase strong{color:#b9d8c7;font-size:.85rem;margin-right:5px}.frase .jp{font-size:1.3rem;font-weight:700;margin:7px 0;color:#fff}
+.mostrar-frase{font-size:.83rem;min-height:36px;padding:5px 9px}.recursos{padding:12px;border:1px solid #638a78;border-radius:11px;background:#14271f}
+.recursos ul{padding-left:20px}.urgente{border-left:4px solid #f78873;padding:8px 10px;background:#321c18;border-radius:7px}
+:focus-visible{outline:3px solid #ffd480;outline-offset:2px}dialog{max-width:min(94vw,680px);border:1px solid #83ae9e;border-radius:14px;background:#10231b;color:#fff;padding:18px}dialog::backdrop{background:#000a}#frase-grande{font-size:clamp(1.8rem,7vw,3.5rem);font-weight:750;line-height:1.35;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+</style></head><body><main>
+<a class="back" href="index.html">← Volver a la portada</a>
+<h1>🌐 Ayuda con el idioma</h1>
+<p>Busca una situación y muestra la frase japonesa directamente desde tu teléfono. También encontrarás español y rōmaji.</p>
+<label for="buscar-frase">Buscar por situación o frase</label>
+<input id="buscar-frase" type="search" placeholder="Ej.: policía, hotel, fiebre, ATM" autocomplete="off">
+<p id="estado-busqueda" role="status"></p>
+<p class="urgente"><strong>Emergencia en Japón:</strong> <a href="tel:110">110 · Policía</a> · <a href="tel:119">119 · Ambulancia y bomberos</a>.</p>
+<section aria-label="Frases por situación"><h2>Frases por situación</h2>
+<details class="situacion" id="llegada"><summary>Llegada a Japón</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Acabo de llegar a Japón y necesito ayuda para orientarme.</p><p><strong>Rōmaji</strong> Nihon ni tsuita bakari de, michi annai no tasuke ga hitsuyou desu.</p><p class="jp" lang="ja">日本に着いたばかりで、案内の助けが必要です。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está migración?</p><p><strong>Rōmaji</strong> Nyuukoku shinsa wa doko desu ka?</p><p class="jp" lang="ja">入国審査はどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está la cinta de equipaje de este vuelo?</p><p><strong>Rōmaji</strong> Kono bin no nimotsu uketori reen wa doko desu ka?</p><p class="jp" lang="ja">この便の荷物受取レーンはどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Me siento mal.</p><p><strong>Rōmaji</strong> Taichou ga warui desu.</p><p class="jp" lang="ja">体調が悪いです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Acabo de llegar a Japón</p><p><strong>Rōmaji</strong> Nihon ni tsuita bakari desu</p><p class="jp" lang="ja">日本に着いたばかりです</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está la estación?</p><p><strong>Rōmaji</strong> Eki wa doko desu ka?</p><p class="jp" lang="ja">駅はどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero ir a este hotel</p><p><strong>Rōmaji</strong> Kono hoteru ni ikitai desu</p><p class="jp" lang="ja">このホテルに行きたいです</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero enviar esta maleta al hotel</p><p><strong>Rōmaji</strong> Kono nimotsu o hoteru ni okuritai desu</p><p class="jp" lang="ja">この荷物をホテルに送りたいです</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="salud"><summary>Salud y clínica</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Disculpe, no hablo mucho japonés.</p><p><strong>Rōmaji</strong> Sumimasen, nihongo ga amari hanasemasen.</p><p class="jp" lang="ja">すみません、日本語があまり話せません。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Puedo usar un traductor para explicarme?</p><p><strong>Rōmaji</strong> Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</p><p class="jp" lang="ja">翻訳アプリを使って説明してもいいですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Ayuda por favor</p><p><strong>Rōmaji</strong> Tasukete kudasai</p><p class="jp" lang="ja">助けてください</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Me siento mal</p><p><strong>Rōmaji</strong> Guai ga warui desu</p><p class="jp" lang="ja">具合が悪いです</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Tengo fiebre</p><p><strong>Rōmaji</strong> Netsu ga arimasu</p><p class="jp" lang="ja">熱があります</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Me duele aquí</p><p><strong>Rōmaji</strong> Koko ga itai desu</p><p class="jp" lang="ja">ここが痛いです</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Necesito un doctor</p><p><strong>Rōmaji</strong> Isha ga hitsuyou desu</p><p class="jp" lang="ja">医者が必要です</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="emergencia"><summary>Emergencias</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Ayuda por favor.</p><p><strong>Rōmaji</strong> Tasukete kudasai.</p><p class="jp" lang="ja">助けてください。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> No hablo japonés.</p><p><strong>Rōmaji</strong> Nihongo ga hanasemasen.</p><p class="jp" lang="ja">日本語が話せません。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Por favor, llame al 119.</p><p><strong>Rōmaji</strong> Hyaku jū kyū ban ni denwa shite kudasai.</p><p class="jp" lang="ja">119番に電話してください。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="policia"><summary>Policía</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Disculpe, no hablo mucho japonés.</p><p><strong>Rōmaji</strong> Sumimasen, nihongo ga amari hanasemasen.</p><p class="jp" lang="ja">すみません、日本語があまり話せません。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Puedo usar un traductor para explicarme?</p><p><strong>Rōmaji</strong> Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</p><p class="jp" lang="ja">翻訳アプリを使って説明してもいいですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Ayuda por favor</p><p><strong>Rōmaji</strong> Tasukete kudasai</p><p class="jp" lang="ja">助けてください</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está la policía?</p><p><strong>Rōmaji</strong> Keisatsu wa doko desu ka?</p><p class="jp" lang="ja">警察はどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está el Koban?</p><p><strong>Rōmaji</strong> Koban wa doko desu ka?</p><p class="jp" lang="ja">交番はどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="transporte"><summary>Transporte</summary><div class="frases"><div class="frase"><p><strong>Español</strong> ¿Dónde está esta estación?</p><p><strong>Rōmaji</strong> Kono eki wa doko desu ka?</p><p class="jp" lang="ja">この駅はどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero comprar un ticket</p><p><strong>Rōmaji</strong> Kippu o kaitai desu</p><p class="jp" lang="ja">切符を買いたいです</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Este tren va a 〇〇?</p><p><strong>Rōmaji</strong> Kono densha wa 〇〇 ni ikimasu ka?</p><p class="jp" lang="ja">この電車は〇〇に行きますか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Lléveme a este lugar</p><p><strong>Rōmaji</strong> Koko ni itte kudasai</p><p class="jp" lang="ja">ここに行ってください</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="alojamiento"><summary>Hotel y alojamiento</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Tengo una reserva</p><p><strong>Rōmaji</strong> Yoyaku ga arimasu</p><p class="jp" lang="ja">予約があります</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está mi habitación?</p><p><strong>Rōmaji</strong> Heya wa doko desu ka?</p><p class="jp" lang="ja">部屋はどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Puedo usar un traductor para explicarme?</p><p><strong>Rōmaji</strong> Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</p><p class="jp" lang="ja">翻訳アプリを使って説明してもいいですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero hacer check-in</p><p><strong>Rōmaji</strong> Check-in onegaishimasu</p><p class="jp" lang="ja">チェックインお願いします</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿A qué hora es el check-out?</p><p><strong>Rōmaji</strong> Check-out wa nanji desu ka?</p><p class="jp" lang="ja">チェックアウトは何時ですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Pueden guardar mi equipaje?</p><p><strong>Rōmaji</strong> Nimotsu o azukatte moraemasu ka?</p><p class="jp" lang="ja">荷物を預かってもらえますか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="dinero"><summary>Dinero y pagos</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Quiero sacar dinero.</p><p><strong>Rōmaji</strong> Okane o oroshitai desu.</p><p class="jp" lang="ja">お金を下ろしたいです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero cambiar dinero.</p><p><strong>Rōmaji</strong> Ryougae shitai desu.</p><p class="jp" lang="ja">両替したいです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Puedo usar un traductor para explicarme?</p><p><strong>Rōmaji</strong> Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</p><p class="jp" lang="ja">翻訳アプリを使って説明してもいいですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está el ATM?</p><p><strong>Rōmaji</strong> ATM wa doko desu ka?</p><p class="jp" lang="ja">ATMはどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Aceptan tarjeta?</p><p><strong>Rōmaji</strong> Kaado wa tsukaemasu ka?</p><p class="jp" lang="ja">カードは使えますか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero depositar dinero.</p><p><strong>Rōmaji</strong> Okane o nyuukin shitai desu.</p><p class="jp" lang="ja">お金を入金したいです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="vida-diaria"><summary>Vida diaria</summary><div class="frases"><div class="frase"><p><strong>Español</strong> No hablo japonés.</p><p><strong>Rōmaji</strong> Nihongo ga hanasemasen.</p><p class="jp" lang="ja">日本語が話せません。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está el baño?</p><p><strong>Rōmaji</strong> Toire wa doko desu ka?</p><p class="jp" lang="ja">トイレはどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Me puede ayudar?</p><p><strong>Rōmaji</strong> Tetsudatte moraemasu ka?</p><p class="jp" lang="ja">手伝ってもらえますか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero comprar esto.</p><p><strong>Rōmaji</strong> Kore o kaitai desu.</p><p class="jp" lang="ja">これを買いたいです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Aceptan tarjeta?</p><p><strong>Rōmaji</strong> Kaado wa tsukaemasu ka?</p><p class="jp" lang="ja">カードは使えますか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Gracias.</p><p><strong>Rōmaji</strong> Arigatou gozaimasu.</p><p class="jp" lang="ja">ありがとうございます。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="tramites"><summary>Trámites y municipalidad</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Necesito hacer un trámite.</p><p><strong>Rōmaji</strong> Tetsuzuki o shitai desu.</p><p class="jp" lang="ja">手続きをしたいです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> No hablo japonés.</p><p><strong>Rōmaji</strong> Nihongo ga hanasemasen.</p><p class="jp" lang="ja">日本語が話せません。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde debo ir?</p><p><strong>Rōmaji</strong> Doko ni ikeba ii desu ka?</p><p class="jp" lang="ja">どこに行けばいいですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quiero registrar mi dirección.</p><p><strong>Rōmaji</strong> Jusho o touroku shitai desu.</p><p class="jp" lang="ja">住所を登録したいです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Necesito este documento.</p><p><strong>Rōmaji</strong> Kono shorui ga hitsuyou desu.</p><p class="jp" lang="ja">この書類が必要です。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Dónde está la municipalidad?</p><p><strong>Rōmaji</strong> Yakusho wa doko desu ka?</p><p class="jp" lang="ja">役所はどこですか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="ayuda-general"><summary>Pedir ayuda</summary><div class="frases"><div class="frase"><p><strong>Español</strong> Necesito ayuda.</p><p><strong>Rōmaji</strong> Tasukete kudasai.</p><p class="jp" lang="ja">助けてください。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> No hablo japonés.</p><p><strong>Rōmaji</strong> Nihongo ga hanasemasen.</p><p class="jp" lang="ja">日本語が話せません。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Puede ayudarme?</p><p><strong>Rōmaji</strong> Tetsudatte moraemasu ka?</p><p class="jp" lang="ja">手伝ってもらえますか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Necesito ayuda con esto.</p><p><strong>Rōmaji</strong> Kore ni tsuite tasukete kudasai.</p><p class="jp" lang="ja">これについて助けてください。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> ¿Puede acompañarme?</p><p><strong>Rōmaji</strong> Issho ni kite moraemasu ka?</p><p class="jp" lang="ja">一緒に来てもらえますか？</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Necesito explicación.</p><p><strong>Rōmaji</strong> Setsumei ga hitsuyou desu.</p><p class="jp" lang="ja">説明が必要です。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+<details class="situacion" id="farmacia"><summary>Farmacia</summary><div class="frases"><div class="frase"><p><strong>Español</strong> ¿Tienen medicina para el resfriado?</p><p><strong>Rōmaji</strong> Kaze no kusuri wa arimasu ka?</p><p class="jp" lang="ja">風邪の薬はありますか。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Quisiera consultar con un farmacéutico.</p><p><strong>Rōmaji</strong> Yakuzaishi-san ni sōdan shitai desu.</p><p class="jp" lang="ja">薬剤師さんに相談したいです。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Tengo una receta médica.</p><p><strong>Rōmaji</strong> Shohōsen ga arimasu.</p><p class="jp" lang="ja">処方箋があります。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> Explíqueme cómo debo tomarlo.</p><p><strong>Rōmaji</strong> Nomikata o oshiete kudasai.</p><p class="jp" lang="ja">飲み方を教えてください。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div>
+<div class="frase"><p><strong>Español</strong> También estoy tomando otros medicamentos.</p><p><strong>Rōmaji</strong> Hoka no kusuri mo nonde imasu.</p><p class="jp" lang="ja">ほかの薬も飲んでいます。</p><button type="button" class="mostrar-frase">Mostrar japonés en grande</button></div></div></details>
+</section>
+<section class="recursos"><h2>Traductores y recursos</h2>
+<p>Si necesitas más ayuda, abre un traductor desde el navegador y muestra el texto a la persona que te atiende. No es necesario instalar una aplicación.</p>
+<ul>
+<li><a href="https://www.deepl.com/translator#es/ja/" target="_blank" rel="noopener noreferrer">DeepL · español a japonés ↗</a></li>
+<li><a href="https://translate.google.com/?sl=es&amp;tl=ja&amp;op=translate" target="_blank" rel="noopener noreferrer">Google Traductor · español a japonés ↗</a></li>
+<li><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT · explicar o traducir una situación ↗</a></li>
+<li><a href="https://maps.google.com/" target="_blank" rel="noopener noreferrer">Google Maps ↗</a></li>
+<li><a href="https://www.japan.travel/es/" target="_blank" rel="noopener noreferrer">Información turística oficial de Japón ↗</a></li>
+<li><a href="https://www.jma.go.jp/bosai/" target="_blank" rel="noopener noreferrer">Agencia Meteorológica de Japón · alertas ↗</a></li>
+</ul>
+<p>Las traducciones pueden fallar. En una urgencia, indica primero tu ubicación y sigue las instrucciones del personal.</p>
+</section>
+<dialog id="mostrar-japones"><p id="frase-grande" lang="ja"></p><p id="frase-es"></p><button type="button" id="cerrar-frase">Cerrar</button></dialog>
+<script>
+(() => {
+ const input=document.getElementById('buscar-frase'), cards=[...document.querySelectorAll('.situacion')], status=document.getElementById('estado-busqueda'), dialog=document.getElementById('mostrar-japones');
+ const norm=s=>Array.from(s.normalize('NFD')).filter(c=>c.charCodeAt(0)<768||c.charCodeAt(0)>879).join('').toLowerCase();
+ function filter(){const q=norm(input.value).trim();let count=0;for(const c of cards){const matches=!q||norm(c.textContent).includes(q);c.hidden=!matches;if(matches)count++;c.open=Boolean(q&&matches);}status.textContent=q?(count+' situaciones encontradas'):'';}
+ input.addEventListener('input',filter);
+ document.addEventListener('click',e=>{const b=e.target.closest('.mostrar-frase');if(!b)return;const f=b.closest('.frase'),jp=f.querySelector('.jp').textContent,es=f.querySelector('p').textContent;document.getElementById('frase-grande').textContent=jp;document.getElementById('frase-es').textContent=es;if(dialog.showModal)dialog.showModal();else alert(jp);});
+ document.getElementById('cerrar-frase').addEventListener('click',()=>dialog.close());
+ function reveal(){let c=document.getElementById(location.hash.slice(1));if(c?.matches('.situacion')){if(c.hidden){input.value='';filter();}c.open=true;requestAnimationFrame(()=>c.scrollIntoView({block:'start'}));}}
+ window.addEventListener('hashchange',reveal);reveal();
+})();
+</script>
+<script src="compartir-guia.js?v=151" defer></script>
+</main></body></html>

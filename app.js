@@ -372,41 +372,7 @@ alt="Normas Hotel">
 
 <div style="max-width:900px; margin: 0 auto; padding: 0 15px;">
 
-<h3>🌐 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Acabo de llegar a Japón y necesito ayuda para orientarme.</span></div><div><small>Romaji</small><span>Nihon ni tsuita bakari de, michi annai no tasuke ga hitsuyou desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">日本に着いたばかりで、案内の助けが必要です。</span></span></div></div></li>
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está migración?</span></div><div><small>Romaji</small><span>Nyuukoku shinsa wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">入国審査はどこですか？</span></span></div></div></li>
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la cinta de equipaje de este vuelo?</span></div><div><small>Romaji</small><span>Kono bin no nimotsu uketori reen wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">この便の荷物受取レーンはどこですか？</span></span></div></div></li>
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Me siento mal.</span></div><div><small>Romaji</small><span>Taichou ga warui desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">体調が悪いです。</span></span></div></div></li>
-
-</ul>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator" target="_blank">Traductor español → japonés (DeepL)</a></p>
-
-<p>🟡 <a href="https://translate.google.com/" target="_blank">Traductor español → japonés (Google)</a></p>
-
-<p>🟢 <a href="https://chat.openai.com/" target="_blank">Asistente y traductor (ChatGPT)</a></p>
-
-<h3>🗣️ Frases útiles</h3>
-
-<ul class="aij-idioma-lista">
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Acabo de llegar a Japón</span></div><div><small>Romaji</small><span>Nihon ni tsuita bakari desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">日本に着いたばかりです</span></span></div></div></li>
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la estación?</span></div><div><small>Romaji</small><span>Eki wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">駅はどこですか？</span></span></div></div></li>
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero ir a este hotel</span></div><div><small>Romaji</small><span>Kono hoteru ni ikitai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">このホテルに行きたいです</span></span></div></div></li>
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero enviar esta maleta al hotel</span></div><div><small>Romaji</small><span>Kono nimotsu o hoteru ni okuritai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">この荷物をホテルに送りたいです</span></span></div></div></li>
-</ul>
 
 <div style="background:#2a2112;border:2px solid #f0c24b;border-radius:18px;padding:16px 18px;margin-top:18px;box-shadow:0 0 16px rgba(240,194,75,.18);">
 <h3 style="color:#f0c24b;margin-top:0;">💡 Consejo importante</h3>
@@ -1084,46 +1050,7 @@ alt="no hablo bien japones s">
 
 </div>
 
-<h3>🌐 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
-
-<ul class="aij-idioma-lista">
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Disculpe, no hablo mucho japonés.</span></div><div><small>Romaji</small><span>Sumimasen, nihongo ga amari hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">すみません、日本語があまり話せません。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span></span></div></div></li>
-
-</ul>
-
-<p>
-Si no puedes comunicarte bien en japonés, usa frases cortas y claras.<br>
-No es necesario instalar una aplicación. Puedes mostrar este texto directamente.
-</p>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator" target="_blank">
-Traductor español → japonés (DeepL)
-</a></p>
-
-<p>🟡 <a href="https://translate.google.com/" target="_blank">
-Traductor español → japonés (Google)
-</a></p>
-
-<p>🟢 <a href="https://chat.openai.com" target="_blank">
-ChatGPT (explicar o traducir una situación médica)
-</a></p>
-
-<h3>🗣️ Frases útiles para hablar con personal médico</h3>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Ayuda por favor</span></div><div><small>Romaji</small><span>Tasukete kudasai</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">助けてください</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Me siento mal</span></div><div><small>Romaji</small><span>Guai ga warui desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">具合が悪いです</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Tengo fiebre</span></div><div><small>Romaji</small><span>Netsu ga arimasu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">熱があります</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Me duele aquí</span></div><div><small>Romaji</small><span>Koko ga itai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ここが痛いです</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito un doctor</span></div><div><small>Romaji</small><span>Isha ga hitsuyou desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">医者が必要です</span></span></div></div></li>
-
-</ul>
 
 <div style="
 border:3px solid #f5c542;
@@ -1258,47 +1185,7 @@ alt="Terremoto y tsunami en Japón">
 </div>
 </details>
 </section>
-<h3>🌐 Si tienes dificultad con el idioma</h3>
 
-<p>
-Si no puedes comunicarte bien en japonés, puedes usar un traductor desde tu teléfono
-o mostrar esta guía a una persona cercana.
-</p>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">
-Traductor español → japonés (DeepL)
-</a></p>
-
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja" target="_blank">
-Traductor español → japonés (Google)
-</a></p>
-
-<p>🟢 <a href="https://chatgpt.com" target="_blank">
-ChatGPT (explicar o traducir una situación)
-</a></p>
-
-<h3>📱 Apps y recursos útiles</h3>
-
-<p>📍 <a href="https://maps.google.com" target="_blank">
-Google Maps
-</a></p>
-
-<p>🇯🇵 <a href="https://www.japan.travel/es/" target="_blank">
-Japan Official Travel App / Información turística
-</a></p>
-
-<p>🚨 <a href="https://www.jma.go.jp/bosai/" target="_blank">
-Agencia Meteorológica de Japón / Alertas
-</a></p>
-
-<h3>🗣️ Frases útiles en una emergencia</h3>
-<ul class="aij-idioma-lista aij-emergencia-frases">
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Ayuda por favor.</span></div><div><small>Romaji</small><span>Tasukete kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp">助けてください。</span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp">日本語が話せません。</span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Por favor, llame al 119.</span></div><div><small>Romaji</small><span>Hyaku jū kyū ban ni denwa shite kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp">119番に電話してください。</span></div></div></li>
-</ul>
 
 <div style="
 border:3px solid #f5c542;
@@ -1578,58 +1465,7 @@ alt="Policia en Japón">
 
 </div>
 
-<h3>🌐 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje al policía:</strong></p>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Disculpe, no hablo mucho japonés.</span></div><div><small>Romaji</small><span>Sumimasen, nihongo ga amari hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
-すみません、日本語があまり話せません。
-</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
-翻訳アプリを使って説明してもいいですか？
-</span></span></div></div></li>
-
-</ul>
-
-
-<p>
-Si no puedes comunicarte bien en japonés, puedes utilizar cualquier traductor desde tu teléfono o dispositivo.
-No es necesario instalar una aplicación. Puedes abrir un traductor directamente desde tu navegador y mostrar el texto al policía.
-</p>
-
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">
-Traductor español → japonés (DeepL)
-</a></p>
-
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja" target="_blank">
-Traductor español → japonés (Google)
-</a></p>
-
-<p>🟢 <a href="https://chat.openai.com" target="_blank">
-ChatGPT (explicar o traducir una situación)
-</a></p>
-
-
-<h3>🗣️ Frases útiles para hablar con la policía</h3>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Ayuda por favor</span></div><div><small>Romaji</small><span>Tasukete kudasai</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;color:#ff4d4d;">
-助けてください
-</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la policía?</span></div><div><small>Romaji</small><span>Keisatsu wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
-警察はどこですか？
-</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está el Koban?</span></div><div><small>Romaji</small><span>Koban wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">
-交番はどこですか？
-</span></span></div></div></li>
-
-</ul>
 
 
 <div style="
@@ -1999,24 +1835,7 @@ alt="bicicleta y monopatines en Japón">
 
 </div>
 
-<h3>🌐 Si tienes dificultad con el idioma:</h3>
 
-<p>Si no puedes comunicarte bien en japonés, puedes utilizar cualquier traductor desde tu teléfono o dispositivo. No es necesario instalar una aplicación. Puedes abrir un traductor directamente desde tu navegador y mostrar el texto.</p>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">Traductor español → japonés (DeepL)</a></p>
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja" target="_blank">Traductor español → japonés (Google)</a></p>
-<p>🟢 <a href="https://chat.openai.com/" target="_blank">ChatGPT (explicar o traducir una situación)</a></p>
-
-<h3>🗣️ Frases útiles para transporte</h3>
-
-<ul class="aij-idioma-lista">
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está esta estación?</span></div><div><small>Romaji</small><span>Kono eki wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">この駅はどこですか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero comprar un ticket</span></div><div><small>Romaji</small><span>Kippu o kaitai desu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">切符を買いたいです</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Este tren va a 〇〇?</span></div><div><small>Romaji</small><span>Kono densha wa 〇〇 ni ikimasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">この電車は〇〇に行きますか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Lléveme a este lugar</span></div><div><small>Romaji</small><span>Koko ni itte kudasai</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ここに行ってください</span></span></div></div></li>
-</ul>
 
 <div style="
 border:3px solid #f5c542;
@@ -2280,33 +2099,7 @@ alt="como llegar hotel s">
 
 </div>
 
-<h3>🌍 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Tengo una reserva</span></div><div><small>Romaji</small><span>Yoyaku ga arimasu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">予約があります</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está mi habitación?</span></div><div><small>Romaji</small><span>Heya wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">部屋はどこですか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span></span></div></div></li>
-
-</ul>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">Traductor español → japonés (DeepL)</a></p>
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja&op=translate" target="_blank">Traductor español → japonés (Google)</a></p>
-<p>🟢 <a href="https://chat.openai.com/" target="_blank">ChatGPT (explicar o traducir una situación)</a></p>
-
-<h3>🗣️ Frases útiles</h3>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero hacer check-in</span></div><div><small>Romaji</small><span>Check-in onegaishimasu</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">チェックインお願いします</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿A qué hora es el check-out?</span></div><div><small>Romaji</small><span>Check-out wa nanji desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">チェックアウトは何時ですか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Pueden guardar mi equipaje?</span></div><div><small>Romaji</small><span>Nimotsu o azukatte moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:26px;font-weight:bold;">荷物を預かってもらえますか？</span></span></div></div></li>
-
-</ul>
 
 <div style="
 border:3px solid #f5c542;
@@ -2531,40 +2324,7 @@ alt="tatjeta no funciona en japon">
 
 </div>
 
-<h3>🌐 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero sacar dinero.</span></div><div><small>Romaji</small><span>Okane o oroshitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">お金を下ろしたいです。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero cambiar dinero.</span></div><div><small>Romaji</small><span>Ryougae shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">両替したいです。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puedo usar un traductor para explicarme?</span></div><div><small>Romaji</small><span>Honyaku apuri o tsukatte setsumei shite mo ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">翻訳アプリを使って説明してもいいですか？</span></span></div></div></li>
-
-</ul>
-
-<p>
-Si no puedes comunicarte bien en japonés, puedes utilizar cualquier traductor desde tu teléfono o dispositivo.
-No es necesario instalar una aplicación. Puedes abrir un traductor directamente desde tu navegador y mostrar el texto al personal.
-</p>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">Traductor español → japonés (DeepL)</a></p>
-
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja&op=translate" target="_blank">Traductor español → japonés (Google)</a></p>
-
-<p>🟢 <a href="https://chat.openai.com" target="_blank">ChatGPT (explicar o traducir una situación)</a></p>
-
-<h3>🗣️ Frases útiles</h3>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está el ATM?</span></div><div><small>Romaji</small><span>ATM wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ATMはどこですか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Aceptan tarjeta?</span></div><div><small>Romaji</small><span>Kaado wa tsukaemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">カードは使えますか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero depositar dinero.</span></div><div><small>Romaji</small><span>Okane o nyuukin shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">お金を入金したいです。</span></span></div></div></li>
-
-</ul>
 
 <div style="
 border:3px solid #f5c542;
@@ -2774,35 +2534,7 @@ alt="lavanderia en japon">
 
 </div>
 
-<h3>🌐 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">日本語が話せません。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está el baño?</span></div><div><small>Romaji</small><span>Toire wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">トイレはどこですか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Me puede ayudar?</span></div><div><small>Romaji</small><span>Tetsudatte moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">手伝ってもらえますか？</span></span></div></div></li>
-
-</ul>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">Traductor español → japonés (DeepL)</a></p>
-
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja&op=translate" target="_blank">Traductor español → japonés (Google)</a></p>
-
-<p>🟢 <a href="https://chat.openai.com" target="_blank">ChatGPT</a></p>
-
-<h3>🗣️ Frases útiles</h3>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero comprar esto.</span></div><div><small>Romaji</small><span>Kore o kaitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">これを買いたいです。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Aceptan tarjeta?</span></div><div><small>Romaji</small><span>Kaado wa tsukaemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">カードは使えますか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Gracias.</span></div><div><small>Romaji</small><span>Arigatou gozaimasu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">ありがとうございます。</span></span></div></div></li>
-
-</ul>
 
 <div style="
 border:3px solid #f5c542;
@@ -3022,33 +2754,7 @@ alt=" licencia en japon">
 <details class="subtema-card" id="tramites-frases">
   <summary>🗣️ Frases en japonés para hacer trámites</summary>
   <div class="subtema-content">
-<h3>🌐 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito hacer un trámite.</span></div><div><small>Romaji</small><span>Tetsuzuki o shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">手続きをしたいです。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">日本語が話せません。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde debo ir?</span></div><div><small>Romaji</small><span>Doko ni ikeba ii desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">どこに行けばいいですか？</span></span></div></div></li>
-
-</ul>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">Traductor español → japonés (DeepL)</a></p>
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja&op=translate" target="_blank">Traductor español → japonés (Google)</a></p>
-<p>🟢 <a href="https://chat.openai.com" target="_blank">ChatGPT</a></p>
-
-<h3>🗣️ Frases útiles</h3>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Quiero registrar mi dirección.</span></div><div><small>Romaji</small><span>Jusho o touroku shitai desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">住所を登録したいです。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito este documento.</span></div><div><small>Romaji</small><span>Kono shorui ga hitsuyou desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">この書類が必要です。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Dónde está la municipalidad?</span></div><div><small>Romaji</small><span>Yakusho wa doko desu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">役所はどこですか？</span></span></div></div></li>
-
-</ul>
 
 
   </div>
@@ -3290,35 +2996,7 @@ alt=" auuda personalizada en japon">
 
 </div>
 
-<h3>🌍 Si tienes dificultad con el idioma</h3>
 
-<p><strong>📱 Puedes mostrar este mensaje:</strong></p>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito ayuda.</span></div><div><small>Romaji</small><span>Tasukete kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">助けてください。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>No hablo japonés.</span></div><div><small>Romaji</small><span>Nihongo ga hanasemasen.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">日本語が話せません。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puede ayudarme?</span></div><div><small>Romaji</small><span>Tetsudatte moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">手伝ってもらえますか？</span></span></div></div></li>
-
-</ul>
-
-<h3>🌐 Traductores recomendados</h3>
-
-<p>🔵 <a href="https://www.deepl.com/translator#es/ja/" target="_blank">Traductor español → japonés (DeepL)</a></p>
-
-<p>🟡 <a href="https://translate.google.com/?sl=es&tl=ja&op=translate" target="_blank">Traductor español → japonés (Google)</a></p>
-
-<p>🟢 <a href="https://chat.openai.com" target="_blank">ChatGPT</a></p>
-
-<h3>🗣️ Frases útiles</h3>
-
-<ul class="aij-idioma-lista">
-
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito ayuda con esto.</span></div><div><small>Romaji</small><span>Kore ni tsuite tasukete kudasai.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">これについて助けてください。</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>¿Puede acompañarme?</span></div><div><small>Romaji</small><span>Issho ni kite moraemasu ka?</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">一緒に来てもらえますか？</span></span></div></div></li>
-<li class="aij-frase-compacta"><div class="aij-frase-campos"><div><small>Español</small><span>Necesito explicación.</span></div><div><small>Romaji</small><span>Setsumei ga hitsuyou desu.</span></div><div><small>日本語</small><span class="aij-frase-jp"><span style="font-size:24px;font-weight:bold;">説明が必要です。</span></span></div></div></li>
-
-</ul>
 
 <div style="
 border:3px solid #f5c542;

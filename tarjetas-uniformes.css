@@ -293,3 +293,31 @@
     html body #resultadoContent:has(#emergencia) :is(.aij-ampliacion:has(> .aij-practica-ampliada),.subtemas-box){grid-template-columns:1fr!important}
   }
 }
+
+/* Las cinco opciones de Transporte y alojamiento comparten el mismo índice. */
+@media screen {
+  html body #pantallaMovilidad .aij-guia-enlaces:not(.aij-cortina-rama) {
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:9px!important;align-items:stretch!important;
+  }
+  html body #pantallaMovilidad .aij-guia-enlaces:not(:has(> details[open])) {grid-auto-rows:1fr!important}
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta {
+    box-sizing:border-box!important;min-width:0!important;margin:0!important;padding:0!important;
+    border:1px solid #84b7a7!important;border-radius:12px!important;background:#12342d!important;
+    color:#fff!important;box-shadow:none!important;overflow:hidden!important;align-self:stretch!important;
+  }
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta[open] {grid-column:1/-1!important}
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta > summary {
+    position:relative!important;display:flex!important;flex-direction:column!important;justify-content:center!important;
+    align-items:flex-start!important;gap:3px!important;box-sizing:border-box!important;min-height:54px!important;
+    height:100%!important;padding:10px 12px!important;margin:0!important;background:#12342d!important;
+    color:#fff!important;-webkit-text-fill-color:#fff!important;text-align:left!important;list-style:none!important;cursor:pointer!important;
+  }
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta[open] > summary {height:auto!important}
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta > summary::after {content:none!important}
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta > summary::-webkit-details-marker {display:none}
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta > summary strong {font-size:1rem!important;line-height:1.25!important;color:#fff!important}
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta > summary small {font-size:.84rem!important;line-height:1.3!important;color:#cce6dc!important;-webkit-text-fill-color:#cce6dc!important}
+  html body #pantallaMovilidad .aij-guia-enlaces > details.aij-guia-tarjeta > summary:focus-visible {outline:3px solid #f6d16e!important;outline-offset:-3px!important}
+  @media(max-width:300px){html body #pantallaMovilidad .aij-guia-enlaces:not(.aij-cortina-rama){grid-template-columns:1fr!important}}
+}

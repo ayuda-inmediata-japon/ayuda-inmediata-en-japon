@@ -2206,7 +2206,9 @@ document.addEventListener('DOMContentLoaded',()=>{
    };
    const keys=(related[id]||['llegada','trenes','hospital']).filter(k=>routes[k]);
    const box=document.createElement('aside');box.id='aij-temas-relacionados';box.className='aij-conexiones';
-   const title=document.createElement('h3');title.textContent='También puede servirte';box.appendChild(title);
+   if(id!=='llegada-japon'){
+    const title=document.createElement('h3');title.textContent='También puede servirte';box.appendChild(title);
+   } else box.setAttribute('aria-label','Accesos de llegada');
    const grid=document.createElement('div');grid.className='aij-conexiones-grid';
    keys.forEach(key=>{const a=document.createElement('a');a.className='aij-conexion';a.href=(validSource?'?desde='+source+'&volver='+safeAnchor:'')+'#ayuda-'+key;a.textContent=routes[key][2];grid.appendChild(a);});
    box.appendChild(grid);

@@ -21,12 +21,12 @@
 </style>
 <style id="aij-catalogo-youtube-css">
 #lista-videos{display:flex;align-items:center;min-height:48px;width:100%;margin-top:.6rem;padding:.5rem .9rem;border:1px solid #9ed4c5;border-radius:12px;background:#203b36;color:#eefbf6;font-weight:750;scroll-margin-top:1rem}
-</style><link rel="stylesheet" href="tarjetas-uniformes.css?v=125">
+</style><link rel="stylesheet" href="tarjetas-uniformes.css?v=128">
 <script src="tarjetas-uniformes.js?v=122" defer></script>
 </head><body>
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
-<style id="aij-return-search-style">#aij-return-search{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9990;background:#102c29;color:#fff;border:1px solid #d3e8db;border-radius:22px;padding:9px 13px;font:600 13px/1.3 system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 12px #0006}#aij-return-search:focus-visible{outline:3px solid #f9ce62}body{padding-bottom:55px}</style>
-<a id="aij-return-search" href="index.html?buscar=1#inicio" aria-label="Volver al buscador de Ayuda Inmediata en Japón">🔎 Volver al buscador</a>
+
+
 <main><a class="back" href="index.html">← Volver al inicio</a><h1>🎬 Videoteca</h1><p>Encuentra un vídeo o una guía en español para viajar, vivir o aprender japonés.</p><section id="videoteca-buscar" aria-label="Buscar en la Videoteca">
   <label for="search">Busca por tema o título</label>
   <input id="search" type="search" placeholder="Ej. tren, restaurante o Gabu" autocomplete="off" enterkeyhint="search">
@@ -839,4 +839,11 @@
   window.addEventListener('hashchange',reveal);
   reveal();filter();
   doc.querySelectorAll('[data-aviso-hasta]').forEach(aviso=>{aviso.hidden=Date.now()>=Date.parse(aviso.dataset.avisoHasta)});
-})();</script><script src="videoteca-medicion.js?v=1" defer></script></body></html>
+})();</script><script src="videoteca-medicion.js?v=1" defer></script>
+<!-- Regreso universal al buscador de la guía -->
+<div class="aij-regreso-espacio" aria-hidden="true"></div>
+<a id="aij-return-search" href="index.html?buscar=1#inicio" aria-label="Volver al buscador de toda la guía">
+  <svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+  <span>Volver al buscador</span>
+</a>
+</body></html>

@@ -10,3 +10,29 @@
 .aij-cortina-ficha>:is(section,article){margin:.4rem .6rem}
 @media print{.aij-cortina-retorno{display:none!important}.aij-cortina-oculta{display:revert!important}}
 .aij-noticias-tema a:not(.fuente){color:#b4f5df;text-decoration:underline;text-underline-offset:.16em}
+
+/* Contraste de enlaces de lectura sobre superficies oscuras.
+   No modifica los cuadernillos ni otros documentos de fondo claro. */
+html body #resultadoContent a:not(.aij-conexion):not(.mini-btn):not(.resource-btn):not(.btn),
+html body #resultadoContent a:not(.aij-conexion):not(.mini-btn):not(.resource-btn):not(.btn):visited,
+html body .turismo-page a:not([class]),
+html body .turismo-page a:not([class]):visited,
+html body .jpn-page .accordion-content a:not(.resource-btn):not(.traductor-btn):not(.final-btn),
+html body .jpn-page .accordion-content a:not(.resource-btn):not(.traductor-btn):not(.final-btn):visited,
+html body .jpn-page .resource-card a:not(.resource-btn):not(.traductor-btn):not(.final-btn),
+html body .jpn-page .resource-card a:not(.resource-btn):not(.traductor-btn):not(.final-btn):visited,
+html body:has(#plan-ayuda-practica) main a:not([class]),
+html body:has(#plan-ayuda-practica) main a:not([class]):visited,
+html body:has(#indice-videos) main a:not([class]),
+html body:has(#indice-videos) main a:not([class]):visited {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+}
+html body #resultadoContent a:focus-visible,
+html body .turismo-page a:focus-visible,
+html body .jpn-page a:focus-visible {
+  outline:3px solid #f9ce62;
+  outline-offset:3px;
+}

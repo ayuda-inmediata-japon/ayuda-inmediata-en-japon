@@ -30,7 +30,13 @@
       }catch(error){if(error.name==='AbortError')return;}
       window.prompt('Copia este enlace para compartir la guía:',url);
     });
-    actions.append(share,support);box.append(actions,status);
+    const save=document.createElement('button');save.type='button';save.textContent='⭐ Guardar';save.setAttribute('aria-expanded','false');
+    save.addEventListener('click',()=>{
+      const open=save.getAttribute('aria-expanded')==='true';
+      save.setAttribute('aria-expanded',String(!open));
+      status.textContent=open?'':'Para guardar: en iPhone o iPad usa Compartir → Añadir a favoritos o a pantalla de inicio. En Android usa el menú del navegador. En computadora, Ctrl + D o la estrella del navegador.';
+    });
+    actions.append(share,save,support);box.append(actions,status);
     const footer=Array.from(host.children).find(el=>el.tagName==='FOOTER');
     host.insertBefore(box,footer||null);
   }

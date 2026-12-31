@@ -378,43 +378,9 @@ alt="Normas Hotel">
 <h3 style="color:#f0c24b;margin-top:0;">💡 Consejo importante</h3>
 <p style="margin-bottom:0;">Primero resuelve: internet, transporte, hotel y efectivo.</p>
 </div>
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p style="margin-bottom:14px;font-weight:bold;">
-🙏 Si esta información te fue útil, puedes apoyar este proyecto:
-</p>
 
-<div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-• Guardar
-</button>
-
-<button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-❤️ Apoyar
-</button>
-
-</div>
-
-<div id="guardar-pagina" style="display:none;margin-top:14px;">
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>iPhone / iPad:</b><br>
-Pulsa el botón compartir y guarda la página.</p>
-
-<p><b>Android:</b><br>
-Abre el menú (⋮) y guarda la página.</p>
-
-<p><b>PC:</b><br>
-Presiona Ctrl + D o usa ⭐</p>
-</div>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
@@ -1077,43 +1043,9 @@ Si puedes explicar tus síntomas con calma, todo será más fácil.
 </p>
 
 </div>
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p style="margin-bottom:14px;font-weight:bold;">
-🙏 Si esta información te fue útil, puedes apoyar este proyecto:
-</p>
 
-<div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-• Guardar
-</button>
-
-<button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-❤️ Apoyar
-</button>
-
-</div>
-
-<div id="guardar-pagina" style="display:none;margin-top:14px;">
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>iPhone / iPad:</b><br>
-Pulsa el botón compartir y guarda la página.</p>
-
-<p><b>Android:</b><br>
-Abre el menú (⋮) y guarda la página.</p>
-
-<p><b>PC:</b><br>
-Presiona Ctrl + D o usa ⭐</p>
-</div>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
@@ -1219,43 +1151,9 @@ En caso de desastre, busca los puntos de evacuación señalizados:
 
 </div>
 
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p style="margin-bottom:14px;font-weight:bold;">
-🙏 Si esta información te fue útil, puedes apoyar este proyecto:
-</p>
 
-<div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
-• Guardar
-</button>
-
-<button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:8px;">
-❤️ Apoyar
-</button>
-
-</div>
-
-<div id="guardar-pagina" style="display:none;margin-top:14px;">
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>iPhone / iPad:</b><br>
-Pulsa el botón compartir y guarda la página.</p>
-
-<p><b>Android:</b><br>
-Abre el menú (⋮) y guarda la página.</p>
-
-<p><b>PC:</b><br>
-Presiona Ctrl + D o usa ⭐</p>
-</div>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
@@ -1495,47 +1393,7 @@ Si no aparece ese mismo día, vuelve a preguntar más adelante.
 </div>
 
 
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-
-<p>
-🙏Si esta información te fue útil, puedes:
-</p>
-
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:15px">
-
-<button onclick="compartirPagina({title:'Ayuda Inmediata en Japón',url:window.location.href})"
-style="padding:8px 14px;border-radius:6px;border:1px solid #444;background:#1e1e1e;color:#ddd;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="padding:8px 14px;border-radius:6px;border:1px solid #444;background:#1e1e1e;color:#ddd;">
-• Guardar
-</button>
-
-<button onclick="irAApoyo()" style="padding:8px 14px;border-radius:6px;border:1px solid #444;background:#1e1e1e;color:#fff;">
-  ❤️ Apoyar
-</button>
-<div id="guardar-pagina" style="display:none;margin-top:18px;padding:12px;border-radius:8px;background:#1c1c1c;border:1px solid #333;color:#ddd">
-
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>En iPhone / iPad:</b><br>
-Pulsa el botón compartir del navegador y elige <b>"Añadir a favoritos"</b> o <b>"Añadir a pantalla de inicio"</b>.
-</p>
-
-<p><b>En Android:</b><br>
-Pulsa el menú del navegador (⋮) y selecciona <b>"Añadir a favoritos"</b> o <b>"Añadir a pantalla de inicio"</b>.
-</p>
-
-<p><b>En computadora:</b><br>
-Pulsa la estrella ⭐ del navegador o presiona <b>Ctrl + D</b>.
-</p>
-
-</div>
-
-</div>
 
 <p style="font-size:12px;color:#777;margin-top:8px">
 También es posible colaborar utilizando tarjeta de crédito o débito a través de estas plataformas.
@@ -1854,43 +1712,9 @@ Si llevas maletas grandes o viajas muy cansado, a veces un taxi puede ser mejor 
 </p>
 </div>
 
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p style="margin-bottom:14px;font-weight:bold;">
-🙏 Si esta información te fue útil, puedes apoyar este proyecto:
-</p>
 
-<div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-• Guardar
-</button>
-
-<button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-❤️ Apoyar
-</button>
-
-</div>
-
-<div id="guardar-pagina" style="display:none;margin-top:14px;">
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>iPhone / iPad:</b><br>
-Pulsa el botón compartir y guarda la página.</p>
-
-<p><b>Android:</b><br>
-Abre el menú (⋮) y guarda la página.</p>
-
-<p><b>PC:</b><br>
-Presiona Ctrl + D o usa ⭐</p>
-</div>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
@@ -2115,43 +1939,9 @@ animation:brilloConsejo 4s ease-in-out infinite;
 Reserva con anticipación en temporadas altas (sakura, otoño, feriados).
 </p>
 </div>
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p style="margin-bottom:14px;font-weight:bold;">
-🙏 Si esta información te fue útil, puedes apoyar este proyecto:
-</p>
 
-<div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-• Guardar
-</button>
-
-<button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-❤️ Apoyar
-</button>
-
-</div>
-
-<div id="guardar-pagina" style="display:none;margin-top:14px;">
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>iPhone / iPad:</b><br>
-Pulsa el botón compartir y guarda la página.</p>
-
-<p><b>Android:</b><br>
-Abre el menú (⋮) y guarda la página.</p>
-
-<p><b>PC:</b><br>
-Presiona Ctrl + D o usa ⭐</p>
-</div>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
@@ -2343,43 +2133,9 @@ En Japón conviene llevar siempre algo de efectivo. No todos los lugares aceptan
 </p>
 
 </div>
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p style="margin-bottom:14px;font-weight:bold;">
-🙏 Si esta información te fue útil, puedes apoyar este proyecto:
-</p>
 
-<div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-• Guardar
-</button>
-
-<button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-❤️ Apoyar
-</button>
-
-</div>
-
-<div id="guardar-pagina" style="display:none;margin-top:14px;">
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>iPhone / iPad:</b><br>
-Pulsa el botón compartir y guarda la página.</p>
-
-<p><b>Android:</b><br>
-Abre el menú (⋮) y guarda la página.</p>
-
-<p><b>PC:</b><br>
-Presiona Ctrl + D o usa ⭐</p>
-</div>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
@@ -2553,43 +2309,9 @@ En Japón respeta las normas, mantén el orden y evita hacer ruido en espacios p
 </p>
 
 </div>
-<hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p style="margin-bottom:14px;font-weight:bold;">
-🙏 Si esta información te fue útil, puedes apoyar este proyecto:
-</p>
 
-<div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón', url:window.location.href})"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-↗ Compartir
-</button>
-
-<button onclick="mostrarGuardar()"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-• Guardar
-</button>
-
-<button onclick="window.location.href='apoyo.html'"
-style="flex:1;background:#20384a;color:#ffffff;padding:8px 0;font-size:14px;border:none;border-radius:6px;">
-❤️ Apoyar
-</button>
-
-</div>
-
-<div id="guardar-pagina" style="display:none;margin-top:14px;">
-<p><strong>📌 Cómo guardar esta página</strong></p>
-
-<p><b>iPhone / iPad:</b><br>
-Pulsa el botón compartir y guarda la página.</p>
-
-<p><b>Android:</b><br>
-Abre el menú (⋮) y guarda la página.</p>
-
-<p><b>PC:</b><br>
-Presiona Ctrl + D o usa ⭐</p>
-</div>
 
 <div style="margin-top:30px;display:flex;gap:10px;">
 
@@ -2783,46 +2505,19 @@ Haz tus trámites lo antes posible después de llegar. Muchos procesos en Japón
 
 <hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p>🙏 Si esta información te fue útil, puedes apoyar este proyecto:</p>
+
 
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón',text:document.title,url:window.location.href})"
-style="padding:8px 14px;border-radius:6px;">
-↗ Compartir
-</button>
 
-<button onclick="mostrarGuardar()"
-style="padding:8px 14px;border-radius:6px;">
-• Guardar
-</button>
 
-<button onclick="irAApoyo()"
-style="padding:8px 14px;border-radius:6px;">
-❤️ Apoyar
-</button>
 
-<div id="guardar-pagina" style="display:none;width:100%;margin-top:14px;">
 
-<p><strong>📌 Cómo guardar esta página</strong></p>
 
-<p><b>En iPhone / iPad:</b><br>
-Pulsa compartir → “Añadir a pantalla de inicio”.
-</p>
 
-<p><b>En Android:</b><br>
-Menú (⋮) → “Añadir a pantalla de inicio”.
-</p>
 
-<p><b>En computadora:</b><br>
-Ctrl + D o ⭐ en navegador.
-</p>
 
-</div>
 
-<p style="font-size:12px;color:#777;margin-top:10px;width:100%;">
-También puedes colaborar con tarjeta o débito.
-</p>
 
 </div>
 
@@ -3018,46 +2713,19 @@ Primero intenta resolver con la información gratuita. Si tu caso es más delica
 
 <hr style="margin-top:35px;border:none;border-top:1px solid #333;">
 
-<p>🙏 Si esta información te fue útil, puedes apoyar este proyecto:</p>
+
 
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
 
-<button onclick="compartirPagina({title:'Ayuda en Japón',text:document.title,url:window.location.href})"
-style="padding:8px 14px;border-radius:6px;">
-↗ Compartir
-</button>
 
-<button onclick="mostrarGuardar()"
-style="padding:8px 14px;border-radius:6px;">
-• Guardar
-</button>
 
-<button onclick="irAApoyo()"
-style="padding:8px 14px;border-radius:6px;">
-❤️ Apoyar
-</button>
 
-<div id="guardar-pagina" style="display:none;width:100%;margin-top:14px;">
 
-<p><strong>📌 Cómo guardar esta página</strong></p>
 
-<p><b>En iPhone / iPad:</b><br>
-Pulsa compartir → “Añadir a pantalla de inicio”.
-</p>
 
-<p><b>En Android:</b><br>
-Menú (⋮) → “Añadir a pantalla de inicio”.
-</p>
 
-<p><b>En computadora:</b><br>
-Ctrl + D o ⭐ en navegador.
-</p>
 
-</div>
 
-<p style="font-size:12px;color:#777;margin-top:10px;width:100%;">
-También puedes colaborar con tarjeta o débito.
-</p>
 
 </div>
 

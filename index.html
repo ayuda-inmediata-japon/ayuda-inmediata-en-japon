@@ -1139,6 +1139,36 @@ details.subtema-card, #resultado, #resultadoContent > section,
 #inicio.hero:not(.aij-index-view) .aij-portada-secundaria .aij-music-control button::before{content:none!important}
 #inicio.hero:not(.aij-index-view) .aij-portada-secundaria .aij-music-control button:focus-visible{outline:2px solid #387460!important;outline-offset:2px!important}
 </style>
+<style id="aij-portada-compacta-final">
+/* Tarjetas de portada compactas; conservar áreas táctiles y textos completos. */
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal{
+ grid-auto-rows:auto!important;gap:6px!important;margin:3px auto!important;
+}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal,
+#inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon.aij-home-disclosure > summary,
+#inicio.hero:not(.aij-index-view) .hero-content > a#aij-videoteca-portada{
+ min-height:48px!important;height:auto!important;padding:5px 7px!important;gap:5px!important;
+}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada .aij-tarjeta-icono,
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) .aij-tarjeta-icono{
+ font-size:1.15rem!important;line-height:1!important;
+}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada .aij-tarjeta-texto strong,
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) strong{
+ font-size:clamp(.84rem,3.5vw,.98rem)!important;line-height:1.13!important;font-weight:800!important;
+}
+#inicio.hero:not(.aij-index-view) #aij-accesos-portada .aij-tarjeta-texto small,
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) small{
+ font-size:clamp(.67rem,2.8vw,.76rem)!important;line-height:1.15!important;margin-top:2px!important;
+}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view) .hero-content{gap:3px!important}
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal{gap:5px!important}
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal,
+ #inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon.aij-home-disclosure > summary,
+ #inicio.hero:not(.aij-index-view) .hero-content > a#aij-videoteca-portada{padding:4px 5px!important;min-height:44px!important}
+}
+</style>
 </head>
 
 <body>

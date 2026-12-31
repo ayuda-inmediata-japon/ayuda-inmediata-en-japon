@@ -1266,6 +1266,29 @@ details.subtema-card, #resultado, #resultadoContent > section,
 }
 #inicio #aij-redes-portada a span{font-weight:800!important}
 </style>
+<style id="aij-indice-solo">
+/* Vista del índice: únicamente reloj, redes e índice. La portada se conserva al volver. */
+#inicio.hero:has(#aij-indice-portada[open]){
+ background:#f4f0e6!important;color:#16362d!important;min-height:0!important;
+ padding:clamp(8px,2vw,18px)!important;overflow:visible!important;
+}
+#inicio.hero:has(#aij-indice-portada[open]) > .hero-overlay{display:none!important}
+#inicio.hero:has(#aij-indice-portada[open]) > .hero-content{
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ width:100%!important;max-width:740px!important;margin:0 auto!important;gap:8px!important;min-height:0!important;
+}
+#inicio.hero:has(#aij-indice-portada[open]) > .hero-content > :not(#aij-japan-clock):not(#aij-redes-portada):not(#aij-indice-portada){display:none!important}
+#inicio.hero:has(#aij-indice-portada[open]) #aij-japan-clock{display:block!important;order:0!important}
+#inicio.hero:has(#aij-indice-portada[open]) #aij-redes-portada{
+ display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+ order:1!important;width:100%!important;visibility:visible!important;
+}
+#inicio.hero:has(#aij-indice-portada[open]) #aij-indice-portada{
+ display:block!important;order:2!important;width:100%!important;max-width:740px!important;margin:0!important;
+}
+body:has(#inicio #aij-indice-portada[open]) > #aij-return-search,
+body:has(#inicio #aij-indice-portada[open]) #aijLegalFooter{display:none!important}
+</style>
 </head>
 
 <body>

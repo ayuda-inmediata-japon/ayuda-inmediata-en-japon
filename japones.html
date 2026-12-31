@@ -2,6 +2,13 @@
 
 <html lang="es">
 <head>
+<script>
+/* Los enlaces antiguos a la entrada deben abrir desde el título, no a mitad de página. */
+if(location.hash==='#jpn-entrada'){
+  history.replaceState(history.state,'',location.pathname+location.search);
+  window.addEventListener('pageshow',()=>requestAnimationFrame(()=>window.scrollTo(0,0)),{once:true});
+}
+</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <!-- Google tag (gtag.js) -->
@@ -217,11 +224,13 @@
 #dias-fechas-horas .phrase-box > p:not(.jp-big){display:inline}
 #dias-fechas-horas .phrase-box > p.jpn-romaji::after{content:" · ";color:#d7e5df}
 </style>
+<link rel="stylesheet" href="tarjetas-uniformes.css?v=122">
+<script src="tarjetas-uniformes.js?v=122" defer></script>
 </head>
 <body id="top">
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
 <main class="jpn-page">
-<header id="jpn-entrada"><h1>🗣️ Aprende japonés práctico</h1><p>Elige una lección, una frase o una práctica.</p></header>
+<header id="jpn-entrada"><h1>🗣️ Aprende japonés práctico</h1></header>
 <nav id="jpn-indice" aria-label="Elige qué quieres aprender">
 <!-- Acceso destacado a la práctica propia. Miniatura: captura original de escritura guiada; modelos de trazos KanjiVG (Ulrich Apel, CC BY-SA 3.0, https://kanjivg.tagaini.net/), con atribución y licencia en la aplicación. -->
 <div class="jpn-accesos-principales">

@@ -31,6 +31,49 @@
   const back = doc.createElement('button');
   back.type = 'button';
   back.className = 'aij-cortina-retorno';
+  // El regreso conserva su función de un nivel; solo cambia su presentación.
+  const floatingStyle = doc.createElement('style');
+  floatingStyle.textContent = `
+    html body > button.aij-cortina-retorno {
+      position:fixed!important; z-index:9992!important; top:auto!important; left:auto!important;
+      right:235px!important; bottom:max(12px,env(safe-area-inset-bottom,0px))!important;
+      display:inline-flex!important; align-items:center!important; justify-content:center!important; gap:7px!important;
+      box-sizing:border-box!important; width:auto!important; max-width:calc(100vw - 24px)!important;
+      min-height:44px!important; height:44px!important; margin:0!important; padding:8px 12px!important;
+      border:1px solid #a5c9b9!important; border-radius:24px!important;
+      background:#17312e!important; color:#fff!important; -webkit-text-fill-color:#fff!important;
+      font:700 14px/1.2 system-ui,-apple-system,sans-serif!important;
+      box-shadow:0 3px 12px #0006!important; cursor:pointer!important; white-space:nowrap!important;
+    }
+    html body > button.aij-cortina-retorno[data-visible="false"] {display:none!important}
+    html body > button.aij-cortina-retorno svg {width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    html body > button.aij-cortina-retorno:focus-visible {outline:3px solid #ffd480!important;outline-offset:3px!important}
+    html body > button.aij-cortina-retorno .aij-retorno-corto {display:none}
+    html body:has(> button.aij-cortina-retorno[data-visible="true"]) > #aij-go-top {right:125px!important;bottom:max(12px,env(safe-area-inset-bottom,0px))!important}
+    @media(max-width:600px) {
+      html body > button.aij-cortina-retorno {right:196px!important;bottom:max(10px,env(safe-area-inset-bottom,0px))!important;padding:8px 9px!important;font-size:14px!important;gap:5px!important}
+      html body > button.aij-cortina-retorno .aij-retorno-largo {display:none}
+      html body > button.aij-cortina-retorno .aij-retorno-corto {display:inline}
+      html body:has(> button.aij-cortina-retorno[data-visible="true"]) > #aij-go-top {right:112px!important}
+    }
+    @media(max-width:350px) {
+      html body > button.aij-cortina-retorno {right:max(10px,env(safe-area-inset-right,0px))!important;bottom:calc(max(10px,env(safe-area-inset-bottom,0px)) + 50px)!important}
+      html body > button.aij-cortina-retorno .aij-retorno-largo {display:inline}
+      html body > button.aij-cortina-retorno .aij-retorno-corto {display:none}
+      html:has(body > button.aij-cortina-retorno[data-visible="true"]) {scroll-padding-bottom:120px!important}
+      html body:has(> button.aij-cortina-retorno[data-visible="true"]) > .aij-nav-reserva-espacio {height:120px!important}
+    }
+    @media print {html body > button.aij-cortina-retorno {display:none!important}}
+  `;
+  doc.head.append(floatingStyle);
+  function updateBackVisibility() {
+    if (!active || !back.isConnected) return;
+    const summary = q(':scope > summary', active);
+    // Si el título sigue a la vista, se puede cerrar desde él.
+    back.dataset.visible = String(!summary || summary.getBoundingClientRect().bottom < 0);
+  }
+  window.addEventListener('scroll', updateBackVisibility, {passive:true});
+  window.addEventListener('resize', updateBackVisibility, {passive:true});
   let active = null, masked = [], expanded = [], launchers = new WeakMap();
   let externalHash = '';
   const html = doc.documentElement;
@@ -91,9 +134,18 @@
     }
     active.classList.add('aij-cortina-contenido');
     html.classList.add('aij-cortina-lectura');
-    back.textContent = above(panel) ? words.up : words.back;
-    panel.append(back);
+    const isParent = !!above(panel);
+    const full = (isParent ? words.up : words.back).replace(/^← /,'');
+    back.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg><span class="aij-retorno-largo"></span><span class="aij-retorno-corto" aria-hidden="true"></span>';
+    q('.aij-retorno-largo',back).textContent = full;
+    q('.aij-retorno-corto',back).textContent = english ? (isParent?'Back':'Topics') : (isParent?'Anterior':'Temas');
+    back.setAttribute('aria-label',full);
+    back.title=full;
+    back.dataset.visible='false';
+    doc.body.append(back);
     if (jump) focusStart(panel);
+    updateBackVisibility();
+    requestAnimationFrame(updateBackVisibility);
     if (!home) document.dispatchEvent(new Event('aij:index-view'));
   }
   function reset() {unmask();active=null;}

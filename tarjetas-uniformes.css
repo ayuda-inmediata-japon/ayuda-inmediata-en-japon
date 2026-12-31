@@ -223,3 +223,23 @@
     html body #resultadoContent:has(#llegada-japon) .subtemas-box {grid-template-columns:1fr!important}
   }
 }
+
+/* Acceso universal al buscador: fuera de las tarjetas para seguir visible al desplazarse. */
+@media screen {
+  html {scroll-padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+  html body > #aij-return-search {
+    position:fixed!important;inset:auto max(12px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) auto!important;
+    z-index:9000!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    gap:7px!important;box-sizing:border-box!important;width:auto!important;min-width:0!important;min-height:44px!important;
+    padding:8px 12px!important;margin:0!important;border:1px solid #a5c9b9!important;border-radius:24px!important;
+    background:#17312e!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+    text-decoration:none!important;font:700 14px/1.2 system-ui,-apple-system,sans-serif!important;
+    box-shadow:0 3px 12px #0006!important;transform:none!important;cursor:pointer!important;
+  }
+  html body > #aij-return-search svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none}
+  html body > #aij-return-search:focus-visible{outline:3px solid #f6d16e!important;outline-offset:3px!important}
+  .aij-regreso-espacio{display:block;height:calc(58px + env(safe-area-inset-bottom,0px));pointer-events:none}
+}
+@media print {
+  #aij-return-search,.aij-regreso-espacio{display:none!important}
+}

@@ -761,6 +761,24 @@ body:has(.aij-city[open]) .turismo-page>.back-btn,body:has(.aij-city[open]) .tur
 </style>
 <link rel="stylesheet" href="tarjetas-uniformes.css?v=128">
 <script src="tarjetas-uniformes.js?v=122" defer></script>
+<style id="turismo-prioridades">
+html body .turismo-page .turismo-accesos{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-items:stretch!important}
+html body .turismo-page .turismo-accesos > .tur-prioridad,
+html body .turismo-page .turismo-accesos > #tur-dulces-recuerdos{grid-column:1/-1!important;min-width:0!important}
+html body .turismo-page .turismo-accesos > .tur-prioridad,
+html body .turismo-page .turismo-accesos > #tur-dulces-recuerdos > summary{
+  min-height:60px!important;box-sizing:border-box!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:800!important;
+  display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:10px!important;padding:10px 14px!important;text-decoration:none!important;
+}
+html body .turismo-page .turismo-accesos > .tur-prioridad-reservas{background:#992b27!important;border:2px solid #ff9c86!important;border-radius:12px!important}
+html body .turismo-page .turismo-accesos > .tur-prioridad small{display:block;color:#fff2e8!important;-webkit-text-fill-color:#fff2e8!important;font-size:.83rem;font-weight:600}
+html body .turismo-page .turismo-accesos > #tur-dulces-recuerdos{background:#88400d!important;border:2px solid #ffae54!important;border-radius:12px!important;overflow:hidden!important}
+html body .turismo-page .turismo-accesos > #tur-dulces-recuerdos > summary{background:#88400d!important}
+html body .turismo-page .turismo-accesos > .tur-acceso-destinos{display:flex!important;align-items:center;gap:8px;border-radius:12px;min-height:60px;box-sizing:border-box}
+html body.modo-subtema .turismo-page .turismo-accesos{display:block!important}
+html body.modo-subtema .turismo-page .turismo-accesos > a{display:none!important}
+html body .turismo-page .turismo-accesos > :is(.tur-prioridad,#tur-dulces-recuerdos):focus-visible{outline:3px solid #ffe2a0!important;outline-offset:2px}
+</style>
 </head>
 <body id="top">
 <!-- Acceso universal al buscador: no altera las tarjetas ni el contenido. -->
@@ -774,14 +792,10 @@ body:has(.aij-city[open]) .turismo-page>.back-btn,body:has(.aij-city[open]) .tur
 <p>Descubre destinos, rutas, atracciones y consejos prácticos. Abre solo lo que quieras consultar.</p>
 <img alt="Turismo en Japón" class="hero-img" src="Img/turismojapon.webp">
 </section>
-<nav class="turismo-atajos-portada" aria-label="Accesos de turismo">
- <a href="#tur-destinations"><span aria-hidden="true">📍</span><span><strong>Destinos por región</strong><small>Prefecturas, ciudades, cultura y comida</small></span></a>
- <a href="reservas.html"><span aria-hidden="true">🎟️</span><span><strong>Reservas y precios</strong><small>Entradas, excursiones y alojamientos</small></span></a>
-</nav>
 
-<nav aria-label="Ir a un tema de turismo" class="turismo-accesos"><!-- INICIO AYUDA PRÁCTICA CONECTADA -->
-<details id="tur-ayuda-practica" class="turismo-tarjeta"><summary>🧭 Ayuda práctica durante tu viaje</summary><div class="turismo-tarjeta-contenido"><section class="aij-conexiones"><p>Consulta en un solo lugar la información de llegada, transporte, alojamiento, dinero, servicios, salud y emergencias.</p><div class="link-row"><a class="mini-btn official" href="planifica.html#plan-ayuda-practica">Abrir la guía de ayuda práctica</a><a class="mini-btn" href="videoteca.html#video-tren-cancelado-nieve">❄️ Qué hacer si cancelan tu tren por nieve</a></div></section></div></details>
-<!-- FIN AYUDA PRÁCTICA CONECTADA -->
+
+<nav aria-label="Ir a un tema de turismo" class="turismo-accesos">
+<a class="tur-prioridad tur-prioridad-reservas" href="reservas.html"><span aria-hidden="true">🎟️</span><span><strong>Reservas y precios</strong><small>Entradas, excursiones y alojamientos</small></span></a>
 <!-- INICIO TARJETA: DULCES Y RECUERDOS -->
 <details class="turismo-tarjeta" id="tur-dulces-recuerdos">
   <summary>🎁 Recuerdos y regalos de Japón</summary>
@@ -793,6 +807,11 @@ body:has(.aij-city[open]) .turismo-page>.back-btn,body:has(.aij-city[open]) .tur
   </div>
 </details>
 <!-- FIN TARJETA: DULCES Y RECUERDOS -->
+<a class="tur-acceso-destinos" href="#tur-destinations"><span aria-hidden="true">📍</span><span><strong>Destinos por región</strong><small>Prefecturas, ciudades, cultura y comida</small></span></a>
+<!-- INICIO AYUDA PRÁCTICA CONECTADA -->
+<details id="tur-ayuda-practica" class="turismo-tarjeta"><summary>🧭 Ayuda práctica durante tu viaje</summary><div class="turismo-tarjeta-contenido"><section class="aij-conexiones"><p>Consulta en un solo lugar la información de llegada, transporte, alojamiento, dinero, servicios, salud y emergencias.</p><div class="link-row"><a class="mini-btn official" href="planifica.html#plan-ayuda-practica">Abrir la guía de ayuda práctica</a><a class="mini-btn" href="videoteca.html#video-tren-cancelado-nieve">❄️ Qué hacer si cancelan tu tren por nieve</a></div></section></div></details>
+<!-- FIN AYUDA PRÁCTICA CONECTADA -->
+
 <!-- INICIO TARJETA: 01 DESTINOS --><details class="turismo-tarjeta" id="tur-destinations"><summary>🗾 Prefecturas y ciudades</summary><div class="turismo-tarjeta-contenido">
 <p>Elige una región, una prefectura y después una ciudad o zona. Encontrarás una selección de lugares turísticos para organizar tu recorrido. Es una guía inicial de las 47 prefecturas, no un listado de todos los lugares de Japón.</p>
 <div class="warning-box">Los municipios y zonas de una misma prefectura pueden estar lejos entre sí. Comprueba los desplazamientos y el estado de acceso antes de combinar visitas.</div>

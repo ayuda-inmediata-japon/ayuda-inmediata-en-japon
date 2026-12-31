@@ -12,7 +12,7 @@
     }
     if(search.parentElement!==body)body.append(search);
     const top=d.createElement('button');top.id='aij-go-top';top.type='button';
-    top.textContent='↑ Arriba';top.setAttribute('aria-label','Volver al principio de esta página');
+    top.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg><span class="aij-nav-label">Arriba</span>';top.setAttribute('aria-label','Volver al principio de esta página');top.title='Volver arriba';
     top.dataset.visible='false';body.append(top);
     const style=d.createElement('style');
     style.textContent=[
@@ -29,6 +29,18 @@
       '@media print{html body > #aij-return-search,html body > #aij-go-top{display:none!important}}'
     ].join('\n');
     d.head.append(style);
+    // En móvil, dos controles pequeños en una sola fila dejan libre la lectura.
+    search.setAttribute('aria-label','Volver al buscador de toda la guía');
+    search.title='Volver al buscador';
+    search.querySelector('span')?.classList.add('aij-nav-label');
+    const compact=d.createElement('style');
+    compact.textContent=[
+      'html body > #aij-return-search[data-aij-oculto="true"]{display:none!important}',
+      'html body > #aij-go-top svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
+      '@media(max-width:600px){html body > #aij-return-search,html body > #aij-go-top{width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;border-radius:50%!important;bottom:max(10px,env(safe-area-inset-bottom,0px))!important;box-shadow:0 2px 7px #0004!important}html body > #aij-go-top{right:calc(max(10px,env(safe-area-inset-right,0px)) + 50px)!important}html body > #aij-return-search{right:max(10px,env(safe-area-inset-right,0px))!important}html body > :is(#aij-return-search,#aij-go-top) .aij-nav-label{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}html{scroll-padding-bottom:64px!important}html body .aij-regreso-espacio{min-height:60px!important}}',
+      '@media print{html body > #aij-return-search,html body > #aij-go-top{display:none!important}}'
+    ].join('');
+    d.head.append(compact);
     const visible=el=>!!el && !!el.getClientRects().length && getComputedStyle(el).visibility!=='hidden' && getComputedStyle(el).display!=='none';
     const firstVisible=sel=>Array.from(d.querySelectorAll(sel)).find(visible);
     function target() {
@@ -46,6 +58,9 @@
       const el=target();
       const distance=el ? -el.getBoundingClientRect().top : window.scrollY;
       top.dataset.visible=String(distance>180);
+      const home=d.getElementById('aij-search-home');
+      const rect=visible(home)?home.getBoundingClientRect():null;
+      search.dataset.aijOculto=String(!!rect && rect.bottom>0 && rect.top<window.innerHeight);
     }
     top.addEventListener('click',()=>{
       const el=target(), smooth=!matchMedia('(prefers-reduced-motion: reduce)').matches;

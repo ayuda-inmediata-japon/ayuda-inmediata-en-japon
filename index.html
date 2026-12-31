@@ -1302,6 +1302,13 @@ body:has(#inicio #aij-indice-portada[open]) #aijLegalFooter{display:none!importa
 </style>
 <style id="aij-ocho-accesos">#inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal:last-child{grid-column:auto!important;justify-self:stretch!important;width:100%!important}</style>
 <style id="aij-banner-ritmo">@media (prefers-reduced-motion:no-preference){#inicio .aij-scene{transition:opacity .65s ease}}</style>
+<style id="aij-portada-ajuste-fino">
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view):not(:has(#aij-indice-portada[open])) .aij-dynamic-hero{height:clamp(132px,calc(23svh - 8px),202px)!important}
+ #inicio.hero:not(.aij-index-view) #aij-accesos-portada.aij-portada-principal{gap:4px!important;margin:2px auto!important}
+ #inicio.hero:not(.aij-index-view) #aij-indice-portada{margin-top:2px!important}
+}
+</style>
 </head>
 
 <body>
@@ -2700,7 +2707,7 @@ document.addEventListener('submit',event=>{
 })();
 </script>
 <script src="compartir-guia.js?v=153" defer></script>
-<script src="navegacion-unificada.js?v=157" defer></script>
+<script src="navegacion-unificada.js?v=159" defer></script>
 </body>
 
 </html>

@@ -136,6 +136,21 @@
   doc.addEventListener('click',e=>{
     if(e.button||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
     const el=e.target;
+    // En el cuadernillo, volver desde cualquier rama sin dejar el índice oculto.
+    const retorno=page==='cuadernillo-japones-01.html' && el.closest?.('a[data-cuadernillo-ir]');
+    if(retorno) {
+      const id=retorno.getAttribute('href')?.slice(1),destino=id&&doc.getElementById(id);
+      if(destino) {
+        e.preventDefault();
+        reset(); externalHash='';
+        all('main details').forEach(d=>{if(isDetails(d))d.open=false;});
+        history.pushState(null,'','#'+id);
+        destino.setAttribute('tabindex','-1');
+        destino.focus({preventScroll:true});
+        destino.scrollIntoView({block:'start',behavior:'instant'});
+        return;
+      }
+    }
     const summary=el.closest?.('summary');
     if(summary && !el.closest('a,button,input,select,label')) {
       const panel=summary.parentElement;

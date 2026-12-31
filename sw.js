@@ -1,8 +1,10 @@
-const CACHE_NAME = "ayuda-japon-v121";
+const CACHE_NAME = "ayuda-japon-v122";
 
 const CORE_FILES = [
   "./",
   "./index.html",
+  "./tarjetas-uniformes.css?v=122",
+  "./tarjetas-uniformes.js?v=122",
   "./consultar-pension-japon.html",
   "./estudiar-japon-gogo-nihon.html",
   "./styles.css?v=20261231-contraste-121",

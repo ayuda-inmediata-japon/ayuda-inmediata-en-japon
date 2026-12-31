@@ -1301,6 +1301,7 @@ body:has(#inicio #aij-indice-portada[open]) #aijLegalFooter{display:none!importa
 #inicio.hero #aij-indice-portada #aij-titulo-indice{font-size:clamp(1.05rem,4.4vw,1.3rem)!important;font-weight:700!important;line-height:1.25!important}
 </style>
 <style id="aij-ocho-accesos">#inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-tarjeta-principal:last-child{grid-column:auto!important;justify-self:stretch!important;width:100%!important}</style>
+<style id="aij-banner-ritmo">@media (prefers-reduced-motion:no-preference){#inicio .aij-scene{transition:opacity .65s ease}}</style>
 </head>
 
 <body>
@@ -2587,16 +2588,14 @@ setInterval(()=>{if(document.visibilityState==='visible'&&document.getElementByI
   if (layers.length !== 2 || !button) return;
 
   const images = [
-    'Img/carrusel/gabu-aeropuerto.webp',        // Muse · Gabu, capítulo 1 · 01:40
-    'Img/carrusel/canal-otaru.webp',            // Mole · Hokkaidō · 03:15 · lumoplank, CC0
-    'Img/carrusel/japones-restaurante-sin-subtitulos.webp', // Muse · Lección 3 · 00:11.5
-    'Img/carrusel/shinkansen.webp',            // Mole · Tren bala en Año Nuevo · 00:26
-    'Img/carrusel/konbini-bento.webp',          // Muse · Lección 7 · 00:14
-    'Img/carrusel/festival-nieve-sapporo.webp', // Mole · Hokkaidō · 02:36 · Kenneth R. Hendrix, U.S. Navy, dominio público
-    'Img/carrusel/gabu-viaje.webp',             // Muse · Gabu, capítulo 1 · 00:17
-    'Img/carrusel/jardin-kioto.webp',           // Mole · El ojigi · 01:50 · Mustang Joe, CC0
+    'Img/carrusel/gabu-aeropuerto.webp',
+    'Img/carrusel/portada-nara-limpia.webp',
+    'Img/carrusel/portada-fuji-limpia.webp',
+    'Img/carrusel/portada-onsen-limpia.webp',
+    'Img/carrusel/portada-konbini-limpia.webp',
+    'Img/carrusel/portada-ine-limpia.webp'
   ];
-  const interval = 6000;
+  const interval = 4200;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let active = 0;
   let nextIndex = 1;

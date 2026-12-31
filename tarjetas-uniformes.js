@@ -31,7 +31,7 @@
       while(n && set.has(n)){run.push(n);n=n.nextElementSibling;}
       if(run.length<2)continue;
       const parent=d.parentElement;
-      if(!parent || parent.matches('details,summary,form') || parent.closest('[data-aij-no-compactar]'))continue;
+      if(!parent || parent.matches('summary,form') || parent.closest('[data-aij-no-compactar]'))continue;
       let grid;
       if(Array.from(parent.children).every(x=>set.has(x)||x.matches('script,style,template'))) {
         grid=parent;grid.classList.add('aij-menu-grid');
@@ -49,6 +49,9 @@
       group.classList.add('aij-compact-links');
       for(const a of children){
         a.classList.add('aij-compact-link');
+        if(a.classList.contains('tile')&&!a.querySelector('.aij-menu-icon')){
+          const icon=document.createElement('span');icon.className='aij-menu-icon';icon.setAttribute('aria-hidden','true');icon.textContent=iconFor(a.textContent);a.prepend(icon);
+        }
         const sub=a.querySelector('small,.card-desc');
         if(sub&&!a.title)a.title=sub.textContent.trim();
       }

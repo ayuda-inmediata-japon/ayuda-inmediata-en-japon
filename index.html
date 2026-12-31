@@ -1087,12 +1087,40 @@ details.subtema-card, #resultado, #resultadoContent > section,
  #inicio.hero #aij-accesos-portada .aij-tarjeta-icono{font-size:1.2rem!important}
 }
 </style>
-<style id="aij-videoteca-portada">
+<style id="aij-videoteca-portada-anterior">
 #inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-videoteca-destacada{
  grid-column:1 / -1!important;grid-row:auto!important;justify-self:stretch!important;
  min-height:52px!important;justify-content:center!important;
 }
 #inicio.hero #aij-accesos-portada.aij-portada-principal > a.aij-videoteca-destacada .aij-tarjeta-texto{display:flex!important;align-items:baseline;gap:4px 9px;flex-wrap:wrap}
+</style>
+<style id="aij-clima-videoteca-tarjetas">
+/* Dos accesos iguales bajo las tarjetas principales. */
+#inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon.aij-home-disclosure,
+#inicio.hero:not(.aij-index-view) .hero-content > a#aij-videoteca-portada{
+ width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;align-self:stretch!important;box-sizing:border-box!important;
+}
+#inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon.aij-home-disclosure{grid-column:1!important}
+#inicio.hero:not(.aij-index-view) .hero-content > a#aij-videoteca-portada{grid-column:2!important}
+#inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon.aij-home-disclosure > summary,
+#inicio.hero:not(.aij-index-view) .hero-content > a#aij-videoteca-portada{
+ display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;
+ gap:7px!important;min-height:64px!important;height:100%;padding:8px!important;border:1px solid #86b5a9!important;
+ border-radius:12px!important;background:#102b27!important;color:#fff!important;text-align:left!important;text-decoration:none!important;box-sizing:border-box!important;
+}
+#inicio.hero:not(.aij-index-view) #clima-en-japon > summary::after{content:none!important}
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) .aij-tarjeta-icono{flex:0 0 auto!important;font-size:1.4rem!important;line-height:1!important}
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) .aij-tarjeta-texto{display:block!important;min-width:0!important}
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) strong{display:block!important;font-size:clamp(.92rem,2.6vw,1.05rem)!important;line-height:1.18!important;font-weight:800!important}
+#inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) small{display:block!important;font-size:clamp(.72rem,2.2vw,.82rem)!important;line-height:1.22!important;font-weight:600!important;color:#cce5dc!important;margin-top:3px!important}
+#inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon[open]{grid-column:1 / -1!important}
+#inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon[open] > summary{height:auto}
+#inicio.hero:not(.aij-index-view) .hero-content > .aij-music-control{grid-column:1 / -1!important;justify-self:center!important;width:auto!important;margin:0!important}
+@media(max-width:600px){
+ #inicio.hero:not(.aij-index-view) .hero-content > details#clima-en-japon.aij-home-disclosure > summary,
+ #inicio.hero:not(.aij-index-view) .hero-content > a#aij-videoteca-portada{min-height:58px!important;padding:6px!important;gap:5px!important}
+ #inicio.hero:not(.aij-index-view) :is(#clima-en-japon > summary,#aij-videoteca-portada) .aij-tarjeta-icono{font-size:1.2rem!important}
+}
 </style>
 </head>
 
@@ -1128,12 +1156,11 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <a class="aij-tarjeta-principal " href="#turismo-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🗾</span><span class="aij-tarjeta-texto"><strong>Turismo</strong><small>Destinos, reservas y rutas</small></span></a>
   <a id="aij-abrir-tarjetas" class="aij-tarjeta-principal " href="#vida-diaria-en-japon"><span class="aij-tarjeta-icono" aria-hidden="true">🏠</span><span class="aij-tarjeta-texto"><strong>Vida diaria</strong><small>Trámites, vivienda y trabajo</small></span></a>
   <a class="aij-tarjeta-principal emergency" href="#ayuda-emergencias"><span class="aij-tarjeta-icono" aria-hidden="true">🚨</span><span class="aij-tarjeta-texto"><strong>Emergencias</strong><small>Hospital, ambulancia y policía</small></span></a>
-  <a class="aij-tarjeta-principal aij-videoteca-destacada" href="videoteca.html"><span class="aij-tarjeta-icono" aria-hidden="true">🎬</span><span class="aij-tarjeta-texto"><strong>Videoteca</strong><small>Videos y guías de Ayuda Inmediata en Japón</small></span></a>
 </nav>
 <nav class="aij-portada-secundaria" aria-label="Más recursos"><a href="noticias.html">📰 Noticias útiles</a></nav>
 
 <details id="clima-en-japon" class="aij-home-disclosure">
-  <summary><span><span aria-hidden="true">🌤️ </span>Clima en Japón</span></summary>
+  <summary><span class="aij-tarjeta-icono" aria-hidden="true">🌤️</span><span class="aij-tarjeta-texto"><strong>Clima en Japón</strong><small>Pronóstico por prefectura</small></span></summary>
   <div id="aij-clima-portada"><button id="aij-clima-volver" type="button">← Volver a la portada</button><section id="aij-weather" aria-label="Clima de Japón">
   <h2>🌤️ Clima de Japón</h2>
   <div class="wx-controls"><label for="wx-pref">Prefectura</label><select id="wx-pref"><option value="016000">Hokkaidō · Sapporo</option><option value="020000">Aomori</option><option value="030000">Iwate</option><option value="040000">Miyagi</option><option value="050000">Akita</option><option value="060000">Yamagata</option><option value="070000">Fukushima</option><option value="080000">Ibaraki</option><option value="090000">Tochigi</option><option value="100000">Gunma</option><option value="110000">Saitama</option><option value="120000">Chiba</option><option value="130000" selected>Tokio</option><option value="140000">Kanagawa</option><option value="150000">Niigata</option><option value="160000">Toyama</option><option value="170000">Ishikawa</option><option value="180000">Fukui</option><option value="190000">Yamanashi</option><option value="200000">Nagano</option><option value="210000">Gifu</option><option value="220000">Shizuoka</option><option value="230000">Aichi</option><option value="240000">Mie</option><option value="250000">Shiga</option><option value="260000">Kioto</option><option value="270000">Osaka</option><option value="280000">Hyōgo</option><option value="290000">Nara</option><option value="300000">Wakayama</option><option value="310000">Tottori</option><option value="320000">Shimane</option><option value="330000">Okayama</option><option value="340000">Hiroshima</option><option value="350000">Yamaguchi</option><option value="360000">Tokushima</option><option value="370000">Kagawa</option><option value="380000">Ehime</option><option value="390000">Kōchi</option><option value="400000">Fukuoka</option><option value="410000">Saga</option><option value="420000">Nagasaki</option><option value="430000">Kumamoto</option><option value="440000">Ōita</option><option value="450000">Miyazaki</option><option value="460100">Kagoshima</option><option value="471000">Okinawa · Naha</option></select><button type="button" id="wx-refresh" aria-label="Actualizar pronóstico">Actualizar</button></div>
@@ -1143,6 +1170,7 @@ details.subtema-card, #resultado, #resultadoContent > section,
   <small>Fuente: <a href="https://www.data.jma.go.jp/multi/yoho/index.html?lang=es" target="_blank" rel="noopener noreferrer">Agencia Meteorológica de Japón (JMA)</a>. Predicción resumida en español; zona representativa, no toda la prefectura.</small>
 </section></div>
 </details>
+<a id="aij-videoteca-portada" class="aij-tarjeta-principal" href="videoteca.html"><span class="aij-tarjeta-icono" aria-hidden="true">🎬</span><span class="aij-tarjeta-texto"><strong>Videoteca</strong><small>Videos y guías</small></span></a>
 <nav id="aij-redes-portada" class="aij-portada-enlaces" aria-label="Videoteca y redes oficiales">
   <a href="https://www.youtube.com/@AyudaInmediataJapon" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0033"/><path d="M10 8l6 4-6 4z" fill="white"/></svg><span>YouTube</span></a>
   <a href="https://www.facebook.com/104010165228800" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="11" fill="#0866FF"/><path fill="white" d="M13.7 22V13h3l.5-3h-3.5V8c0-1 .4-1.5 1.6-1.5H17V3.8c-.6-.1-1.5-.3-2.6-.3-2.8 0-4.6 1.7-4.6 4.7V10H7v3h2.8v9z"/></svg><span>Facebook</span></a>
@@ -2272,7 +2300,7 @@ setInterval(()=>{if(document.visibilityState==='visible'&&document.getElementByI
   button.addEventListener('click', () => setPlaying(timer === null));
   setPlaying(!reducedMotion.matches);
 })();
-</script><script src="musica-lectura.js?v=20261220-controles" defer></script>
+</script><script src="musica-lectura.js?v=20261231-videoteca" defer></script>
 <script id="aij-juegos-practica">
 document.addEventListener('submit',event=>{
  const form=event.target.closest?.('.aij-juego');if(!form)return;

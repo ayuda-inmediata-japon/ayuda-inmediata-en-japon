@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-31T18:42:16.741385+00:00",
+  "updated_at": "2027-01-01T00:30:52.638050+00:00",
   "items": [
+    {
+      "id": "1b5e02c067613cecf93d",
+      "title": "能登半島地震3年 死者770人に 人口減少で生活再建課題",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99720",
+      "source": "NHK Noticias",
+      "published_at": "2026-12-31T20:25:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "8477a13b39f57cb3c90e",
       "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
@@ -261,15 +270,6 @@
       "published_at": "2026-12-17T12:23:35+00:00",
       "language": "ja",
       "category_es": "Impuestos y obligaciones"
-    },
-    {
-      "id": "a47fc40cb2818acfbe8e",
-      "title": "食料品の消費税減税 円滑な実施や政策効果が焦点",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-14T19:57:25+00:00",
-      "language": "ja",
-      "category_es": "Costo de vida"
     }
   ],
   "archive": [

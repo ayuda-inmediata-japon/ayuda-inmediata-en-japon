@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-01T16:42:41.944634+00:00",
+  "updated_at": "2027-01-01T22:44:00.290203+00:00",
   "items": [
+    {
+      "id": "0baf57f227456ce2bacb",
+      "title": "【交通影響】空の便 一部が欠航 新幹線も運転取りやめ可能性",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
+      "source": "NHK Noticias",
+      "published_at": "2027-01-01T21:55:42+00:00",
+      "language": "ja",
+      "category_es": "Transporte y aeropuertos"
+    },
+    {
+      "id": "b4bacfef472e6aa9669b",
+      "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00180",
+      "source": "NHK Noticias",
+      "published_at": "2027-01-01T20:53:00+00:00",
+      "language": "ja",
+      "category_es": "Seguridad y emergencias"
+    },
     {
       "id": "020330e0f14905bdcf26",
       "title": "能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける",
@@ -250,15 +268,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
       "source": "NHK Noticias",
       "published_at": "2026-12-18T16:42:13+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "d4486ee72eb59be6d08c",
-      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-18T15:48:00+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
     }

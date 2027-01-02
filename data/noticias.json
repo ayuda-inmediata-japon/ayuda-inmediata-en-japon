@@ -1,14 +1,23 @@
 {
-  "updated_at": "2027-01-02T03:27:26.982258+00:00",
+  "updated_at": "2027-01-02T11:27:01.215700+00:00",
   "items": [
     {
       "id": "0baf57f227456ce2bacb",
-      "title": "【交通影響】空の便で欠航相次ぐ 新幹線おおむね平常通り運転",
+      "title": "【交通影響】空の便で欠航相次ぐ 東北新幹線で一部遅れ",
       "url": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
       "source": "NHK Noticias",
-      "published_at": "2027-01-02T02:48:34+00:00",
+      "published_at": "2027-01-02T10:41:08+00:00",
       "language": "ja",
       "category_es": "Transporte y aeropuertos"
+    },
+    {
+      "id": "1f76b98600fc4c3555fe",
+      "title": "【イラン情勢】日本経済への影響は？円安加速でさらに物価高も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00478",
+      "source": "NHK Noticias",
+      "published_at": "2027-01-02T09:05:05+00:00",
+      "language": "ja",
+      "category_es": "Costo de vida"
     },
     {
       "id": "b4bacfef472e6aa9669b",
@@ -259,15 +268,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261219de94102",
       "source": "NHK Noticias",
       "published_at": "2026-12-19T01:01:00+00:00",
-      "language": "ja",
-      "category_es": "Seguridad y emergencias"
-    },
-    {
-      "id": "0cf655a6a703ef1cda7c",
-      "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
-      "source": "NHK Noticias",
-      "published_at": "2026-12-18T16:42:13+00:00",
       "language": "ja",
       "category_es": "Seguridad y emergencias"
     }
